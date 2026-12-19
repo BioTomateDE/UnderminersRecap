@@ -81,3 +81,245 @@
 <img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/887879539278098483/890283863304204348/Tumblr_l_401912991984962.jpg?ex=6b26ba75&is=6b2568f5&hm=fe63c96c77cc269fb1033ec6e9f193dddf78e6d870e2a605185fcfd6aeb58dbc&">
 <img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/887879539278098483/890283863790731284/Tumblr_l_401916543385326.jpg?ex=6b26ba75&is=6b2568f5&hm=d94021fc3a84150c62a58cb5d563147906547f65b40be8a348d947142ccbf568&">
 
+## 13th - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/624298039766679562.webp" alt="dog_car">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1363765811197640765)
+- Posted at 2025-04-21 by **VladStepu2001**
+> React with <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/624298039766679562.webp" alt="dog_car"> who also didn't know about this easter egg
+
+## 14th - 9 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/899375029094072410.webp" alt="letsfuckinggooo"> | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1280400267241721886)
+- Posted at 2024-09-03 by **I CAN DO ANYTHING**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1280400266759241819/20221124_184321.jpg?ex=6b26bfec&is=6b256e6c&hm=4ecfeb5cc865890bc71c4a3627782e2e679befa5bda6170888773ca6f23407d5&">
+
+## 15th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1090677107857821756)
+- Posted at 2023-03-29 by **MarcosMars**
+> Papyrus deltarune leak
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1090677107643908216/Castlevania_-_Aria_of_Sorrow_BR_1680107741209.png?ex=6b26b3b6&is=6b256236&hm=01a6f7282a6f591e4463f6fa7acde42c5f955109cc2407c9ee83cb0196b80b7b&">
+
+## 16th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1064722739274973184)
+- Posted at 2023-01-17 by **MarcosMars**
+> guys i found the kromer
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1064722738993963038/image.png?ex=6b268b12&is=6b253992&hm=b94e0ca11688044a1cef3dbc23c27f661de1b221a8e4ca4db4b9ce02248fda91&">
+
+## 17th - 9 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893196687315705856.webp" alt="RalseiWeed"> | 7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/592486674349686796.webp" alt="ralsei_curious">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/954101265305055312)
+- Posted at 2022-03-17 by \@Deleted User
+> Ya prefer white or black Ralsei
+
+## 18th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1535762538434658407)
+- Posted at 2026-08-08 by **update**
+> ⬜ 
+> ⬛
+> ⬛
+
+## 19th - 8 reactors
+8 🏳️‍🌈
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1514760860520681532)
+- Posted at 2026-06-11 by **Rumpiel**
+> what did toby mean by this
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1514760860185399406/image.png?ex=6b27077b&is=6b25b5fb&hm=6b1be9d4d4b97eb2b83d34d124379cbd4bd7f16e7f62459294f75586cd1acd3b&">
+
+## 20th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1375111467975835700)
+- Posted at 2025-05-22 by **Vert**
+- Reply
+> did one for this too
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1375111466910355487/death.mp4?ex=6b268e5a&is=6b253cda&hm=f3052efef4cf5b5822bacc0c01c265f366a5cb8411db4de756bdfc026d6f6e30&">
+
+## 21st - 8 reactors
+3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1071022491012706324.webp" alt="Taxes"> | 7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1112874142870540318)
+- Posted at 2023-05-29 by \@Deleted User
+> Toby's a menace
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1112874142237204521/daily_ralsei_cmms_open_-_yall_need_to_see_this.mp4?ex=6b2708cf&is=6b25b74f&hm=150e6bac7ce68e64a9020862043d5e5cc6c5a500664f0f7d89e4f781828c49bb&">
+
+## 22nd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1067622403729002610)
+- Posted at 2023-01-25 by **jibvil**
+> man i love the sans cameo in dr
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1067622403875819571/deltarunesansshopscreenshot.png?ex=6b268b98&is=6b253a18&hm=5c33d66c1f99dae0ff2d4f83f7dda6a966e06a29302eebae2be7266d48d2e997&">
+
+## 23rd - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/797713272610488350.webp" alt="SCsadkittyYES">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/957006801327497226)
+- Posted at 2022-03-25 by **HahaLand**
+> Is this cursed.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/957006800362823700/Untitled755_20220325183611.png?ex=6b26e309&is=6b259189&hm=1cf032ce794c7a2747f438c26c5b7b315ac2b952bfd33e6b8eb9b9302c2b5357&">
+
+## 24th - 8 reactors
+8 📌
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/904238049943236650)
+- Posted at 2021-10-31 by **ratinight**
+- Pinned
+> chapter 2 unused sprite???
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/904238048357806100/SPOILER_unknown.png?ex=6b26bc8e&is=6b256b0e&hm=2a07e29b951452cbb4464859483c7945799b410d51855e96b3176a7641b50ec7&">
+
+## 25th - 7 reactors
+5 ✅ | 2 ❌
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1532448276895498240)
+- Posted at 2026-07-30 by **cherub**
+> using she/her for ralsei is as bad as calling kris he/she
+
+## 26th - 7 reactors
+7 😭
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1121172613591486464)
+- Posted at 2023-06-21 by \@legeend28
+- Reply
+> man found dead after leaking that theyre making something for deltarune, police report found paw prints and white fur at the scene
+
+## 27th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1101923969822630030)
+- Posted at 2023-04-29 by **aZealot**
+> I finally have Jevil on my shelf :)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1101923969461915648/IMG_3998.jpg?ex=6b26bfab&is=6b256e2b&hm=51a834a4c7a26e83f2cd5767fa4110f49bfc75c54156042952ffe8843e811a2e&">
+
+## 28th - 7 reactors
+6 🇦 | 6 🇨 | 6 🇹 | 1 ❌
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1066073048408662066)
+- Posted at 2023-01-20 by **MarcosMars**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1066073048161210427/8gkvteq6i7da1.png?ex=6b26d765&is=6b2585e5&hm=376d76665dd6650088174a352732b74b53111cf6157b6b614fdce670e819f18e&">
+
+## 29th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893134093699665951.webp" alt="berdly_shock">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1029363206176641094)
+- Posted at 2022-10-11 by **cuo**
+- Reply
+> deltarune fans when they see an oval
+
+## 30th - 7 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893196687315705856.webp" alt="RalseiWeed"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/889750302046158848.webp" alt="dance">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1018821094095982612)
+- Posted at 2022-09-12 by **Tembry**
+> Amongusman32's town
+
+## 31st - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/909916431146160208)
+- Posted at 2021-11-15 by **SirMrDrProf**
+> Asgore in the final battle against Chara (Phase 8 of 12)
+
+## 32nd - 7 reactors
+7 1️⃣
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/904461664433360937)
+- Posted at 2021-10-31 by **Inverse iIfireIi 🇵🇸**
+> Oh shit, 1 kromer
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/904461662185205780/unknown.png?ex=6b26e410&is=6b259290&hm=7a459b822aca94864b6c27ea4dec44dc749a93e78ba6d3b8b4b8809c9bac26b9&">
+
+## 33rd - 7 reactors
+6 ⭐ | 2 🥺
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/892439227000815657)
+- Posted at 2021-09-28 by **Zehzin**
+> New Ralsei just dropped
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/892439225205686332/unknown.png?ex=6b26a8cc&is=6b25574c&hm=b2b8c8ceb84cf67629a2da9f1447ea9be5aaaa60cdaaf549eee56492d50fa943&">
+
+## 34th - 6 reactors
+6 🔥 | 2 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1579257580549840927)
+- Posted at 2026-12-06 by **NERS**
+> https://twitter.com/Leapfog1/status/2129653821324534220
+
+## 35th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1535736644659839037)
+- Posted at 2026-08-08 by **Suko**
+> ````````````````````````~~~~~
+
+## 36th - 6 reactors
+6 💯
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1524840814608515293)
+- Posted at 2026-07-09 by **Flamey**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1524840814235357275/temp.png?ex=6b26c92c&is=6b2577ac&hm=fd385efc63fa7fa5297e585cf44dfbd8062884c13b095677b5e9244f53f64124&">
+
+## 37th - 6 reactors
+5 🔥 | 2 🐸
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1480668371442864199)
+- Posted at 2026-03-09 by **CARE**
+> how do these colors look
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1480668371396595732/image-684-1.png?ex=6b26ed61&is=6b259be1&hm=5b06a8be8fb537556297004f4b3b1cca82afeea43328e5c15a0b6fe26bb8c123&">
+
+## 38th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1436260912766910484)
+- Posted at 2025-11-07 by **ran112**
+> this is what the fun gang sees when battles occur between them and enemies
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1436260912490217533/1300839508.png?ex=6b26df75&is=6b258df5&hm=520d7b9c45df73b1da57bba5214aaa9be50f0a542b22836e8597131ada0b1b37&">
+
+## 39th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1410555377602527242)
+- Posted at 2025-08-28 by **LovelyBunny**
+> Diagonal berdly
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1410555377275113512/image.png?ex=6b26f5d0&is=6b25a450&hm=2019939c79a921df91f6b5ec70dee953879b4a5b8439c482157069c53098870e&">
+
+## 40th - 6 reactors
+3 🥹 | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1385375413727002685.webp" alt="HYDRATE">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1390367290352209932)
+- Posted at 2025-07-03 by **GennyBoy89**
+> Bosses based on Difficulty
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1390367290251280434/my-image2.png?ex=6b26af71&is=6b255df1&hm=665df17a6a415f3b0cec31c0b1b635849f8c326cec0725e6cc720c4625a9e59c&">
+
+## 41st - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1100212859083968592)
+- Posted at 2023-04-25 by **Tembry**
+- Reply
+> Like a QA tester…
+
+## 42nd - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/748911244022644756.webp" alt="weed"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1093766004640845975)
+- Posted at 2023-04-07 by \@Deleted User
+> Nvm then I'm just high <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd">
+
+## 43rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1052774743406805063)
+- Posted at 2022-12-15 by **BirdBrainedBastard**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1052774743142580325/image.png?ex=6b269522&is=6b2543a2&hm=c8554c4b54e34519155fb17d70d4cf5d6f836f8def2b752abf96ad8db96c9237&">
+
+## 44th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/1043627454599807097)
+- Posted at 2022-11-19 by \@legeend28
+> skill issue
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/1043627454088089640/sss.mp4?ex=6b26ec4e&is=6b259ace&hm=1f31a561813c9c402d0699dbe61ba1629b5621819d1496f5c4c6713986bc151e&">
+
+## 45th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH">
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/953689475266011216)
+- Posted at 2022-03-16 by \@Deleted User
+> and papyrus is a femboy
+
+## 46th - 6 reactors
+6 ❔
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/923713849738285088)
+- Posted at 2021-12-23 by \@Krismas Dreemurrune [Lil'Alien]
+> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/913605967139205184.webp" alt="kris_mad">
+
+## 47th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/901661873219457024)
+- Posted at 2021-10-24 by \@Deleted User
+- Pinned
+> hi
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/887879539278098483/901661871332024380/unknown.png?ex=6b2697ce&is=6b25464e&hm=eaaade04a57a18c2976272e932e576eaf053e5b1d2be251c75a75b49fb40169c&">
+
+## 48th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/887879539278098483/894057248660287499)
+- Posted at 2021-10-03 by \@Deleted User
+> https://cdn.discordapp.com/attachments/871115619775434754/894056728256204820/lancer_vibes_LARGE.gif
+

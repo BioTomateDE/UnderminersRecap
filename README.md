@@ -19,6 +19,7 @@ The source code is usable but not very stable or user friendly, I will clean it 
     - [undermining](channels/undermining.md)
     - [undermodding](channels/undermodding.md)
     - [showcase](channels/showcase.md)
+    - [help](channels/help.md)
     - [cheese](channels/cheese.md)
     - 
     - [dr-general](channels/dr-general.md)
@@ -33,10 +34,14 @@ The source code is usable but not very stable or user friendly, I will clean it 
     - [dr-ch-5-showcase](channels/dr-ch-5-showcase.md)
     - 
     - [tool-development](channels/tool-development.md)
+    - [gamemaker](channels/gamemaker.md)
     - [underbugs](channels/underbugs.md)
+    - [technical](channels/technical.md)
+    - [undertas](channels/undertas.md)
     - [consoles-workshop](channels/consoles-workshop.md)
     - 
     - [memes](channels/memes.md)
+    - [music](channels/music.md)
     - [indie](channels/indie.md)
     - [bot-commands](channels/bot-commands.md)
     - [hopes-and-dreams](channels/hopes-and-dreams.md)

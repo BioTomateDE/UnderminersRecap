@@ -51,3 +51,128 @@
 > hey hey
 > and controller messages
 
+## 7th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1563416709753217125)
+- Posted at 2026-10-24 by **I CAN DO ANYTHING**
+> 😭
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1563416709396963338/image.png?ex=6b26b806&is=6b256686&hm=1f07de3b6958c946060ef49b0e279af64f9490950c6bf3892b038fe5817d25f0&">
+
+## 8th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1564105940146593844)
+- Posted at 2026-10-26 by **ashlye**
+- Reply
+> about 2 days https://gamebanana.com/mods/732378
+
+## 9th - 8 reactors
+6 🔥 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1563586249485328515)
+- Posted at 2026-10-24 by **Hexa**
+> ???????????????
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1563586249124479116/image.png?ex=6b26ad2b&is=6b255bab&hm=03745be740041a447afd927c2c21d41d4e8a2cd1b54fc4d6f9d7190b41ae8b93&">
+
+## 10th - 8 reactors
+8 ⭐ | 3 🔥
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1273449589760065636)
+- Posted at 2024-08-15 by **Ally**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1273449589596360776/image.png?ex=6b268319&is=6b253199&hm=95926b029bf2b03f54a35a4b0aaa7fb2244685a053beafda8523dcc4e945867b&">
+
+## 11th - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/899375029094072410.webp" alt="letsfuckinggooo">
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1263100861228257321)
+- Posted at 2024-07-17 by **Yokim**
+> Trying to get a script working using interop's code atm so I can swap out the xvds & load the game license
+
+## 12th - 8 reactors
+8 😱
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1262446663734263899)
+- Posted at 2024-07-15 by **𝕀ℝ𝕌ℤℤ🂡**
+- Reply
+> nah this is what happens <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/921245796433793056.webp" alt="derp">
+> -# This message is marked as TRUE by Toby Fox.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1262446663457570961/2024-07-15_17-31-36.mp4?ex=6b26b193&is=6b256013&hm=8d64bec954ed9b5d020df6bcc569ca56e830d50b306d53b3148cbfe3875c93a5&">
+
+## 13th - 7 reactors
+6 🔥 | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1563598052294398022)
+- Posted at 2026-10-24 by **Hexa**
+- Pinned
+> switch 2 (deltarune 1.10) versions of chapters 1-5 + chapter select, apply to the windows pc version with chapter 5 0.0.253
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1563598049861697627/ounce_1-10_ch1.xdelta?ex=6b26b829&is=6b2566a9&hm=d17d8750198fe562cb15cc34759daae7db83efda0788f3a34aabf98a708f5bff&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/822237986863054860/1563598050193182931/ounce_1-10_ch2.xdelta?ex=6b26b829&is=6b2566a9&hm=7c5d1a7dcdbbe5f355cc404d27a272493ee65f929e5dc1337ce0a0b509160df6&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/822237986863054860/1563598050591776818/ounce_1-10_ch3.xdelta?ex=6b26b829&is=6b2566a9&hm=edeb01fee1efaee6d5d8bf3be17fbb0d487ac7aa93999e0989beda0ef07ba4f3&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/822237986863054860/1563598051006873640/ounce_1-10_ch4.xdelta?ex=6b26b829&is=6b2566a9&hm=c02bc3a86fed2e2a50fc5b3d0e5c7a18678bcee3084af00f2949a6edd5e54ad0&">
+<img height=420 alt="Attachment #5" src="https://cdn.discordapp.com/attachments/822237986863054860/1563598051333906452/ounce_1-10_ch5.xdelta?ex=6b26b829&is=6b2566a9&hm=d129a996d31ff2ee531336852e14eef6a7916c0108c3a432089c21b640dc2115&">
+<img height=420 alt="Attachment #6" src="https://cdn.discordapp.com/attachments/822237986863054860/1563598051996733610/ounce_1-10_chsel.xdelta?ex=6b26b829&is=6b2566a9&hm=6acb378ac3497e7d54a0c48abf61e0bf388c8a4d8c7915b17e19c4c68c17825b&">
+
+## 14th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1268283867132072011)
+- Posted at 2024-07-31 by **OceanBagel**
+> The year is 2025. The global banking system is in shambles because of the breaking of modern encryption by Undertale dataminers. Several members of Underminers are compelled to testify before Congress and reveal that they just wanted to look at the code for the dog casino.
+
+## 15th - 7 reactors
+7 😍
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1263756426652680203)
+- Posted at 2024-07-19 by **archie_uwu**
+- Pinned
+> undertale will be dumped in the year 10002024
+
+## 16th - 7 reactors
+7 🔥
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1263165686700576768)
+- Posted at 2024-07-17 by **Yokim**
+> Fixed the game, its booting again 🎉
+
+## 17th - 7 reactors
+7 ⭐ | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award"> | 2 📌
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1262442005267480656)
+- Posted at 2024-07-15 by **Yokim**
+- Pinned
+> Ripped files from the .sav format
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1262442003766055062/file8?ex=6b26ad3c&is=6b255bbc&hm=7e5ea0ade0f4d6fefd5342960b1ed99512e2d966fe130c71196ad97f54775fb0&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/822237986863054860/1262442004080496741/file9?ex=6b26ad3c&is=6b255bbc&hm=ccadb14a4ca6db8dd6976e2a4ad9b789c530cd1b7df2cc32b483685f081ce135&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/822237986863054860/1262442004546060318/config.ini?ex=6b26ad3c&is=6b255bbc&hm=f8326c62cb7cbb7d2c226e367645394d557a8e71457983560321ed8fa3ef4ceb&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/822237986863054860/1262442004957364254/file0?ex=6b26ad3d&is=6b255bbd&hm=6d8e25ae871f65297ac97f3379099268a9b274bec726d4a0019967310d629d5b&">
+
+## 18th - 7 reactors
+7 🔥 | 5 📌
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1262440821425438771)
+- Posted at 2024-07-15 by **Yokim**
+- Pinned
+> Here's my xbone save if anyone wants to take a peep at it btw
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1262440821102350346/undertale.sav?ex=6b26ac22&is=6b255aa2&hm=e73d8a39da0fae87b00b0ec6891e98d40afb64a4b94fc96df671d286f2320164&">
+
+## 19th - 6 reactors
+6 😭
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1563591579648786442)
+- Posted at 2026-10-24 by **NERS**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1563591578939957258/image.png?ex=6b26b222&is=6b2560a2&hm=ba323314f261280863ccd360c4eb6170ee791fa9f962c10176ddfa58a09f3274&">
+
+## 20th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1024875638512955392.webp" alt="ralseiyeah">
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1310924837190893609)
+- Posted at 2024-11-26 by **𝕀ℝ𝕌ℤℤ🂡**
+- Reply
+> https://github.com/Jacky720/UndertaleVersionSwitcher/tree/main/Convert%20To%20Anything%20Else/Switch
+
+## 21st - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1267183485777350656)
+- Posted at 2024-07-28 by **The Almighty Egg**
+> we leaking the thing 1 string at a time?
+
+## 22nd - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award">
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1263120722419519598)
+- Posted at 2024-07-17 by **Yokim**
+> Making good progress, code now lets me swap out the tempxvd & load licenses
+
+## 23rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/822237986863054860/1245349033137016893)
+- Posted at 2024-05-29 by **𝕀ℝ𝕌ℤℤ🂡**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/822237986863054860/1245349032981954600/twed3f06d4ra1.jpg?ex=6b2674aa&is=6b25232a&hm=1e1e13513f0d841bd9455da0a3298c31326ce8fd1eed4c6a6e6e745a39632af5&">
+

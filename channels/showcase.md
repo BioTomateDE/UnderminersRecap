@@ -1524,3 +1524,3168 @@
 - Posted at 2020-06-10 by **BeholdMaxine**
 <img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/720097583137292349/UNDERTALE_2020-06-10_04-09-38-366.mp4?ex=6b269062&is=6b253ee2&hm=411c0809ea475744c1ff0462d32fdbb5f05b4c32ebaad568f89dd0270950a154&">
 
+## 207th - 9 reactors
+9 🔥 | 2 🤍
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1579324530302652416)
+- Posted at 2026-12-07 by **advie**
+> this is the first thing i modded and it took me like 2 hours 😭
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1579324529963040929/image.png?ex=6b269556&is=6b2543d6&hm=f1a2bc70ca4b759a4d9591c7fb90e4992598588780bda5541200c814949a66e3&">
+
+## 208th - 9 reactors
+9 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1569701248221847646)
+- Posted at 2026-11-10 by **Harluf 🎄**
+> Toriel Faces!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1569701247479447623/Toriel_faces.gif?ex=6b2682b5&is=6b253135&hm=81eed91f21dcbbb5441603cdc3959fb91a7fb2dc76cafe5a8e2a0b81ba566000&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1569701247806738442/Toriel_faces_glasses.gif?ex=6b2682b5&is=6b253135&hm=e2115efa12e98749232dab1a4ee1d61d82570964e4f0757ef2e5d8abd2b5d449&">
+
+## 209th - 9 reactors
+8 🔥 | 1 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1565579316312547351)
+- Posted at 2026-10-30 by **techo skill**
+> platformer perspective shift recreated in gamemaker
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1565579316077662268/Pixel_Game_2026-10-30_01-12-28.mp4?ex=6b26ad1c&is=6b255b9c&hm=3cfef153a51a97f48696d0f1442127af4d9ffd729b91d23b5e8298474bc75b34&">
+
+## 210th - 9 reactors
+9 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1552076413761224745)
+- Posted at 2026-09-22 by **Gelo**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1552076413337870346/2026-09-22_22-56-46.mp4?ex=6b26550d&is=6b25038d&hm=e9a520581ea9c21f1cea848ab231cb98027b630dbafc9009514280cdecfa81a9&">
+
+## 211st - 9 reactors
+9 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1545907632563429386)
+- Posted at 2026-09-05 by **Jam**
+> Howdy party people <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1432795325151838289.webp?animated=true" alt="wavey">  got permission to do this from Grossley so I figured id give this a shot.
+> 
+> If you're a fan of Undertale Yellow: id like to invite you to a fangame team thatd be a love letter to the project
+> 
+> "Clover!Swap" - an alternate universe where Clover and Frisk swap places as the 7th and 8th humans to fall into the Underground. the main idea for the project is to explore how Clover would interact with the undertale cast differently compared to frisk. 
+> 
+> But this isnt just a reskin project. itll have its own identity. new character designs for everyone, extra additions to familiar areas, even completely rewriting scenes to have its own pacing, without being under the pressure of fitting certain "requirements" undertales main narrative has for its plotpoints. theres even plans to explore some backstory about clover themself, based on hints of their surface life that UTY provides.
+> 
+> progress is going really well, a lot of dialogue, sprites, and songs are done. so id say we're about... 70% of the way finished with the Ruins demo
+> 
+> but some help is still gonna be needed along the way. if any coders here are looking to help out, everyone on the team would look forward to having you join us in making this project come to life 🫡 
+> 
+> theres only a handful of sprites and songs i can share without it being too spoiler-y, but i hope it catches your interest enough to want to give it a shot.
+> 
+> if you want to know more about this project in detail, **please send me a friend request and/or a DM** so we can discuss it there. i'll take all the help i can get. 🙏
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907627341516861/image.png?ex=6b264d6b&is=6b24fbeb&hm=117cb3e92cfa71733e6f52b116d1b699fd10d9dea6197fae4cf62dfbb1ebc51a&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907627949822003/image.png?ex=6b264d6c&is=6b24fbec&hm=cdcf10a0fa48ebb93ba02edaaad495310a5730200a87626efad5c66634defaec&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907628343828500/image.png?ex=6b264d6c&is=6b24fbec&hm=2a43ad845658ff2a86baff996abf96dcfb5b2df75550f07241c59e8a38382929&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907628754997248/HBZYldNawAAGqqc.png?ex=6b264d6c&is=6b24fbec&hm=70d676f17ee4884de1b01150b6380c6080b5e08bd36edaaec2cfaa72529a98d4&">
+<img height=420 alt="Attachment #5" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907629220569198/HGnjxKXacAAADJx.png?ex=6b264d6c&is=6b24fbec&hm=727877ceeaa0da51d2f5c97599fe9f965f0ad9c89d8365c4e9f1138019a28285&">
+<img height=420 alt="Attachment #6" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907629618896926/HGnjxKDaYAA-mFI.png?ex=6b264d6c&is=6b24fbec&hm=85cc1d2ba8da6ff7d8382c80c2e84992786496c44105e7bfc65eed2c86c2d797&">
+<img height=420 alt="Attachment #7" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907630063489044/CloverSwap_OST_-_Tending_to_a_Different_Flower.mp3?ex=6b264d6c&is=6b24fbec&hm=4d6b86e4c925e19efc04b77bfdb0672b0ce3a0bc16291f7cc25b1249208fab7f&">
+<img height=420 alt="Attachment #8" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907630520803368/CloverSwap_OST_-_Ruined_Sanctuary.mp3?ex=6b264d6c&is=6b24fbec&hm=58441725258fd968a00c9e7e367874cc99aae048322d81d216c47354a62879cb&">
+<img height=420 alt="Attachment #9" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907631317848104/Vedia_Shop_Remastered.mp3?ex=6b264d6c&is=6b24fbec&hm=810c770c9581e678848d394da4467fbff23dd5f705b8064b33622722a4a923a5&">
+<img height=420 alt="Attachment #10" src="https://cdn.discordapp.com/attachments/604807820650741791/1545907631896399892/CloverSwap_OST_-_Small_Talk.flac?ex=6b264d6d&is=6b24fbed&hm=6c743d104bc06c23ddd3138f723111ab2776f48ec0227b7a07ec7ef462120d7a&">
+
+## 212nd - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1532370349532905502)
+- Posted at 2026-07-30 by **imadedmans**
+> Currently in the midst of recreating the deltarune dialogue system in Godot 4.6, so far I've added all the big things like custom mugshots and audio blips, text skipping via the X button and the ability to control timings by simply having "<t=...>" in the dialogue line.
+> Planning to add CSV to dialogue conversion, as well as multiple choices soon
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1532370349021335784/DeltaruneGodotDialogueTest.mov?ex=6b267e19&is=6b252c99&hm=26a1232a7c883176680066ccec3663d55096062df12bf0f62bcbffd07ab42819&">
+
+## 213rd - 9 reactors
+9 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1511906742013788241)
+- Posted at 2026-06-04 by **techo skill**
+> ch6 concept
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1511906741699346472/image.png?ex=6b2688a1&is=6b253721&hm=9edc9e48ce8df938b59b69e1cefe0e9375de84401da289715ee0da6432f38308&">
+
+## 214th - 9 reactors
+3 🇦 | 6 🇧 | 1 🇨
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1496372271647035554)
+- Posted at 2026-04-22 by **obj_techoskiller2**
+> guys which border should i use for my engine test zone?
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1496372270707511357/image.png?ex=6b26b586&is=6b256406&hm=579a17f66a2801244b807e6db4de5d21b68fd7a02143488d286e857a5e866021&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1496372271068217477/image.png?ex=6b26b586&is=6b256406&hm=93561fe9dfdd31699d22439adff597adff54e3069a51cf8fbaa1fc61e18278f6&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1496372271411888209/image.png?ex=6b26b586&is=6b256406&hm=a5774c0585082548b6692af42c6a6430f4aab71f6efce8802bc408b61d1e2726&">
+
+## 215th - 9 reactors
+8 🔥 | 2 ⭐ | 1 🥺 | 1 🐸
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1483949678704853134)
+- Posted at 2026-03-18 by **obj_techoskiller2**
+> i was changing the battle system in the deltarune engine i use so i could make a 6-8 party support, but then i realized i copied remoterune interface😭 not like i'm actually gonna use this tho, i'm just doing it for fun
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1483949678075576340/image.png?ex=6b265715&is=6b250595&hm=1e11b411b566a562041d16b5889ccb4590281deb7f790b08e5c9ddee6602c0c3&">
+
+## 216th - 9 reactors
+9 ⭐ | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1467569937332830249)
+- Posted at 2026-02-01 by **Harluf 🎄**
+- Reply
+> Core preview (unfinished tileset and geno frisk hat bug)
+> - *Undertale Full of Love*
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1467569935395062047/Core_music_wip_preview.mp4?ex=6b26bc82&is=6b256b02&hm=107b553714c6ec8859e14cc54379a1830108107e9381b1518160ffbef26d0725&">
+
+## 217th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1429211816415985735)
+- Posted at 2025-10-18 by **TarkanTheDragonBird**
+> Did opened a dark fountian in the ruins? [Filler]
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1429211816155680859/image.png?ex=6b2646fa&is=6b24f57a&hm=1bc4b28e2ae31faedaffac44444323288a9e1eece67d4c095021a13b8e014a23&">
+
+## 218th - 9 reactors
+6 🔥 | 7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1418631705362956542)
+- Posted at 2025-09-19 by \@Deleted User
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1418631703932702952/-t3sodo.jpg?ex=6b26adbb&is=6b255c3b&hm=fb2267fa9ca6c8945d5f2d8437a6abc4782f27f7fc457e07791648a8c2e4992f&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1418631704813240330/-arkitx.jpg?ex=6b26adbb&is=6b255c3b&hm=4c5679740e7ee77e4027ab904a4e7fceff20f6e5a011d8d5d76184f2de7d5924&">
+
+## 219th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1415836675791388703)
+- Posted at 2025-09-11 by **༺𖤐𝑆𝐴𝑃𝑃𝐻𝐼𝑅𝐸𖤐༻**
+> Pretty much almost finished
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1415836675506180136/Screenshot_2025_9_12_1_7_8.png?ex=6b2665e8&is=6b251468&hm=91da9474e4df3824359374f27cff2585055e86d5d2371f1583b94337f42b5919&">
+
+## 220th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1409439013990957106)
+- Posted at 2025-08-25 by **Xpressional**
+> this is probably the worst thing anyones uploaded in this channel but i wouldnt know i basically just got here https://discord.nfp.is/oQc
+
+## 221st - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1408660488446939286)
+- Posted at 2025-08-23 by **lolchick**
+> https://youtu.be/uAsahVPtvcQ
+
+## 222nd - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1407058492937867274)
+- Posted at 2025-08-18 by **looygi**
+> https://cdn.discordapp.com/attachments/510566607815442453/1406829261087576135/2025-08-17_22-21-02.mov?ex=68a3e359&is=68a291d9&hm=57f0ba0eebb28fa4ad75fb66546850f2652d9f2292c3444a42df8342de08948c&
+
+## 223rd - 9 reactors
+9 🔥 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1403883472468312064)
+- Posted at 2025-08-09 by **mc-intosh**
+> menu where you can choose different "modifiers" for my online multiplayer mod, basically, they change how you play the game and for playing with them you can unlock characters, weapons, armors etc.
+> basically everything you see here is fully (and i mean fully) modular, with colors, icons, text all being very easy to modify down the line to fit the needs of any modifier
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1403883472258334740/image.png?ex=6b266b1e&is=6b25199e&hm=172c853c9299fe72c5dab10b1a98a2c57f930f6fcb95ec76134545d6e0e05dd5&">
+
+## 224th - 9 reactors
+7 ❤️ | 4 ⭐ | 4 💖
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1398894028744818740)
+- Posted at 2025-07-27 by **lily**
+> my new deltarune oc his name is willson and he appears when you've been playing for an extended period of time and likes to move their legs alot encouraging the player to get out and have fun!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1398894028262736052/image.png?ex=6b26b956&is=6b2567d6&hm=a3901d269900a529ed0264ba8b598d438531f819c032bc79973e5594ccb92f99&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1398894028765925526/image.png?ex=6b26b956&is=6b2567d6&hm=e41a9825f3f879bdeba02181b26e573e8f385cf1d673a44c98ba1cb575bf9021&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1398894028992544798/undertale_box_stack.png?ex=6b26b956&is=6b2567d6&hm=742babd9558cc3a13272df6d8133ad0020839f60c2e03ff1794fe8c191f31907&">
+
+## 225th - 9 reactors
+7 ⭐ | 7 🔥 | 5 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1398627789862735913)
+- Posted at 2025-07-26 by **Ninjacat25 (Neon’s Husband)**
+- HAS_SNAPSHOT
+
+## 226th - 9 reactors
+9 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1395560589840879748)
+- Posted at 2025-07-18 by **Choboy46**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1395560589396545576/FOUNDATION_SHARP_DEBUG_2025-07-17_20-19-12.mp4?ex=6b267654&is=6b2524d4&hm=5e357660edd346e09458bb05f566ffde2118f00d5c63f7676bfc25e96d342b44&">
+
+## 227th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1391686012580659220)
+- Posted at 2025-07-07 by **-«★ amoeba ★»-**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1391686012329263145/spr_face_r_dark.png?ex=6b26de59&is=6b258cd9&hm=efe48242c57378107e1c2dfe4a229fc80e4333a4ceac9262692f33462d4cde40&">
+
+## 228th - 9 reactors
+1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 6 ⭐ | 5 🔥 | 2 🥹
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1390463422990123130)
+- Posted at 2025-07-03 by **lily 🐕**
+> (emerges from room heaving, covered in blood) i made a stupid cutscene :)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1390463417009307698/2025-07-03_22-46-15.mp4?ex=6b266038&is=6b250eb8&hm=ec61eb05ba6a25722de6d5139cfbd5e51707a357f47edac2808f58d74da63648&">
+
+## 229th - 9 reactors
+8 🔥 | 2 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1389600661569540116)
+- Posted at 2025-07-01 by **Galfriend**
+> my take on unsillouetting them
+> i didn't want to just use the same hue dess design, i was more trying to do it based off of Noelle's genes based from their parents
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1389600660575490058/image.png?ex=6b268877&is=6b2536f7&hm=0800de96ceaa9fa9cd63489d795fc3a717e6e7bab5473862b04d4b86a899202f&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1389600661099905034/image.png?ex=6b268877&is=6b2536f7&hm=61d8117bf8f2a54c6d479d55221db06f8093f0722a454f26babbbf63adcb9900&">
+
+## 230th - 9 reactors
+8 ⭐ | 3 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1389428057743298731)
+- Posted at 2025-07-01 by **lolchick**
+> mild spoilers (music)
+> 
+> funy manual done
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1389428057105891459/2025-06-30_23-07-59.mp4?ex=6b269077&is=6b253ef7&hm=832315a69aae99395a04efd56a1a1e981e18a6b92db46fbe04b0a1e87fe1d8dc&">
+
+## 231st - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1387159987557761164)
+- Posted at 2025-06-24 by **~ Chrono Sariel ~**
+> Felt inspired by those old pre-chapter 2 genocide route videos to make a semi "modern" interpretation of the idea for shits and giggles. I guess it also gave me an excuse to make a sideways variant of the kneeling sprite for Ralsei as well.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1387159987314495558/BITTERCOLDlarge.png?ex=6b26e1e9&is=6b259069&hm=52a54bb6fe1677232abdf79a94f78e6a03e47f7f6fe33b452bf48e25c4dce0d8&">
+
+## 232nd - 9 reactors
+9 ⭐ | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133350449164.webp" alt="Delete_This">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1384886710231498924)
+- Posted at 2025-06-18 by **TrueFace [🌇]**
+> DELTARUNE ANIMATION!! (chapter 4 spoilers) ||https://fxtwitter.com/_trueface/status/1935325167158444435||
+
+## 233rd - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1384170574519079023)
+- Posted at 2025-06-16 by **lily 🐕**
+- Reply
+> https://gamebanana.com/mods/600897
+> i figured it out :)
+
+## 234th - 9 reactors
+1 🪥 | 5 Ⓜ️ | 5 🇮 | 5 🇰 | 5 🇪 | 5 ⭐ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1345736333590528102.webp" alt="puppy_pleading">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1379143081055621163)
+- Posted at 2025-06-02 by **Santa/AUTM**
+> woops
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1379143080770539670/2025-06-02_17-48-53.mp4?ex=6b26b895&is=6b256715&hm=ea32a1169c8be7c2823b502d5d5b9bd3f823b66c5c776c6a2afc213c906ef631&">
+
+## 235th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1373060069775904898)
+- Posted at 2025-05-16 by **Choboy46**
+> wow progress
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1373060069339431025/2025-05-16_17-58-31.mp4?ex=6b265816&is=6b250696&hm=c400943104d4d54936bbbeab572c0118a4c33e81d83dda89b883f35dfe47a101&">
+
+## 236th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1356762152186155191)
+- Posted at 2025-04-01 by **J**
+> FUCK this is way too hard... Should be called Undertale Impossible Mode...
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1356762151892549782/image.png?ex=6b2660f8&is=6b250f78&hm=d5d6b5a3e8c81692d731fe72a177e801cfc8ee19dea63fbc45b4759d4e4d877a&">
+
+## 237th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1342530566221991998)
+- Posted at 2025-02-21 by **Choboy46**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1342530565772935348/FOUNDATION_SHARP_DEBUG_2025-02-21_11-16-16.mp4?ex=6b26ae05&is=6b255c85&hm=55755b75bd01d0dbedab9acfe7ecf7f3e8296af84b9a82dd6ce636304298038c&">
+
+## 238th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1340864946979864657)
+- Posted at 2025-02-17 by **J**
+> https://youtu.be/y_2uWBmThfo?si=uvVzVRtRamJpVETA First teaser!! Yay!
+
+## 239th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1280981089929662596)
+- Posted at 2024-09-04 by **Misadique**
+> I have decided to start trying to make hometown into a single room. This is a small beginning but I still wanted to show it because I'm inexperienced in UTMT so it took a bit to figure out some stuff <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/808424046278606868.webp?animated=true" alt="jevil_hyperchaos">
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1280981089229209781/DELTARUNE_2024-09-04_21-58-07-500.mp4?ex=6b26e29b&is=6b25911b&hm=6f030cebb17f7d4d02cb368ddf91781c7c3aa218135ed92a9f4862e8488ac97b&">
+
+## 240th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1272615607816294442)
+- Posted at 2024-08-12 by **Doru**
+> https://x.com/IamDoru1/status/1823055816519295080 I was playing the Undertale True Pacifist route and got this ending, wtf is this
+
+## 241st - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1268392372564135997)
+- Posted at 2024-08-01 by **lolchick**
+> very wip
+> 
+> (go to 1:02 for the showcase lol)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1268392370869899324/2024-07-31_23-15-28.mp4?ex=6b269232&is=6b2540b2&hm=19bf31c46536fb5131985990b5e83616aa29e3cedbfd10aad24aa75e3bc2a042&">
+
+## 242nd - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1253773845140340816)
+- Posted at 2024-06-21 by **lolchick**
+> i am [cooking](https://cdn.discordapp.com/attachments/1227349544090599435/1253771766870966423/2024-06-21_14-59-54.mp4?ex=66771173&is=6675bff3&hm=dd7987d3a6c08b381d18800ecb578cc1a7563790878e23afcb9c87c01b9ca15d&) let me cook
+
+## 243rd - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1247974450423533669)
+- Posted at 2024-06-05 by **SleepyHeadLBP#7569**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1247974449584799804/UNDERTALE_2024-06-05_14-03-48.mp4?ex=6b26c747&is=6b2575c7&hm=88575ef8c1aa90d8b2221df1bc7697b4005be020d4bd3e883da8437ad4df4aae&">
+
+## 244th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1245468346607079455)
+- Posted at 2024-05-29 by **minez2014**
+> I'm making a mod where you can absorb the souls of the fallen, and become stronger. It's a WIP and I really want to add more things to it so, here is what it looks like for right now. Enjoy <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/921245796433793056.webp" alt="derp"> (also thanks to <\@616838468001202186> with helping me with adding the choice options in battle) (and before anyone says anything like "Well actually normal monster souls cant persist after death 🤓 " well I'll give a good explanation, it's because I can. <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133765685277.webp" alt="susie_irl">)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1245468346376388619/Soul_Absorbing_Mod_WIP.mp4?ex=6b26e3c9&is=6b259249&hm=988ec80a8eadd7ba638872b28041459d3a3ffedaffdc6e9fdfc347b7d62abadd&">
+
+## 245th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1238221445465637007)
+- Posted at 2024-05-09 by **Ally**
+> omori spoilers //
+> i recreated the chapter 2 window cutscene in chapter 1 code. it sucked to do
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1238221445130358935/SPOILER_DELTARUNE_Ld5fNRONQG.mp4?ex=6b26e495&is=6b259315&hm=0df64f3308068c11a2e24bbbcb3d8f52ea431122d0a613f1407f40e829c0dc63&">
+
+## 246th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1158186070471618690)
+- Posted at 2023-10-01 by **MDTravis (on break)**
+> Today's progress (so far): Load times have been significantly reduced! I've combined panels 2, 3, and 4 into one art file, and used a much faster decompression method on panel 4 (which also has the panel 5 and 6 art included).
+> I have also confirmed the ROM runs on hardware. The video you see is the game running on a real American Sega Genesis.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1158186066713526362/2023-10-01_19-34-13.mp4?ex=6b266c94&is=6b251b14&hm=77b17ae29e32efb24be5267307445cff4de57f6c6738971d7a3938c7d805fbae&">
+
+## 247th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1095602759241322506)
+- Posted at 2023-04-12 by **greenhead352**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1095602758683471943/PizzaTower_2023-04-12_11-52-27-305.mp4?ex=6b26d2d4&is=6b258154&hm=666faaa0a5e07ec801b06fe96ef13bb6e4203e0da055b63cd955c8af2692f1a6&">
+
+## 248th - 9 reactors
+9 ⭐ | 3 👍
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1088936274536177835)
+- Posted at 2023-03-24 by **lolchick**
+> Finished my custom error log screen!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1088936273919619102/2023-03-24_18-19-45.mp4?ex=6b264d2f&is=6b24fbaf&hm=608de383021aa9ee790cca22a25063c67f724738587195437affcc0ccd9a1143&">
+
+## 249th - 9 reactors
+9 ⭐ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133765685277.webp" alt="susie_irl">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1068201637841211462)
+- Posted at 2023-01-26 by **Riverstar**
+> Existence of a yiiker
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1068201637358874624/Kristal_2022-07-12_18-44-42-1.mp4?ex=6b26accc&is=6b255b4c&hm=897a7bc89ecaad3f27044714e0628eb4013f4153513c6e125e65e8893775101f&">
+
+## 250th - 9 reactors
+4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893134093699665951.webp" alt="berdly_shock"> | 9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1062200483797811280)
+- Posted at 2023-01-10 by **lolchick**
+> i told ya gaston would show up
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1062200483344830504/2023-01-09_23-42-43.mp4?ex=6b269889&is=6b254709&hm=78ee800be79a4334b710e82be77468c488b00b755af731d4fdf81af9210d9e40&">
+
+## 251st - 9 reactors
+9 ⭐ | 7 📌
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1060627856029401128)
+- Posted at 2023-01-05 by **lolchick**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1060627855781941338/2023-01-05_15-35-37.mp4?ex=6b26ceaa&is=6b257d2a&hm=f2325817eb370e143d6340b1577b78270d43711b51edac9b6338389822bb610d&">
+
+## 252nd - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/901159737519910963.webp" alt="BetterSpamtroll">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1056225214196887573)
+- Posted at 2022-12-24 by **BirdBrainedBastard**
+> Hes clearly ok, just sleeping.
+
+## 253rd - 9 reactors
+9 ⭐ | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133350449164.webp" alt="Delete_This">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1035625083479269416)
+- Posted at 2022-10-28 by **greenhead352**
+> my first mod (sand)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1035625083189870763/DELTARUNE_2022-10-28_23-43-48-021.mp4?ex=6b26d084&is=6b257f04&hm=8cc0e9ea15e1d98fe928c9d359561eea417fd16591f796868158366d3389a1fd&">
+
+## 254th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/980336567061217370)
+- Posted at 2022-05-29 by **I'm an issue**
+> wrote my first shader today
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/980336566159421470/Runner_DmKRS1Ev3J.png?ex=6b26b9d3&is=6b256853&hm=b9e173e482b56d6994532a3fa131039df8037d7ad6e71ca2af575c0c7f8aa32d&">
+
+## 255th - 9 reactors
+4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/875740817904504874)
+- Posted at 2021-08-13 by \@Deleted User
+> _Now with less stupid mistakes!™️_
+> https://www.youtube.com/watch?v=uhihqhu8_Qk
+
+## 256th - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/767281773804781568)
+- Posted at 2020-10-18 by **blaize.mayes**
+> Tadaaaa~
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/767281772210814986/2020-10-18_02-01-12.mp4?ex=6b26d515&is=6b258395&hm=7703b628cf48ce3704d35b57f76b7dda5b008f7b5b346aaeccac2d9c51fc089b&">
+
+## 257th - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/755751019199070239)
+- Posted at 2020-09-16 by **adamvaktipro**
+> Flowey pisses.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/755751018851074048/2020-09-16_14-22-08.mp4?ex=6b26697c&is=6b2517fc&hm=8ebe861a6d01d8f62addf4a60ba954bf60840091118ebfe8fbc21e1bf6d13147&">
+
+## 258th - 8 reactors
+4 ❤️ | 3 🔥 | 2 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1581711065090101330)
+- Posted at 2026-12-13 by **Chanelifty**
+- Pinned
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1581711064834244730/damn_bros.mp4?ex=6b26b238&is=6b2560b8&hm=dcb283c17e2545cb191f27db38160697b9d51c86fb3002f9d9f969c054fcf7e5&">
+
+## 259th - 8 reactors
+8 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1577849728245178378)
+- Posted at 2026-12-03 by **Suko**
+> been workin on a mod
+> dont wanna share much about it cus its pretty big lol
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1577849727884722326/image.png?ex=6b267dd2&is=6b252c52&hm=99cee7c86ecc850bc1f2ed476d77639238ab44ce1cef451c8fd367bd9d87105b&">
+
+## 260th - 8 reactors
+8 🔥 | 3 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1573836372056219779)
+- Posted at 2026-11-21 by **JOLLY Sens#2011**
+> Well...this is awkward.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1573836371666407454/IMG_20261121_235846.jpg?ex=6b266497&is=6b251317&hm=b827b697306298f145fa55f47e26e17e6d774f80111c2a9a64bb939d34ff269c&">
+
+## 261st - 8 reactors
+8 🔥 | 2 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1565518370529476829)
+- Posted at 2026-10-30 by **techo skill**
+> im still working on this i promise🙏
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1565518369950666762/image.png?ex=6b267459&is=6b2522d9&hm=f6e0d6f3a5a5416f13f5bed3055b25bd9624aa5ce287649c776a45308bb0d507&">
+
+## 262nd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1542702661659263088)
+- Posted at 2026-08-28 by **J**
+> From the latest Hard Mode: Director's Cut Progress Report
+> https://youtu.be/wpenyd8CAb0?si=q6Uft4YsWpPCV4Fw
+
+## 263rd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1541546130272419962)
+- Posted at 2026-08-24 by **update**
+> Tenna Editor 0.14.0 comes with the new save sharing feature
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1541546128539910255/0bfwv0n.mp4?ex=6b264175&is=6b24eff5&hm=7b08233bd32cc24a19ad1eac2f5e97867c4a5cb0a727a5bdf300cf57484f54aa&">
+
+## 264th - 8 reactors
+8 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1541191243013427241)
+- Posted at 2026-08-23 by **Orange**
+> CHAPTER 6.
+> SIDE B.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1541191242447323196/CH6_SIDEB_DONOTSHARE.mp4?ex=6b264872&is=6b24f6f2&hm=efbb91ddabcef230d48e02fcde1d3f4f4f8d1d6d97f7ce2e6ff70bcd97ab5f45&">
+
+## 265th - 8 reactors
+7 🥺 | 4 🔥 | 2 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1537358349711183883)
+- Posted at 2026-08-13 by **update**
+> this and more new cool ui stuff in tenna editor 0.13.0 (released now)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1537358349547479110/9f0hhtj.gif?ex=6b26d749&is=6b2585c9&hm=6114f83cd22be69faabb71d7f39832893094c736cc1adc377ed9b9ad07c928bc&">
+
+## 266th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1534280414925946880)
+- Posted at 2026-08-04 by **Hexa**
+> working on a battle rematch mod (it's mostly done, i just need to backport it to all the other chapters and test it more)
+> if someone's already made this i couldn't find it
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1534280414062182641/2026-08-04_20-20-11.mp4?ex=6b26d97c&is=6b2587fc&hm=a3ec785e92c2eda32fe253929739053f17c75ac8d448fa8d758a004505f41d6e&">
+
+## 267th - 8 reactors
+8 🔥 | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1523034299811627231)
+- Posted at 2026-07-04 by **༒ • ✧ N̷Y̷X̷ ✧ • ༒**
+> Config Menu
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1523034299782135882/game_2026_7_4_20_30_26.gif?ex=6b26ce39&is=6b257cb9&hm=1a3f5782c56b43bf89d8f32ee2e43e4a22aec44b2c923ae6f44b9d2fb8e742cc&">
+
+## 268th - 8 reactors
+6 🔥 | 7 ⭐ | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1514680439435034746)
+- Posted at 2026-06-11 by **techo skill**
+> I got chapter 5 early yall!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1514680438990569533/DELTARUNE_Chapter_5_2026-06-11_13-50-51.mp4?ex=6b26bc96&is=6b256b16&hm=efd4640e784c9a687da017407a4fac7ff3ec4db2cf1c618812e9a0972274f6d8&">
+
+## 269th - 8 reactors
+2 ❤️ | 8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1514372817322250411)
+- Posted at 2026-06-10 by **update**
+> what do you think about this kind of structure? flags categorized by the stage of the game.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1514372816982769704/image.png?ex=6b2646d7&is=6b24f557&hm=6453e4c3d3529284360242acf27c2cfbe226e43b7e7fe3ae46ea4664fa9dd9ae&">
+
+## 270th - 8 reactors
+7 🔥 | 1 ❤️ | 1 🩵
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1493617181789786122)
+- Posted at 2026-04-14 by **Timuritto**
+> Added custom heart break sprites for each human soul. I always felt the vanilla version was kinda illogical
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1493617178983796757/yellow_soul.gif?ex=6b2692e5&is=6b254165&hm=4ff4068862feda00b603224b4e153cf029638bd6eb6cc4a527741f2b7ee78570&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1493617179541770381/green_soul.gif?ex=6b2692e5&is=6b254165&hm=f88ba0488f40c8e6c47fc128c2179c7a9b5d161cdea0d3e6c86a1f33f93d99be&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1493617180284289024/purple_soul.gif?ex=6b2692e5&is=6b254165&hm=0063bb4dd7a1f0a9092727f07269ecf29b55ef0777fe6bc4a4b092b83491cc31&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/604807820650741791/1493617180661645393/blue_soul_up.gif?ex=6b2692e5&is=6b254165&hm=e22dcdaf3d80e90b6b84f97053e15a9a991aa77866624ee72e1f27bd02ffb86f&">
+<img height=420 alt="Attachment #5" src="https://cdn.discordapp.com/attachments/604807820650741791/1493617181022490774/blue_soul_left.gif?ex=6b2692e6&is=6b254166&hm=59ee1b814108f3ed52252f09c4ebb13831e4b0617462586c72b7d0964fd73508&">
+<img height=420 alt="Attachment #6" src="https://cdn.discordapp.com/attachments/604807820650741791/1493617181450174464/blue_soul_right.gif?ex=6b2692e6&is=6b254166&hm=f378f0da4530f0f66805ae7c70bdf560e23152a50399711085ecac1fa254b5ea&">
+
+## 271st - 8 reactors
+6 ⭐ | 6 🔥 | 2 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1490271666738036747)
+- Posted at 2026-04-05 by **NERS**
+> https://www.youtube.com/watch?v=yM_IzJard-g I've made a video going over no less than 144 bugs and weird quirks in DELTARUNE as of right now!!! Go watch, I promise there's at least one thing in here you didn't know about!
+> Thx to <\@477902517905391645> <\@1005194880508776599> <\@142840842493624321> <\@1197714132422643762> and 3 other people that aren't in here for some of these!
+> (Also there's more in a comment i made lol)
+
+## 272nd - 8 reactors
+8 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1489738120542031983)
+- Posted at 2026-04-03 by **Spiny**
+- HAS_SNAPSHOT
+
+## 273rd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1486602053043355799)
+- Posted at 2026-03-26 by **Ellie!!!!**
+> I really like homestuck, how could you tell?
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1486602052543971388/2026-03-25_23-31-38.mp4?ex=6b26c2cd&is=6b25714d&hm=7773604376455cde978d99f8b2ee7a360fb7d458ac6f6600f558351a9538a454&">
+
+## 274th - 8 reactors
+4 🥺 | 7 ⭐ | 2 🐸
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1485816423384088576)
+- Posted at 2026-03-24 by **SandKing**
+> i have been making a new game... its inspired by earthbound. i might name it earthbound 2
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1485816423019188254/My_Movie-1.mp4?ex=6b268a20&is=6b2538a0&hm=b4ee7d2e5f61b8b7e7747e6901f5291f0479c912cb67bda2399118406e086804&">
+
+## 275th - 8 reactors
+8 ⭐ | 6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1476697388927422494)
+- Posted at 2026-02-26 by **Chryss the Crystalball**
+- Reply
+> hello my name is the idea bouncer and the spriter can I help
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1476697388675629199/A5D5AD0F-E240-447C-8D58-5F9D5503A8C2.png?ex=6b2652dd&is=6b25015d&hm=374c0a9d0caf582265f68a8c461629aebb3c848309b09e09db67704da954212e&">
+
+## 276th - 8 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/902230256000319579.webp" alt="noelle_WAH"> | 5 🫰
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1465898847153684571)
+- Posted at 2026-01-28 by **lolchick**
+- Reply
+> Progress update
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1465898846319280198/2026-01-27_23-35-34.mp4?ex=6b2696f0&is=6b254570&hm=b507be1c57595826f16b760cb63b8e0d9f78ed8915601d6e831da9cbd087f7a5&">
+
+## 277th - 8 reactors
+8 ⭐ | 5 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1451212049526034577)
+- Posted at 2025-12-18 by **TarkanTheDragonBird**
+> Welp I'm almsot done with the office design... the only things left I have to do is the storage room thing and the TV.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1451212049215393794/SPOILER_image.png?ex=6b268d8a&is=6b253c0a&hm=fb18c05a6cee902beb9514c63a0d602180205e0181f126caec141b85d2a3491f&">
+
+## 278th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1449229219593715713)
+- Posted at 2025-12-13 by **EP1CxEMAN08 (Ethan)**
+> A custom spell, Spear Blast, I made for my mod.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1449229219073626174/Spear_Blast_Teaser.mp4?ex=6b269723&is=6b2545a3&hm=fe02dce628e9160dcb0f07d3ecba02f43e3653eb0dad914d54c95a1b2f78d9b8&">
+
+## 279th - 8 reactors
+7 ⭐ | 4 🔥 | 3 ☃️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1443710022533124238)
+- Posted at 2025-11-27 by **Harluf 🎄**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1443710022021546114/UNDERTALE_2025-11-27_21-59-38.mp4?ex=6b26497c&is=6b24f7fc&hm=6b5fea9aab25a72d23e972e73122e0c45b9df68425fc8685cb3e32276207bab8&">
+
+## 280th - 8 reactors
+8 ⭐ | 4 🔥 | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893196687315705856.webp" alt="RalseiWeed"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1013123736330834021.webp" alt="sans_weed">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1441423521543880724)
+- Posted at 2025-11-21 by **cyphis**
+- Reply
+> My sincereste apologies my adversaries... I had a battle plannede but I took a big ol' whiffeth of this blunt tenna handed me and now I can't bringe myself to fight...
+> tenna pass me another doobieth 🚬
+
+## 281st - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1439744465953751210)
+- Posted at 2025-11-16 by **scientists discover the Hi**
+> the most substantial thing ive added to undertale and basically a compilation of what ive learned so far, thank you to everyone that has helped me!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1439744465530257479/rfdPo3j.mp4?ex=6b265cc5&is=6b250b45&hm=84e05f44517763d626a0505706e125d01f5eba438be233de3db664a5bbf35a54&">
+
+## 282nd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1426640201744388236)
+- Posted at 2025-10-11 by **ItsBaZs**
+- Reply
+> https://cdn.discordapp.com/attachments/1186335036350402651/1426639298480046255/2025-10-11_11-32-45.mp4?ex=68ebf4e2&is=68eaa362&hm=0e17ece6b0711eecbb29d6046e8dcceb78dfb4fff2750631fcb6503462ee1ecf& also god damn deltarune's writing system is so painful to use
+
+## 283rd - 8 reactors
+7 ⭐ | 3 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1426312138254717020)
+- Posted at 2025-10-10 by **lolchick**
+> modified sans's last attack heavily inspired by the 10th anniversary fight
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1426312137575235654/2025-10-10_17-50-59.mp4?ex=6b264671&is=6b24f4f1&hm=37668214e97000d0fe91a5447f728799823d7f283ea27cf99976124c310a6e49&">
+
+## 284th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1421945186442809505)
+- Posted at 2025-09-28 by **"Yume"**
+> https://discord.com/channels/566861759210586112/566861759210586114/1419542099941920788
+> ... So we actually agreed.
+> 
+> https://gamebanana.com/wips/95884
+
+## 285th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1419939247917502555)
+- Posted at 2025-09-23 by **SpringierTrain**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1419939247145615390/2025-09-23_16-50-29.mp4?ex=6b26d239&is=6b2580b9&hm=ec3a94107845e793f2a1ec740a0093fcf7d2a4e1538ee5a688fa6ba664bc32bd&">
+
+## 286th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1419913373230825633)
+- Posted at 2025-09-23 by \@slushiepawp
+> * first attempt at a custom border
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1419913372912189522/Untitled1202_20250923000808.png?ex=6b26ba20&is=6b2568a0&hm=b53b711ac9f20ce9d314eb4d0f6347d67e1715ce03a7188fbb2edeeb4be0b55c&">
+
+## 287th - 8 reactors
+7 🇺 | 7 🇳 | 7 🇩 | 7 🇪 | 7 🇷 | 6 🇹 | 7 🇦 | 7 🇱 | 6 3️⃣
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1419772159370199050)
+- Posted at 2025-09-22 by **yoya252**
+- Reply
+> videogame
+
+## 288th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1417434908036435968)
+- Posted at 2025-09-16 by **Egochka knightlines 11**
+> moonwarmer take
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1417434907659206686/image.png?ex=6b2647a0&is=6b24f620&hm=05c0d74bc9d41d572486694003c8c20d20ccfbaabbd0a707d8d091b7c23495d6&">
+
+## 289th - 8 reactors
+8 🔥 | 2 🤍
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1416903904393826427)
+- Posted at 2025-09-14 by **lolchick**
+> playing too much silksong has affected my mental health i think i'm starting to develop an hyperfixation
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1416903903915806851/2025-09-14_18-45-17.mp4?ex=6b265357&is=6b2501d7&hm=752cddf64f6a0ea40091d03e069b146fa2685fffbae8b4d7e32e3c5922eb7557&">
+
+## 290th - 8 reactors
+7 ⭐ | 3 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1415061816429641840)
+- Posted at 2025-09-09 by **aaaaaaaaaaaaaa**
+- Reply
+> update on this, same friend basically did all of the heavy lifting and recoded the actual important stuff (it's okay i coded the settings so i still contributed to my own mod 😭)
+> all of the coding work is done, just waiting on the music tracks to get finished
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1415061813317599354/2025-09-07_21-25-43.mp4?ex=6b26e002&is=6b258e82&hm=82aaae676a9036e2ed26278b42dc1cd4ce3d4c2eace0021f6e52810ebd30bb35&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1415061814131036332/2025-09-07_23-00-18.mp4?ex=6b26e003&is=6b258e83&hm=6ed6a4dcbebd8d9c69815e95bc7b1c9fbdfd272728e827799fcb8c359fdd04b4&">
+
+## 291st - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1409925397126320229)
+- Posted at 2025-08-26 by **mc-intosh**
+- Reply
+> started porting bosses
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1409925396904018063/image.png?ex=6b26a559&is=6b2553d9&hm=abbeff75f21880ef28e3b6b8beaee99e69a4cab04e36483d1e030475943a4aef&">
+
+## 292nd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1406528409374556201)
+- Posted at 2025-08-17 by **Santa/AUTM**
+> a bit of a WIP, mainly testing a danger-zone idea
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1406528409131028552/KJhxii7.mp4?ex=6b26cfe8&is=6b257e68&hm=900d341f5782f0a840a883353f08347bd811f80c23827e30c254a56b4c15c6b3&">
+
+## 293rd - 8 reactors
+7 🔥 | 7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1401681104251125860)
+- Posted at 2025-08-03 by **Ultra9**
+> 3 Save files stuff
+> I still need to do some minor tweeks
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1401681103864987710/tela-1.mp4?ex=6b265101&is=6b24ff81&hm=f62997e75d9850a2f908455d7793bb1d4cc7017ba33a07b4a1ea18196d75c98b&">
+
+## 294th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1401323391146922094)
+- Posted at 2025-08-02 by **Harluf 🎄**
+> I can't belive that this is just a gradient and a color effect
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1401323390928683160/image.png?ex=6b26555b&is=6b2503db&hm=aabf14231f57e37b906d3a9b641dc01d804954f7660293154415f17f27fd7648&">
+
+## 295th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1401322857736306881)
+- Posted at 2025-08-02 by **Aqua but jolly**
+> clover deltarune
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1401322856327151776/DELTARUNE_-_2025-08-01_02-18-49.mp4?ex=6b2654dc&is=6b25035c&hm=5bb0e06e66da5a5db08fa208b909504cf2c0b0993a313c6049cae2d581ae9344&">
+
+## 296th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1399176775287963769)
+- Posted at 2025-07-27 by **Choboy46**
+> testing out some custom cutscene features i made in godot
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1399176774264291539/FOUNDATION_SHARP_DEBUG_2025-07-27_19-26-26.mp4?ex=6b266f2a&is=6b251daa&hm=be102a3d7f5676d478d12228ed4ce788b13a7d9c10dde08828e6be84fc769615&">
+
+## 297th - 8 reactors
+5 🔥 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1396563901797105674)
+- Posted at 2025-07-20 by **J**
+> Dice Brace if it was peak:
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1396563901570879669/image.png?ex=6b26d0fd&is=6b257f7d&hm=ebcdfb8f80e79a16f866769830fc68d3c5b3cc95ea1a3cca89507f6e32a23593&">
+
+## 298th - 8 reactors
+8 ⭐ | 1 🍽️ | 2 🇦 | 2 🇷 | 2 🇹
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1395165417814622238)
+- Posted at 2025-07-16 by **Ultra9**
+> Idk what to write 2
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1395165417399648359/tela.mp4?ex=6b2657cc&is=6b25064c&hm=4476ccbe2721d461aea08651d79b7040ab227cae7e06490f0d8e3ab63eb6c6dc&">
+
+## 299th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1392061162903961691)
+- Posted at 2025-07-08 by **Ally**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1392061162568552458/gaster.gif?ex=6b26417c&is=6b24effc&hm=df58c6cc8c5498dfd2eaeacbd8a50e2f7e7dfa7115fc30d27718457c4c55bccc&">
+
+## 300th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1392061155144372245)
+- Posted at 2025-07-08 by **Ally**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1392061154985250897/image.png?ex=6b26417a&is=6b24effa&hm=013048a029f4cf219fc6d91bcd7aab72db6a5eed486de6fae6aa13a35858d7e1&">
+
+## 301st - 8 reactors
+7 ⭐ | 1 😭
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1389162284773015614)
+- Posted at 2025-06-30 by **TheWilmster**
+- Reply
+> https://cdn.discordapp.com/attachments/363724552565555203/1383538128387575988/togif-23.gif
+
+## 302nd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1382952154716700702)
+- Posted at 2025-06-13 by **J**
+> What the dog doin' (divorce edition)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1382952154184155196/2025-06-13_12-10-37.mp4?ex=6b26bc4f&is=6b256acf&hm=55122e13aa2242e704e3dd6004ff3d91710577426f9e6d7d291a2f83c378e9d1&">
+
+## 303rd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1377661798869897226)
+- Posted at 2025-05-29 by **RTF.**
+> peak body animation
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1377661797871386746/2025-05-29_23-51-32.mp4?ex=6b269b08&is=6b254988&hm=8a0855c36bc6626d9992c312cb691e02ad3d4d1a76f98f5097c82c09894f97af&">
+
+## 304th - 8 reactors
+7 ⭐ | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1345736333590528102.webp" alt="puppy_pleading"> | 5 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1370814263576236142)
+- Posted at 2025-05-10 by **BeholdMaxine**
+> implemented the ability to fast forward the text boxes here! (please don't ask why it took me 3 and a half years to do this)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1370814263148679290/DELTARUNE_2025-05-10_19-22-39-184.mp4?ex=6b26be44&is=6b256cc4&hm=952beb94473ca3405ccd0b4f89121422763c9b1b92a0854e2b0fc8435ebb6108&">
+
+## 305th - 8 reactors
+8 ⭐ | 1 🇫 | 1 🇷 | 1 🇮 | 1 🇪 | 1 🇳 | 1 🇩
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1370491918571802656)
+- Posted at 2025-05-09 by **BeholdMaxine**
+> might as well show off the most recent tease for the new update here
+> https://bsky.app/profile/beholdmaxine.bsky.social/post/3lngyylmt7k2b
+
+## 306th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1350107481665310773)
+- Posted at 2025-03-14 by **Big Barrel**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1350107481715511326/image.png?ex=6b268f13&is=6b253d93&hm=2e68599cc40d698e53309a347acac9d28188fee3d04d895471598786430d0e43&">
+
+## 307th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1350093642768842812)
+- Posted at 2025-03-14 by **Big Barrel**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1350093642064203826/DELTARUNE_Chapter_12_2025-03-14_10-07-45.mp4?ex=6b26822f&is=6b2530af&hm=4ad37f60152d435b1d7a4ea5ce8155c25f4b71098560b9c57dcb2bd4d6ca9068&">
+
+## 308th - 8 reactors
+8 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1345602859302912011)
+- Posted at 2025-03-02 by **J**
+> The first attack is working! Wow!!!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1345602859017834496/2025-03-02_00-13-32.mp4?ex=6b26a691&is=6b255511&hm=17980b4f1e62c8b9a57697c59189099cd2813e4078d807f4dd482a8b4cbbf08c&">
+
+## 309th - 8 reactors
+5 🔥 | 8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1341144117647773706)
+- Posted at 2025-02-17 by **sprinkledoofus**
+> first full cutscene ive made with utmt
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1341144117048246315/2025-02-17_15-25-37.mp4?ex=6b26400a&is=6b24ee8a&hm=f236299a31941742a90aface77d9a6ade11a9cf221b4d31a5b0be83be4f60620&">
+
+## 310th - 8 reactors
+7 ⭐ | 6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1323516167234650243)
+- Posted at 2024-12-31 by **Santa/AUTM**
+> AN ORDINARY UNDERTALE MOD
+> (Work in progress)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1323516167058624522/2024-12-31_02-56-09.mov?ex=6b26b83b&is=6b2566bb&hm=9d2a87c2227e033dc95dcb7e0db558f3c24739aac33dfa6351bc02153cd73e00&">
+
+## 311st - 8 reactors
+8 📸 | 1 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1290132022056063008)
+- Posted at 2024-09-30 by **lolchick**
+> bound to the earth
+> https://cdn.discordapp.com/attachments/1286471291947323482/1290092874251112510/2024-09-29_20-27-16.mp4?ex=66fb341d&is=66f9e29d&hm=ab733233ac79cd404e3732619ab9748787957597d166453d33384c25eb580a82&
+
+## 312nd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1272965391991177236)
+- Posted at 2024-08-13 by \@buddyholly99
+> https://gamebanana.com/mods/533120
+> working on chapter 2 now!
+
+## 313rd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1235638777435787347)
+- Posted at 2024-05-02 by **xero**
+> JUSTICE
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1235638776999575620/2024-04-29_18-31-05.mp4?ex=6b26b9c9&is=6b256849&hm=c974acb5c739935e6b1e078fd9e9beccd42a49745a54803833d82c48ea5ae521&">
+
+## 314th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1213223298687696897)
+- Posted at 2024-03-01 by **jess m.**
+> so, I made a fan film, if you guys are into that sort of thing https://www.youtube.com/watch?v=YU7JBgjsQVU 
+> thanks tons to you all for hooking me up with the Japanese dialogue for the subtitles!
+
+## 315th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1161400380769443850)
+- Posted at 2023-10-10 by **MDTravis (on break)**
+> (in case you dont feel like using a MD emulator)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1161400380274524170/SONIC_THE_HEDGEHOG_-_BlastEm_-_59.9_fps_2023-10-10_16-22-47.mp4?ex=6b2640a4&is=6b24ef24&hm=225eda966a18a7d7b121a8cf789ce85306b6c3d0966c4c611252fac72411095c&">
+
+## 316th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1137848554333950052)
+- Posted at 2023-08-06 by **lolchick**
+> restored EN value
+> oh also restored the run button that shows up when no enemy is available to spare
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1137848553776095433/2023-08-06_17-43-13.mp4?ex=6b2643cb&is=6b24f24b&hm=bd551e1d1115bca1b02fdfe25bd95f3c9434f21868aead72a8c6428b7dff99d5&">
+
+## 317th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1135266980383948860)
+- Posted at 2023-07-30 by **lolchick**
+> So i finished my custom debug for undertale. All code is mine and there are few minimal checks i made in deltarune's debug just to check i wasn't screwing up anything
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1135266979612205089/2023-07-30_14-41-43.mp4?ex=6b26c2c4&is=6b257144&hm=46092add6286891a6c4a86525baef8d83e686413e7dfb148e5accc8cd1e4bf5d&">
+
+## 318th - 8 reactors
+3 🍝 | 7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1117561472957026384)
+- Posted at 2023-06-11 by **greenhead352**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1117561472457916435/PizzaTower_2023-06-12_02-08-36-548.mp4?ex=6b2649fa&is=6b24f87a&hm=c66230ce8b2bbc248927d76f5edf9c33519b11a58673f03eb8fe662736f0a0df&">
+
+## 319th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1095540507364569168)
+- Posted at 2023-04-12 by **blaize.mayes**
+> don't remember this door being here
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1095540506466984097/2023-04-11_20-43-11.mp4?ex=6b2698da&is=6b25475a&hm=6fe92caa1219747a3616823ed21cdab6fe6d22aee8addaa858632558c4bad500&">
+
+## 320th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1072142062268465262)
+- Posted at 2023-02-06 by **lolchick**
+> me when i went to jail forever: 😭
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1072142061840650322/2023-02-06_10-08-04.mp4?ex=6b26821a&is=6b25309a&hm=344a00754375ff369500318a588ed7aff850f90a52932cfed0c4b496cb3c8e0b&">
+
+## 321st - 8 reactors
+8 🎉
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1070396909946150923)
+- Posted at 2023-02-01 by **lolchick**
+> <\@351100511925305345>
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1070396909753221271/2023-02-01_14-34-26.mp4?ex=6b26c04e&is=6b256ece&hm=846cdad0fa42097676d745d1252cd3f29e563ca54337a5b69e74b2e28a579254&">
+
+## 322nd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1065749954712313896)
+- Posted at 2023-01-19 by **lolchick**
+> gaster rage quit'd
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1065749953584042155/2023-01-19_18-48-19.mp4?ex=6b26533d&is=6b2501bd&hm=1696f07f91939072b263122f9b696078c6990266209a7f247014330abb89f5b6&">
+
+## 323rd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1057397940546699274)
+- Posted at 2022-12-27 by **lolchick**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1057397938059489300/2022-12-27_17-39-48.mp4?ex=6b264351&is=6b24f1d1&hm=16713629dffaeb1eab19cde494439916fec8900d8fe88ee8b92f44de044cc654&">
+
+## 324th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1049731300313018479)
+- Posted at 2022-12-06 by **lolchick**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1049731299977478184/2022-12-06_13-56-23.mp4?ex=6b26b774&is=6b2565f4&hm=de351f4650a56c3411b1ad29562d15b7ed9e110cb3912b747e2a2fd587056efd&">
+
+## 325th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1045949302318571520)
+- Posted at 2022-11-26 by **burnt French fries**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1045949301999816774/image.png?ex=6b26ccf2&is=6b257b72&hm=a5bbcd118e3c1266eb4264983b27d64d92673e76935f8718a14ba246afc119ff&">
+
+## 326th - 8 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/901159737519910963.webp" alt="BetterSpamtroll"> | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1035554559038324806)
+- Posted at 2022-10-28 by \@Deleted User
+> The Tits Route
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1035554558463717406/2022-10-28_16-01-06.mp4?ex=6b268ed6&is=6b253d56&hm=60bdf8b8e1a37b9b9ac1cae4b04bd5cf2a1dc3700c8f8da3645e053cc83da798&">
+
+## 327th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/917199096765349888)
+- Posted at 2021-12-05 by \@Deleted User
+> nearly done redrawing the first room of the ruins
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/917199094307495967/unknown.png?ex=6b266d78&is=6b251bf8&hm=ece5f41f26538879096910025c98fa6040e9698c8b877cee4a2188cc2a82b97b&">
+
+## 328th - 8 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133765685277.webp" alt="susie_irl"> | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/910700328511475784)
+- Posted at 2021-11-18 by **Ally**
+> https://files.catbox.moe/jdgurm.mp4
+
+## 329th - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/892966806376046662.webp" alt="evil">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/904184115098697788)
+- Posted at 2021-10-31 by **blaize.mayes**
+> Uh oh
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/904184111319625739/2021-10-30_14-36-04.mp4?ex=6b268a53&is=6b2538d3&hm=44176e2318666780d592fbe8c40026b231de3d6b740faa273f3c4a3d33f1fb92&">
+
+## 330th - 8 reactors
+8 ⭐ | 2 👌
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/898461641367236638)
+- Posted at 2021-10-15 by **blaize.mayes**
+> https://cdn.discordapp.com/attachments/759065307913650227/898459954564964352/2021-10-15_01-34-32.mp4
+
+## 331st - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/887764926926585966)
+- Posted at 2021-09-15 by **blaize.mayes**
+> For UT's 6th birthday, we've decided to show off Hotland Heights, a new area coming to BnP.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/887764921272643584/2021-09-15_12-16-01.mp4?ex=6b26cb03&is=6b257983&hm=500cad3e3333914d54190be3c227c0c17beab8d2fdefcb735e7ff269365a4c4e&">
+
+## 332nd - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog"> | 8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/887678355476979734)
+- Posted at 2021-09-15 by **Rain**
+> https://twitter.com/orbitaldot/status/1438117996011180037?s=20
+
+## 333rd - 8 reactors
+7 ⭐ | 2 📌 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/886662983676211281)
+- Posted at 2021-09-12 by **Grossley**
+- Reply
+> Dearest Zeph, 
+> 
+> I write this letter to you in response to your previous aforementioned statements. Indubitably, those problems are quite vexing and intractable, among many others, and so I acknowledge this tragedy. Quite disappointed I am at the news. I wish you well with your future endeavors.
+> 
+> Sincerely,
+> Grossleymoo
+
+## 334th - 8 reactors
+6 ⭐ | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/748911244022644756.webp" alt="weed"> | 3 🇴 | 3 🇼 | 3 🅾️ | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/788199974415368242.webp" alt="niko_uwu"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133350449164.webp" alt="Delete_This">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/804911179909955645)
+- Posted at 2021-01-30 by \@Deleted User
+> Rawr
+
+## 335th - 8 reactors
+7 7️⃣ | 1 🇬
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/749541283252666398)
+- Posted at 2020-08-30 by **blaize.mayes**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/749541283072311416/unknown.png?ex=6b26e477&is=6b2592f7&hm=99a8c709ce0a51fa0704aafa03b3191b9fa9b2cabb2ff18320f54c6d5cee648a&">
+
+## 336th - 8 reactors
+6 👏 | 5 ❤️ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/742864079441494036.webp" alt="sleepy_Z_golden">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/742843300305829908)
+- Posted at 2020-08-11 by \@Deleted User
+> The Papyrus fight from the mod I'm working on. I know that this isn't actually impressive whatsoever from a technical standpoint, but I worked hard on it so I still want to show it off. And of course *huge* thanks to the people here that helped me figure out how to do this stuff. https://streamable.com/j7bood
+
+## 337th - 8 reactors
+8 👍
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/726825079958405182)
+- Posted at 2020-06-28 by **TheCyVap**
+> updated the sprites a bit
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/726825079488512070/Sans_Dodge_v3.gif?ex=6b26a61a&is=6b25549a&hm=37b7a2739421afed4166c14901037154b01af7d41bd524beb68acf824243e55f&">
+
+## 338th - 8 reactors
+7 👍 | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/724727743291457538)
+- Posted at 2020-06-22 by **BeholdMaxine**
+- Pinned
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/724727742892867684/UNDERTALE_2020-06-22_22-47-57-222.mp4?ex=6b26450e&is=6b24f38e&hm=65c8fb2f016a35c0af4a58cb5ee25c314c6521443a2070ca1fe2d51a39ef6ca4&">
+
+## 339th - 8 reactors
+6 🇳 | 8 🧊
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/705183042788130866)
+- Posted at 2020-04-29 by **RocoRobot 💙**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/705183042297135194/unknown.png?ex=6b265ba2&is=6b250a22&hm=da075da920b5d2bcb56f1fb9d58b63adb6e945764070873acd6ad376f03ebebe&">
+
+## 340th - 7 reactors
+6 🔥 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1577089266805379112)
+- Posted at 2026-11-30 by **techo skill**
+> (with template of the floor)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1577089266503385209/image.png?ex=6b265c96&is=6b250b16&hm=f5efac96387e6d0c785773883a6bca67e24ba1b96dcbbd7c14b5d60a385b9163&">
+
+## 341st - 7 reactors
+6 🔥 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1577041983225069706)
+- Posted at 2026-11-30 by **NERS**
+- SUPPRESS_EMBEDS
+> I made a brand new config menu for Deltarune!
+> https://gamebanana.com/mods/748676
+> 
+> - It is accessible from both the Light World and the Dark World
+> - All your settings are saved across **all chapters on all save files** (and even **Chapter Select**)!
+> - You can rebind the controls to **any button** on your keyboard/controller! Well, maybe not characters from other languages, I haven't tried those... But don't you want to bind your menu to NUM 5 (NMLK. ON)?
+> - **Simplify VFX was overhauled**
+> - **A 'Simplify SFX' setting was added**
+> - Find all the exact changes on the GameBanana page!
+> 
+> Supports every version of the game (via Deltamod or by manually applying the script to your data.win).
+> (I haven't uploaded any manual patch files [xdelta, bps and the like]. With enough demand I might)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1577041983237660682/3.png?ex=6b26d94c&is=6b2587cc&hm=f6771f77ab8f9f4393947d546df522aef6f514a161bc9a5f7b12dc080b0f5571&">
+
+## 342nd - 7 reactors
+7 🔥 | 2 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1573866757662441595)
+- Posted at 2026-11-22 by **Spongey**
+> not rlly a showcase but i have a screenshot
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1573866757276569670/IMG_9298.jpg?ex=6b2680e3&is=6b252f63&hm=5a1b94818039cd0bb75c54e653a64047594a4029ae44797e3ffd948a7191b3d0&">
+
+## 343rd - 7 reactors
+7 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1573467604310556712)
+- Posted at 2026-11-20 by **techo skill**
+> DELTARUNE Lost Light is a DELTARUNE fangame where techo skill (me) makes a Deltarune Chapter 6 take on what I think Chapter 6 will look like.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1573467603895193650/image.png?ex=6b265ea6&is=6b250d26&hm=d1800081284053b520792acdd94c741a30ae381e9f7b95799ccfe9c8d44efd8a&">
+
+## 344th - 7 reactors
+6 ❤️ | 4 🥺 | 5 🔥 | 1 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1554160577872662608)
+- Posted at 2026-09-28 by **Hexa**
+> https://youtu.be/2Wi9SJYScKg
+> dsi port demo is finally out
+> hoping to get the rest of the chapter done in time for its 8th anniversary, but no promises
+
+## 345th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1551176132903305469)
+- Posted at 2026-09-20 by **NERS**
+> have at my greatest creation https://gamebanana.com/mods/719035
+
+## 346th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1550324682941796493)
+- Posted at 2026-09-18 by **❆ Ｎｉｚ ❆**
+> helo
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1550324682060865726/WhatsApp_Video_2026-09-17_at_3.13.37_PM.mp4?ex=6b268d1f&is=6b253b9f&hm=7c5facd5015b5baf888fc6f5854d14bf1470064083e41f61b8c98e25ad98849b&">
+
+## 347th - 7 reactors
+7 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1549712466219372544)
+- Posted at 2026-09-16 by **techo skill**
+> TP is going crazy lmao (thank you pink deltarune)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1549712465678434445/DELTARUNE_Chapter_3_2026-09-16_06-21-17.mp4?ex=6b264d34&is=6b24fbb4&hm=646bb9c9bd08e7774323c529e22b6d348c24c932d49ea2faf9e5b73bf602c6a6&">
+
+## 348th - 7 reactors
+7 🔥 | 1 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1542984499225170052)
+- Posted at 2026-08-28 by **KoolTimYT**
+> haven't shown anything here in awhile
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1542984498751340694/image.png?ex=6b26dfcb&is=6b258e4b&hm=c63b0717629c7516f20bc3c9c56cda6eceb91907d5a1fddd670dabb9a4f09162&">
+
+## 349th - 7 reactors
+7 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1538147384821948416)
+- Posted at 2026-08-15 by **The Now**
+> Hathy + Rudinn attakcs
+> This is for Deltarune : Gamified, a mod that adds more JRPG elements to Deltarune as well as making it harder.
+> Also group attacks are coded differently than solo attacks. Since each encounter uses a different bullet controller.
+> Also 100% going to nerf some of these attacks, since they're kinda brutal and hard to dodge. Feel free to give your two cents.
+> (Don't mind that Susie and Ralsei's walking sprites are fucked btw)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1538147384108908574/8mb.video-TmE-w4VxZdTV.mp4?ex=6b266a61&is=6b2518e1&hm=88f39e08d66c37266a1820bd219f28bed0f4a936d77c3e1990cc8312db321fab&">
+
+## 350th - 7 reactors
+6 ⭐ | 2 💖
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1537568542096883762)
+- Posted at 2026-08-13 by **TrueFace [🌇]**
+> https://vxtwitter.com/_trueface/status/2088006952861245492?s=20
+
+## 351st - 7 reactors
+1 🥀 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1536848678197792932)
+- Posted at 2026-08-11 by **The Now**
+> Some bullshit I can do with how I coded the player menu ( sorry for the compression)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1536848677480439858/8mb.video-KcQ-N9rTqpcG.mp4?ex=6b264e1d&is=6b24fc9d&hm=46df354b29028847af4cb0017af0184f95166c05c46d26729688a04a273123c9&">
+
+## 352nd - 7 reactors
+4 😭 | 2 🔥 | 2 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1529619716673638421)
+- Posted at 2026-07-22 by **total yes**
+> you know, dictator is a really funny word. it sounds like youre saying "Penis Potato", "Dick 'Tater".
+> Battat drawing
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1529619716048425020/image.png?ex=6b265f9f&is=6b250e1f&hm=8d8021a172e69c91e344d59cc2327150ceac7f25f830321cc7b916c4f300fd86&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1529619716371517630/image.png?ex=6b265f9f&is=6b250e1f&hm=782dae1ebd21bfd3532d901944ff4ad4332c613cf37530b524d4f7fc3f735e0b&">
+
+## 353rd - 7 reactors
+7 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1527796370545836153)
+- Posted at 2026-07-17 by **✝MediocrePriest🥀**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1527796370172547252/Screenshot_2026-07-17_175347.png?ex=6b2654ff&is=6b25037f&hm=ce3391efff2d3cc2b45bf5c203e3e2222528556a98b0197329bb67d8e9e79e3d&">
+
+## 354th - 7 reactors
+7 ⭐ | 3 🔥 | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1527036331824382032)
+- Posted at 2026-07-15 by **Floral The Gal**
+> https://fixvx.com/SaladaFloral/status/2077476493202997418?s=20
+> 
+> doing code requests i suppose
+
+## 355th - 7 reactors
+7 ⭐ | 3 😭
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1523875660974526585)
+- Posted at 2026-07-07 by **elykDanger**
+- Reply
+> I genuinely forgot about Kooby and assumed you added some nonsense to the screenshot as an homage to "Implementing Pluey"
+
+## 356th - 7 reactors
+7 🔥 | 5 ⭐ | 3 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1522390871411130498)
+- Posted at 2026-07-02 by **techo skill**
+> \* Susie...
+> \* You know how the Prophecy goes...
+> \* Don't make this harder than it's supposed to be.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1522390871042035744/chapter7.png?ex=6b26713c&is=6b251fbc&hm=8688609cd0b67c066e895f56c8d363ae86a31f7fd91dfbb8212e786f01d3b8ce&">
+
+## 357th - 7 reactors
+6 ⭐ | 5 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1517575858599100597)
+- Posted at 2026-06-19 by **Harluf 🎄**
+> A drawing I made of the CORE in 6 hours
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1517575858292789380/IMG_20260618_161346.jpg?ex=6b26b927&is=6b2567a7&hm=e86942376a7d90e7cf4f6775defee336f61b4fd68be3a02426b12d9f103fb8cc&">
+
+## 358th - 7 reactors
+7 🔥 | 2 🥺 | 3 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1513901196727947354)
+- Posted at 2026-06-09 by \@Deleted User
+> Tried making a version of Toriel's room in Deltarune, I based it off the one in Undertale...
+> -# I mean, the insides are quite literally the same.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1513901196392271992/Screenshot_2026-06-09_153533.png?ex=6b2689dc&is=6b25385c&hm=c8030f24cede9955dca3124cd7665fe3b40a16a78db5ce10f4b4a58a45bf53c0&">
+
+## 359th - 7 reactors
+5 🔥 | 7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1512428516057157643)
+- Posted at 2026-06-05 by **mc-intosh**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1512428515792785629/Runner_ArIROV6hR5.gif?ex=6b267451&is=6b2522d1&hm=14abedc46ed394c658b71422af10df2282fc650adebb698b65ba44b50ab977ca&">
+
+## 360th - 7 reactors
+6 ⭐ | 6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1500927639446097980)
+- Posted at 2026-05-04 by **SuperMemeGuardian5**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1500927639156687028/Big-shot.mp4?ex=6b26cd4b&is=6b257bcb&hm=898ebf8a64723f02ce379c7c61da259a98be72dc9f50f5ebd45f8f9e7ba145ca&">
+
+## 361st - 7 reactors
+5 🔥 | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1500750361110253598)
+- Posted at 2026-05-04 by **Choboy46**
+> titan fight with different damage rules
+> * Black Shard - 300% -> 150% damage (defense), 1000% -> 500% damage (vulnerable)
+> * Normal attack - 500% -> 300% damage (vulnerable)
+> * Titan defense down duration - 2 -> 3 turns
+> * Titan final phase HP threshold - 50% -> 35% HP
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1500750360493428917/2026-05-04_02-30-54.mp4?ex=6b26d0f0&is=6b257f70&hm=1d2f69d1bb4bd90997a3549e6c994347874d1a5e40e92b3e1c4657cec1a2b8ae&">
+
+## 362nd - 7 reactors
+3 👀 | 2 🥺 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1492171938464923709)
+- Posted at 2026-04-10 by **lolchick**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1492171937982447736/youcant.mp4?ex=6b2696e9&is=6b254569&hm=9619d0bee0e58e3a77a645c551e1c4d1629a2a2a8e49a920b460ae6b66af5a82&">
+
+## 363rd - 7 reactors
+6 ⭐ | 1 🥺 | 1 🐸
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1488935076313042995)
+- Posted at 2026-04-01 by **Harluf 🎄**
+> 🇬🇧 After almost a year of development, we have finally finished and released our beloved mod UNDERTALE: Full of Love!!!!!11!!!!! I hope you enjoy them very much as much as we enjoyed seeing it grow and be finished!!! bELOW I LEAVE YOU THE LINK WITH THE ENTIRE DEVLOG AND THE DOWNLOAD PAGE!!
+> 
+> 🇪🇸 Tras casi un año de desarrollo, por fin hemos terminado y lanzado nuestro querido mod UNDERTALE: Full of Love!!!!!11!!!!! Espero que los disfrutéis muchísimo tanto como nosotros disfrutamos el verlo crecer y ser terminado!!! aBAJO OS DEJO EL LINK CON EL DEVLOG ENTERO Y LA PÁGINA DE DESCARGA!!
+>  
+> https://gamejolt.com/games/undertalefulloflove/1007326
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1488935077017682081/fol_banner_snowdin.png?ex=6b26add9&is=6b255c59&hm=20e7459af1c43a3ac1c278dd48b4bba63e82c54bc6662214730a8018a5ec946d&">
+
+## 364th - 7 reactors
+5 ⭐ | 5 🔥 | 1 🥺 | 1 🤔
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1488609851142705232)
+- Posted at 2026-03-31 by **Static**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1488609850597310575/Screenshot_747.png?ex=6b26d075&is=6b257ef5&hm=d98540206e60673eeb6092d2c3feb88aaa45b39c314fa43250b428543bedfbc0&">
+
+## 365th - 7 reactors
+3 🐸 | 7 ⭐ | 5 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1482058856602538056)
+- Posted at 2026-03-13 by \@Deleted User
+> I know what I am gonna do today...
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1482058856317190225/Screenshot_2026-03-13_175151.png?ex=6b26b65e&is=6b2564de&hm=a9bca1ce8ffdfd499ad304fbfaf788def3dc0b104a068907814f673ea5f6d7b0&">
+
+## 366th - 7 reactors
+6 🔥 | 3 ✨
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1457782454906519634)
+- Posted at 2026-01-05 by **sebastian 🐾**
+> New PARTYMAX teaser with custom sprites!!
+> 
+> Berdly falling sprite by me, Friskbleh
+> Render art of the party falling by AlexPixate
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1457782454130708685/8mb.video-LTh-JnQqzH0f.mp4?ex=6b26b9b5&is=6b256835&hm=1010249906be47d8721512e6ecb815d04466c506bf53cd286a394fe965fac18a&">
+
+## 367th - 7 reactors
+5 🔥 | 7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1452151803041939647)
+- Posted at 2025-12-21 by **Harluf 🎄**
+> 10th anniversary snowdin wip!!
+> * *Undertale full of love*
+> Edit: discord corrupted the redord and the first rooms doese'nt appear
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1452151802626576480/10th_anniversary_snowdin_wip.mp4?ex=6b26ad01&is=6b255b81&hm=c13618faa6060227fd5524d704fc08674bf06aa9b6c8aec4003c265f893465c3&">
+
+## 368th - 7 reactors
+7 🔥 | 3 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1446160778381099099)
+- Posted at 2025-12-04 by **sebastian 🐾**
+> Progress update: got most of the berdly sprites going, icon still a placeholder
+> 
+> Gotta really thank Ethan for all of this, he's done all the hard work so far afterall
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1446160774455365874/image.png?ex=6b26a22c&is=6b2550ac&hm=b2a7613df19ff7d4773b740396d081aa089914661a476f777b3c084c9c834aef&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1446160775948402863/image.png?ex=6b26a22d&is=6b2550ad&hm=00778955c3154b89d7d44932fcbfcbda16c6907e89cb442d037b260ac36066a4&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1446160777169080460/image.png?ex=6b26a22d&is=6b2550ad&hm=02bd56a62fa805f89c0add25b24d45d8d2f1be0ade572aac9ce3148743d72be4&">
+
+## 369th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1440086614528360519)
+- Posted at 2025-11-17 by **Zender Troop**
+> It's the anniversary for my mod of Undertale Yellow called Shades of Justice, so we made a devlog with a few sneak peeks! Here they are!
+> Here's the Gamejolt link if anyone's interested for more: https://gamejolt.com/p/shades-of-justice-1st-anniversary-news-wa6m5gjg
+> By the way, we're looking for sprite artists, music composers and programmers who know how to mod or gamemaker, so hit me up if you're interested
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1440086615111237713/image-42partx9.png?ex=6b2649ec&is=6b24f86c&hm=3690e284dd21a450f5875a68759cffc8deb9722b0f6ca80642f549a0f2bb14be&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1440086615472083108/image-kuf3qmac.png?ex=6b2649ec&is=6b24f86c&hm=e5c4e382433040627b3a4f47f230bcb105d8001e9a606630d0f289b6c07db507&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1440086616340299919/image-3jjeexnb.png?ex=6b2649ec&is=6b24f86c&hm=ad2146b9ca1f165bac2cd2f2294c39b9d3091ae1215232693d73cc54c9c68116&">
+
+## 370th - 7 reactors
+6 ⭐ | 5 👍
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1439415195049918544)
+- Posted at 2025-11-16 by **❆ Ｎｉｚ ❆**
+> is this menu good?
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1439415194819362846/2025-11-15_18-40-32.mp4?ex=6b267b9d&is=6b252a1d&hm=2af8d519913bb6fd75b5e3557e790ef9f0b29f464ee7b1cb0b606682d93c21b7&">
+
+## 371st - 7 reactors
+4 ❤️ | 6 ⭐ | 2 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1437311286563180575)
+- Posted at 2025-11-10 by **Spiny**
+> i'm probably not working on this any more in the near future so here is a kind of functional savestates mod
+> https://www.youtube.com/watch?v=ZFuodrQyb4A
+> 
+> this is compatible with Deltamod, but if you don't use it then you can ignore the .json and .xml file and just patch with the .xdeltas
+> or use the .csx script
+> 
+> Controls: S to save, L to load, Tab to view savestate rooms
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1437311286668034058/DeltaruneSavestates.zip?ex=6b26bd32&is=6b256bb2&hm=3d1d72bd6c931f6cb432e5f97b230abe45b15baaa55a4ac200589097c0bd5c7f&">
+
+## 372nd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1433326104755699722)
+- Posted at 2025-10-30 by **Ellie!!!!**
+> I figured out enemies now. https://cdn.discordapp.com/attachments/1356128580534534187/1433323814766514217/image.png?ex=69044653&is=6902f4d3&hm=4b69f5d673c58b3fd766f814eb87fb9da78324a2f00847f72bc67939aa811959&
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1433326104038342707/2025-10-30_01-24-52.mp4?ex=6b26be35&is=6b256cb5&hm=3894e6a3889884ed284740213bbb0033630f68ef13f63890dfa598663f245468&">
+
+## 373rd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1428019703623717005)
+- Posted at 2025-10-15 by **Harluf 🎄**
+> New CORE preview!! UNDERTALE: Full of love
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1428019703183310959/UNDERTALE_2025-10-15_15-57-50.mp4?ex=6b268dfc&is=6b253c7c&hm=b51d76b639b2b3c425619bad3802d4dee966aaf5723e9a7d3f1a43d8ee28706a&">
+
+## 374th - 7 reactors
+7 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1424448801741213838)
+- Posted at 2025-10-05 by **Choboy46**
+> whoopdiedoo
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1424448800780582933/Pixel_Game_2025-10-05_13-28-50.mp4?ex=6b26bf53&is=6b256dd3&hm=066ade6072972e36384dd9d9677957bdce07caf4ee0394ab4f183c4b114f60d3&">
+
+## 375th - 7 reactors
+7 ⭐ | 1 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1423007722890199051)
+- Posted at 2025-10-01 by **mc-intosh**
+> still working on this thingy (multiplayer)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1423007722755854396/Runner_ckTjZpqSAT.gif?ex=6b26c737&is=6b2575b7&hm=d7cba3f550dfc2d93336e7a15778b6879121a0eb927f4e9c70717d07785630ec&">
+
+## 376th - 7 reactors
+7 ⭐ | 4 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1422336803326656552)
+- Posted at 2025-09-29 by **CM3**
+> wanted to expand the ruins tileset in a cool way to test out building more rooms
+> https://cdn.discordapp.com/attachments/1355395233025622079/1422338331265597440/image.png?ex=68dc4f4b&is=68dafdcb&hm=7d0061f80547415b9360e0247b8817cb61da3d085b5d847aa15f2a6364d05d8a&
+
+## 377th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1421507501915897916)
+- Posted at 2025-09-27 by **Doru**
+> https://twittervx.com/IamDoru1/status/1971947581178839513 made this at someone's request
+
+## 378th - 7 reactors
+3 🟣 | 5 🔵
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1421262723190096078)
+- Posted at 2025-09-26 by **Harluf 🎄**
+> choose one :P (is for the old home)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1421262722997162004/image.png?ex=6b265cce&is=6b250b4e&hm=f8119a008df9c4061b414f48e985e77c710d68438f504b164387eb184961a289&">
+
+## 379th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1419537675479683135)
+- Posted at 2025-09-22 by **Cat_Ann**
+> Baby Noelle and her weird square skirt
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1419537675081351290/image.png?ex=6b26adbb&is=6b255c3b&hm=d907cd345e5d86824e3bb70fd853083a5ef15f961c3885e91396e9f0aafaa9fb&">
+
+## 380th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1417150161985208382)
+- Posted at 2025-09-15 by **Santa/AUTM**
+> if you're going to watch this, read the disclaimer at the start please and thanks
+> https://youtu.be/Bee9rqbF1_w?feature=shared
+
+## 381st - 7 reactors
+7 ⭐ | 5 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1415163264471662674)
+- Posted at 2025-09-10 by **sinkeye**
+> im new to modding
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1415163263737528351/UNDERTALE_2025-09-09_19-28-57.mp4?ex=6b2695be&is=6b25443e&hm=e2881d512ed84eb19cda341511a6ac94fc2d671d44c0701a461e93d1c8d7a027&">
+
+## 382nd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1411963191239643229)
+- Posted at 2025-09-01 by **Hana**
+- Reply
+> hardmode peek 3
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1411963191050764318/metal_jerry.mp4?ex=6b26cef1&is=6b257d71&hm=26306e4993f2d193fa23eb08032b476d4e4526c3b4b86a8fc531b6948d9cea3e&">
+
+## 383rd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1411792003154448506)
+- Posted at 2025-08-31 by **tdi.lee ✨**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1411792002114392127/IMG_4589.png?ex=6b26d843&is=6b2586c3&hm=2df38c1ea7883f209fca3eabdcd31922cdb3ca799306fd48c5344bbb2677b201&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1411792002453995580/IMG_4588.png?ex=6b26d843&is=6b2586c3&hm=bdc344fdad4c191db03779cab19d872e9bdb6fe4c2d63e74e098c0c48df513ea&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1411792003024289802/IMG_4587.png?ex=6b26d843&is=6b2586c3&hm=e2ba7548ab87d2bf2f8d536bbec4a9249cb6d0378716481f756ab40b99cc1124&">
+
+## 384th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1410522695916978217)
+- Posted at 2025-08-28 by **weasel1721**
+> I know it isn't super impressive compared to the other stuff people post in here, but I have managed to create the outline of what I hope to be a fairly robust cutscene system. Here, I've used it here to skip straight to the Dark World.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1410522695501611100/DeltaruneChapterRewrittenSkipToDarkWorldTest.mp4?ex=6b26d760&is=6b2585e0&hm=020cf367480c1986247e14f5446d617dd8323b2b57420cc10ebec0cb1e70c249&">
+
+## 385th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1408600780453449810)
+- Posted at 2025-08-22 by **Harluf 🎄**
+> I consider that some areas are completely unrecognizable.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1408600779677237379/UNDERTALE_2025-08-23_01-51-17.mp4?ex=6b2670f4&is=6b251f74&hm=f1da0bc87135b142f491811d2b3b5ed85fb424ddcbf9f43fcce24480eaca2590&">
+
+## 386th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1405080179822432256)
+- Posted at 2025-08-13 by **RTF.**
+> 101 floweys (idk if it's really 101)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1405080178530451507/2025-08-13_15-42-48.mp4?ex=6b26d123&is=6b257fa3&hm=1e2e16333433d6970605689adea7cb93f4f9a89bdcc4d5459841f58716704c20&">
+
+## 387th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1401625601143603280)
+- Posted at 2025-08-03 by **Harluf 🎄**
+> Yep, that thing you see below is a second floor where there will be an extension 👀
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1401625600938217582/image.png?ex=6b26c610&is=6b257490&hm=8b952bd8f5de083f8d2bbf5981272bf55c2f837eb2ce54cac5d7cb3b96bbef36&">
+
+## 388th - 7 reactors
+4 🔵 | 4 🟠
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1400283092522106942)
+- Posted at 2025-07-31 by **Harluf 🎄**
+> Which color palette do you like the most?
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1400283092341756058/image.png?ex=6b268101&is=6b252f81&hm=20d8803c6cfdb029dd65bc613809bbde026e42aa037ec1d55c5f9d2ce5ccee4c&">
+
+## 389th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1399538182952976425)
+- Posted at 2025-07-28 by **Darkral**
+> did  a bit more with the unused ruins tileset
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1399538182915363007/image.png?ex=6b266e40&is=6b251cc0&hm=0203bc7e0c7065f08e10cc9d048038abb3bca76564bf17e7508c39b59a687dfb&">
+
+## 390th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1397919807961174119)
+- Posted at 2025-07-24 by **Ninjacat25 (Neon’s Husband)**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1397919807801655396/Gaster_face_big.png?ex=6b2679c6&is=6b252846&hm=299f9df9672fa447e06aa309e2eb32b6f68e20f94168a8d1fe9649dd4e330962&">
+
+## 391st - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1396950440708542555)
+- Posted at 2025-07-21 by **Alice**
+> Was bored so i updated my spamton battle sprite AND made a concept of what i think a undertale styled deltarune battle system would look like! ^-^
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1396950440607748107/Screenshot_2025-07-21_212049.png?ex=6b263ebb&is=6b24ed3b&hm=0484cc31996f6757223c7e64dc7e32c3956bf30407ab11ba72581b25b3d3117f&">
+
+## 392nd - 7 reactors
+6 🔥 | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1396835867145797742)
+- Posted at 2025-07-21 by **mc-intosh**
+> online multiplayer im working on, currently supports up to 24 players at once
+> (note that the screenshots are a lil bit out of date, features such as player heads were added since those were taken)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1396835865983975594/image.png?ex=6b267cc6&is=6b252b46&hm=724ccdb6fa5f2ad3d29976800d8fe66c3a4c2298f3503ba01eb6bcd2e236b54f&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1396835866458198027/tumblr_000138dcf228cc07bc64cdd8895c573c_326df9cf_2048.jpg?ex=6b267cc6&is=6b252b46&hm=da225ba8fd2d4bd3447d1fd6a8c41470f0038a4ac10e9d0f42550dd0cc753e08&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1396835866781155493/tumblr_f57b80839ff61239cb2d76adabc3cbbc_fae21ce6_2048.jpg?ex=6b267cc6&is=6b252b46&hm=95f94ddbd48ad95e8584f14988fc285601ce2be60e28b78e871230cb2cc0b46d&">
+
+## 393rd - 7 reactors
+5 🔥 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1395469735918960690)
+- Posted at 2025-07-17 by **memoryleak**
+> i have no idea what i'm doing anymore
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1395469735654592564/Screenshot_2025-07-17_at_20.13.33.png?ex=6b26ca77&is=6b2578f7&hm=dacb8634aa99fcf543a9909bdfbd4a969729794039c931581585771ed3558f1f&">
+
+## 394th - 7 reactors
+5 ❤️ | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1395377485478367262)
+- Posted at 2025-07-17 by **J**
+> Seam if they were peak:
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1395377484119408751/image-145.png?ex=6b26748d&is=6b25230d&hm=72f23ad47fa78680febf914f2c059aaac710c3ecee3ee7fd649d83bfdf62b718&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1395377484488245378/image-107.png?ex=6b26748d&is=6b25230d&hm=275a53567115dd1bfd9cf1216c720d15f1b767076d3bb71d131382b0ab721449&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1395377484991697057/image-54.png?ex=6b26748d&is=6b25230d&hm=8a83799ef189ae0286f63b0f34382ea5334915dfb39da1b7e653500efdbd7ec8&">
+
+## 395th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1395115083767615528)
+- Posted at 2025-07-16 by **Jean Poilu**
+> UNDERTALE Geoguessr v2.0
+> https://gamebanana.com/mods/607358
+
+## 396th - 7 reactors
+5 💖 | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1394154966469447834)
+- Posted at 2025-07-14 by **J**
+> https://youtu.be/3rpksMEfvbo?si=T9d4qEDHeD1wTmT_
+
+## 397th - 7 reactors
+7 🔥 | 2 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1392895481050300516)
+- Posted at 2025-07-10 by **BeholdMaxine**
+> on a lighter note, i can show ya'll some of the enemy art we've been working on for ribbit! here's the article for it:
+> https://gamejolt.com/p/ribbit-3-0-art-preview-seufuchg
+
+## 398th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1392272623429353614)
+- Posted at 2025-07-08 by **J**
+> This mode is getting way too hard
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1392272623135883274/image.png?ex=6b265dac&is=6b250c2c&hm=34fb0ab3c3b9810d7a2c564b718e3517f7ffc3411a061ce5ef31cde217163dbb&">
+
+## 399th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1391685410094321694)
+- Posted at 2025-07-07 by **-«★ amoeba ★»-**
+> what would happen is kris ended up in the holiday family instead of the dreemurr family? if that happened, maybe ralsei would resemble december instead of asriel :3c
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1391685408282116116/ember_battlebegin.gif?ex=6b26ddc9&is=6b258c49&hm=2425c9525a198c5f104b98a45ebfa8d8fe210591b57e562b23046d66d7f4fc10&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1391685408630374430/ember_battleidle.gif?ex=6b26ddc9&is=6b258c49&hm=7a063424dbfec37ad0a5237312d100218ca557f274c0946262d6cbf92f5b9e81&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1391685409075101757/ember_walkshow.gif?ex=6b26ddc9&is=6b258c49&hm=ed4f757b12fd93c0474ae5d3fadb8c73f0f04b16da759c7441deaa5e2935b2a3&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/604807820650741791/1391685409536217192/ember_alt_walkshow.gif?ex=6b26ddc9&is=6b258c49&hm=094343eb67a45cfc7eff626c8ccd2882ef09fffbde4ac2753ef20c59f6c6e00c&">
+
+## 400th - 7 reactors
+4 🏳️‍🌈 | 1 🈹 | 3 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1391252365293785158)
+- Posted at 2025-07-06 by **✝MediocrePriest🥀**
+> Carol test thing
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1391252364924555285/Screen_Recording_2025-07-05_225828.mp4?ex=6b269bfc&is=6b254a7c&hm=beb7fd8669cb221f12882dafce8ff6f4b26dc9b587470f6c07472ffb960f1762&">
+
+## 401st - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1387251017330069636)
+- Posted at 2025-06-25 by **MDTravis (on break)**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1387251016789135471/Mesen_-_Super_Mario_All-Stars_USA_2025-06-24_21-58-19.mp4?ex=6b268df0&is=6b253c70&hm=7931285ebf04b409b95225cc82729a4c9defc9212f5e1dc77d0fb0c2b93bb746&">
+
+## 402nd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1380785452201541664)
+- Posted at 2025-06-07 by **yeetus**
+> flower king dw
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1380785451459280957/dd.mp4?ex=6b26c369&is=6b2571e9&hm=5b1d310b513626a4b93feb768bb08395fb70fe69af171b3b7c36dd6fb7bc8649&">
+
+## 403rd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1379853509935235072)
+- Posted at 2025-06-04 by **Harluf 🎄**
+> my first attemp to do a smooth frisk animation
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1379853509612011520/pixil-gif-drawing_2.gif?ex=6b26ab39&is=6b2559b9&hm=6f1e70abaa0703a01482ce6245717e8cb127df644e23baf4d0b5b7a11529e70c&">
+
+## 404th - 7 reactors
+7 ⭐ | 3 🔥 | 2 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1378006198413955103)
+- Posted at 2025-05-30 by **Santa/AUTM**
+> https://youtu.be/m0VLPHx9r2I?feature=shared
+
+## 405th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1373859225654263878)
+- Posted at 2025-05-19 by **J**
+> New post for Director's Cut! Wow!
+> https://gamejolt.com/p/undertale-hard-mode-director-s-cut-update-002-the-inferno-befo-wvsndiwk
+
+## 406th - 7 reactors
+7 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1368920697925144596)
+- Posted at 2025-05-05 by **deleted_user_4af621a13469**
+> "i wish importing sprites was easier*
+> the humble ImportGraphics.csx on it's way to create a 94th new texture file for a single sprite: <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/582236107199086622.webp" alt="swole_heart">
+
+## 407th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1364408794607652936)
+- Posted at 2025-04-23 by **lolchick**
+> https://youtu.be/mKAQiTIscvQ
+
+## 408th - 7 reactors
+4 😭 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1363657061015093379)
+- Posted at 2025-04-20 by **Choboy46**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1363657060801314936/image.png?ex=6b2669da&is=6b25185a&hm=f5ce5a355480e845002c30e443350157799fb30e4eefccf32f3fc07a70973c25&">
+
+## 409th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1352058575681359954)
+- Posted at 2025-03-19 by **Aherman24**
+> We're working on adding a point and click system to undertale, along with full voice acting. More info can be found in <#586960112321822741>
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1352058575375040532/0307.mp4?ex=6b2667ec&is=6b25166c&hm=5c16183ce8613ad2cbd49ef612a8403dc2953d0f9c51606e53c7c34b01477e16&">
+
+## 410th - 7 reactors
+7 ⭐ | 5 👍 | 4 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1341134838949744730)
+- Posted at 2025-02-17 by **lolchick**
+> recently found out about GMS's built-in effects system and played around with it
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1341134838400417793/2025-02-17_16-47-43.mp4?ex=6b26e026&is=6b258ea6&hm=07c30b73df3abc08b9e8e76ffa9fe62f330a3402f552e5ab57f2ba839a10a485&">
+
+## 411st - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1336791324489158656)
+- Posted at 2025-02-05 by **shibe**
+- HAS_SNAPSHOT
+
+## 412nd - 7 reactors
+5 🔥 | 4 👌 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1323821878225276940)
+- Posted at 2025-01-01 by **Santa/AUTM**
+> AOUTM TEASER #2 (Replacing the long room with a puzzle for better gameplay)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1323821878078472243/2025-01-01_01-14-49.mp4?ex=6b268373&is=6b2531f3&hm=468a31cebdc4457671e6f6ecbc60b38276476a42bf1ed0220842589bdd422cf2&">
+
+## 413rd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1321827982675021824)
+- Posted at 2024-12-26 by **I CAN DO ANYTHING**
+- SUPPRESS_EMBEDS
+> I created the Russian alphabet, inspired by the English font by [Emihead](https://fxtwitter.com/emihead/status/1806188788026069027).
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1321827982729543700/Undertale_FONTstupid.png?ex=6b2682bd&is=6b25313d&hm=cadfaf560fcb90fb27e40cafa224895ed8094f615aa1b92701ce4ced498f42f1&">
+
+## 414th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1315696530535088159)
+- Posted at 2024-12-09 by **Hipxel**
+> planning for a feature where you can give items to enemies
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1315696530245685308/Video_241209183055.mp4?ex=6b269de1&is=6b254c61&hm=2d7fa211a0f82096b3ea062e4eaec51f8afe7c2f0f436dda7fd701c1650c25cc&">
+
+## 415th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1313872780923502713)
+- Posted at 2024-12-04 by **screed97**
+> Made the Russian localisation update on GameJolt. Dear Underminers member, who helped me with that, you can find your nicknames in Special thanks credits. 
+> 
+> https://gamejolt.com/games/undertalerus/921310
+
+## 416th - 7 reactors
+6 ⭐ | 3 🇷🇴
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1312718234604146759)
+- Posted at 2024-12-01 by **Doru**
+> https://x.com/IamDoru1/status/1863157017394762062?t=l81hUJrWvonttPfB51_-Nw&s=19 drew noelle deltarune in romanian traditional clothing!!
+
+## 417th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1312687019037818880)
+- Posted at 2024-12-01 by **RTF.**
+- Reply
+> knife is brutal so i put the snowball
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1312687018324529192/2024-12-01_16-49-03.mp4?ex=6b26dfcd&is=6b258e4d&hm=c2dd11e49e42d31fb6fcf075e0573ff2f8768f70aef8bffbf1b3f1a3bf6b9a29&">
+
+## 418th - 7 reactors
+7 ⭐ | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/278804487257456640.webp" alt="heartNormal">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1312344136971452548)
+- Posted at 2024-11-30 by **FloweyTTNG**
+> colored text!!! this took a long time to do
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1312344136766193754/image.png?ex=6b264938&is=6b24f7b8&hm=df074d0bb8aa63f7dc40d2d8a5418dc4b1b58013e8cedf9413ce0c38c8dca1f5&">
+
+## 419th - 7 reactors
+6 🔥 | 7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1310693692717142138)
+- Posted at 2024-11-25 by \@Deleted User
+> also, if anyone is interested in contributing to the mod, dm <\@416738924619366400> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1186747029205045268.webp" alt="emoji_43"> 
+> 
+> we need musicians 😭
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1310693690964049920/image-80.png?ex=6b26df9f&is=6b258e1f&hm=d792b4bb27f8760d8ae35413e41b0717902c710d338afcc39db5b0dff83bef17&">
+
+## 420th - 7 reactors
+6 🔥 | 6 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1310335229218521191)
+- Posted at 2024-11-24 by **rayyy**
+> Look what I 3d printed!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1310335229025587200/WIN_20241124_13_03_57_Pro.jpg?ex=6b26e347&is=6b2591c7&hm=7c4715f506e3164f8e8b4bb74e84bdde2d5ae326429f7995fe8ccf7704f706b6&">
+
+## 421st - 7 reactors
+6 💛 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1307775792725495849)
+- Posted at 2024-11-17 by **Zender Troop**
+> Hey everyone! I made a mod for UTY that adds more character interactions in the Pacifist Route and much more. Check it out! PS: Thanks for all the help in this discord whenever I had some issues, it really means a lot!
+> https://www.youtube.com/watch?v=m6miSAmtq9g
+
+## 422nd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1303027557905596416)
+- Posted at 2024-11-04 by **screed97**
+> Made Spamton playback sprite font.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1303027557704142912/spr_sneo_playback_.png?ex=6b26ab7a&is=6b2559fa&hm=28e56ae0d41ee71134aac9162ca92064aedf8d70394dfab890431f1da5233267&">
+
+## 423rd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1285765944131719229)
+- Posted at 2024-09-18 by **Riverstar**
+> Here this good enough
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1285765943582130318/2024-09-10_17-11-55.mp4?ex=6b267e99&is=6b252d19&hm=796c9236688c38caefca8e8616fa4ac607110750b6078ec099ebbfd2b682e255&">
+
+## 424th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1283381146859737138)
+- Posted at 2024-09-11 by **RTF.**
+> more progress on rush e
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1283381145832001577/2024-09-11_19-53-35.mp4?ex=6b266355&is=6b2511d5&hm=edeec4f0f8da0492928d1891287756c5bfb0169910f0ae94edcb2cee70fc1c0e&">
+
+## 425th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1280219102719512618)
+- Posted at 2024-09-02 by **Doru**
+> https://vxtwitter.com/IamDoru1/status/1830659504201253012 woahg clover undertale yellow playing the harmonica... awesome...
+
+## 426th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1267967071288033310)
+- Posted at 2024-07-30 by **Niiue**
+> https://x.com/51Notkris/status/1818407638557683747
+
+## 427th - 7 reactors
+7 ⭐ | 4 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1258347729919148075)
+- Posted at 2024-07-04 by **Joe**
+> Just made this now
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1258347729692917760/image.png?ex=6b2648a5&is=6b24f725&hm=f8909dbc0d0caf9177dd8ae51fd3402355da440fed27659a2421c9b553fab0de&">
+
+## 428th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1254052792616882197)
+- Posted at 2024-06-22 by **MDTravis (on break)**
+> bullet collision and invincible frames 
+> can't recall how long the i-frame timer is by default so it's just set to 30 frames for now (this demake runs in 60FPS unlike the original game)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1254052792046325853/Ut_Genesis_-_BizHawk_interim_2024-06-22_08-35-23.mp4?ex=6b267aac&is=6b25292c&hm=18114734cd6a76f3b931862f7e320275ce344db9cfb6ce7151fd21fc32baa9ca&">
+
+## 429th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1252801617053614120)
+- Posted at 2024-06-19 by **MDTravis (on break)**
+> battle progression + more dialogue functionality
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1252801615929544797/2024-06-18_21-45-28.mp4?ex=6b268aad&is=6b25392d&hm=e9519999c2ada5365a6c8dad510867709bb20b7dc7e490e5c3a699f73772025f&">
+
+## 430th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1252219078257410098)
+- Posted at 2024-06-17 by **MDTravis (on break)**
+> back to creating these things i suppose? 
+> [just started work on this a few hours ago so theres not much here yet]
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1252219076630282250/2024-06-17_07-09-04.mp4?ex=6b266664&is=6b2514e4&hm=aaed7f899642df6f1bd5b84884859e4df8338216216a601fac9a7a72f486cd1e&">
+
+## 431st - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866696206703919124.webp" alt="tragedy">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1196248128173637703)
+- Posted at 2024-01-15 by **ellie normal**
+> alphys voice Alright kid you did something bad. you know what that means. Im taking away your cell phone priveleges. Yep. Thats right for a WHOLE MONTH.
+
+## 432nd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1175825699374895174)
+- Posted at 2023-11-19 by **lolchick**
+> i love this sprite from the kickstarter
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1175825699072917634/2023-11-19_12-50-31.mp4?ex=6b26a804&is=6b255684&hm=73bbc26c780423a96670056a85127d2b0677fdaa6b5674ad7ced7e35da8bec7a&">
+
+## 433rd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1163358132853026846)
+- Posted at 2023-10-16 by **Luigi**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1163358132215496705/batle.mp4?ex=6b26c870&is=6b2576f0&hm=73cb04539ffe14f9e835ce838217ea5ea93eae5ae059eabdfe7ca873f89e0bfb&">
+
+## 434th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1139716684681314445)
+- Posted at 2023-08-12 by **Space Core**
+> <\@291925735122272257> loves making up Gaster Followers, and do I blame him? No, any Gaster is good Gaster, which is why I spent 1h45m on making an NPC today.
+> (half an hour of that was just getting the sprites together)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1139716683817295962/UNDERTALE_2023-08-11_18-27-58.mp4?ex=6b267820&is=6b2526a0&hm=aded6b083d8bc5a314f663877c5e71c7f1e795a53fd2f08f5718752ee1819139&">
+
+## 435th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1126177159858376765)
+- Posted at 2023-07-05 by \@Deleted User
+> I think i just peaked i made the fuckin better call saul poster with spamton dawwg im in tears https://twitter.com/IamDoru1/status/1676616172995764225
+
+## 436th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1124838546604314704)
+- Posted at 2023-07-01 by **lucy**
+> This may not be as gigantic as everyone else's stuff but we just got finished with the foundation of the DMitri fight !!
+> https://video.twimg.com/ext_tw_video/1675267601516118020/pu/vid/1360x720/joKZ44VmRYMdsv-J.mp4
+
+## 437th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1121823652174889002)
+- Posted at 2023-06-23 by \@Deleted User
+> https://twitter.com/IamDoru1/status/1672250706584039424 Deltarune Spamton animation that I have been cooking for 2 months
+
+## 438th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1109483027870003301)
+- Posted at 2023-05-20 by **lolchick**
+> i am very pleased of how this is starting to look like
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1109483027463143484/2023-05-20_11-08-07.mp4?ex=6b269016&is=6b253e96&hm=bebe829b3afd6de3cfe8b742b908a236185b54b74cc52e12e92cf29298d90bb0&">
+
+## 439th - 7 reactors
+7 ⭐ | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1013123736330834021.webp" alt="sans_weed">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1105949093416665138)
+- Posted at 2023-05-10 by **lolchick**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1105949093001445406/2023-05-10_17-05-34.mp4?ex=6b26e3db&is=6b25925b&hm=982ec59907b0fc43e794aca82e481251021708310ef4bfd04b6735344aa1d6d7&">
+
+## 440th - 7 reactors
+7 ⭐ | 3 🤡 | 1 ♦️ | 1 ♥️ | 1 ♣️ | 1 ♠️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1104146056700252171)
+- Posted at 2023-05-05 by **lolchick**
+> I am so proud of how this ended ngl
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1104146056532459540/2023-05-05_17-40-54.mp4?ex=6b264365&is=6b24f1e5&hm=96a73e66bf0c0ce80f19ad7436bc2950b3b9fcf34150298fb6f8a70e12cdaac4&">
+
+## 441st - 7 reactors
+7 ⭐ | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1058031494607679510.webp" alt="3nuke">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1099738000784625787)
+- Posted at 2023-04-23 by **SlayerIbn**
+> I finally released the UNDERTALE and DELTARUNE repository about translation! 
+> 
+> Probably I will still updating the repo
+> with new stuff. It also includes the speech bubbles scripts that I made for DELTARUNE.
+> 
+> https://github.com/SlayerIbn/UNDERTALE-DELTARUNE-Translation-Resources
+
+## 442nd - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1094695723351675040)
+- Posted at 2023-04-09 by **Soph**
+> counts strings i guess
+> persists the string counter through saves
+> if you press K during gameplay it'll put a list of the strings not gotten (in keys) in a file but the first line is the number of strings not gotten
+> doesn't really work that well in fullscreen
+> cyan number is fun value so you can check it easily
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1094695722416353413/image.png?ex=6b26d1d6&is=6b258056&hm=a39680643f41db67ea85f1bc73fd4c5d69d8be003f61f85ae698d3996ddd8f97&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1094695722718335116/image.png?ex=6b26d1d6&is=6b258056&hm=c415fd5e71c67c4eaa8c2f9e00e7f617385446bc30e62f434033107097c2731a&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1094695722957418757/string_counter.xdelta?ex=6b26d1d6&is=6b258056&hm=c1112e696a68035e7ac2e23aa33c1a069c619574ce38a31cc79b60b66ba4f247&">
+
+## 443rd - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884360849326110.webp" alt="troll">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1072162284975173735)
+- Posted at 2023-02-06 by **Grossley**
+> I thought he was going to say he had the drip
+
+## 444th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1070048974360285275)
+- Posted at 2023-01-31 by **lolchick**
+> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH">
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1070048974263828550/2023-01-31_15-31-13.mp4?ex=6b26cdc4&is=6b257c44&hm=93463a7eadc50b5fba9debd646c17dd46818b58453bb07df3cb4c567cf976f60&">
+
+## 445th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133350449164.webp" alt="Delete_This">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1067588460736684073)
+- Posted at 2023-01-24 by **lolchick**
+> done after two days of work (including this one)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1067588460304662678/2023-01-24_20-33-57.mp4?ex=6b266bfb&is=6b251a7b&hm=e40b96f2605233e065c2fb6ef81a28a87794be8c1886360a09f417a7e9c34b09&">
+
+## 446th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1063473298941411398)
+- Posted at 2023-01-13 by **lolchick**
+> is it me or deltaruined is becoming "noelle bullying simulator"
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1063473298668785704/2023-01-13_12-02-14.mp4?ex=6b269cb0&is=6b254b30&hm=5ac869e613f1196f09ca293983eba8486a7cbf147a3d0da1c7736106eb59ff7b&">
+
+## 447th - 7 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1030929785729339433.webp" alt="pixelN"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1030929431939784725.webp" alt="pixelI"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1030928897161826434.webp" alt="pixelC"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1030929058772557834.webp" alt="pixelE"> | 3 🔴
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1061306667721043988)
+- Posted at 2023-01-07 by **lolchick**
+> I am the creator
+
+## 448th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1059813420653887588)
+- Posted at 2023-01-03 by **Dobby233Liu**
+> omg !! i love it when the oatmeal milk sa "its milking time" and
+
+## 449th - 7 reactors
+4 👍 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1059812731680722984)
+- Posted at 2023-01-03 by **greenhead352**
+> One of my first cutscenes finally done
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1059812731416477828/DELTARUNE_2023-01-03_17-35-52-001.mp4?ex=6b267a85&is=6b252905&hm=51a6578404e18e1e534575f05f1758e5e792d97feeeab3e69e21954f88e967d9&">
+
+## 450th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1058473575977332847)
+- Posted at 2022-12-30 by **greenhead352**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1058473575658573824/DELTARUNE_2022-12-31_00-52-06-633.mp4?ex=6b26e155&is=6b258fd5&hm=7c0ecd06f4f3cdf2a7f95c60016bfc6888c6e73a8aba15cead5cb038d720148a&">
+
+## 451st - 7 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/898434876569694208.webp" alt="ralsei_sad"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/902230256000319579.webp" alt="noelle_WAH"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/627713955158032387.webp" alt="sad_sans">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1053399364967596032)
+- Posted at 2022-12-16 by **lolchick**
+> :(
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> ||is a joke do not alarm||
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1053399364657238087/2022-12-16_16-51-18.mp4?ex=6b26e09b&is=6b258f1b&hm=a370a1a843e3c443e8db707d985f038c35989d8e7649e7212e22cd2388fc2d22&">
+
+## 452nd - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/924109459649880085)
+- Posted at 2021-12-25 by **blaize.mayes**
+> https://cdn.discordapp.com/attachments/757277158212108338/924107979157020702/2021-12-24_19-12-50.mp4
+
+## 453rd - 7 reactors
+7 👍
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/919139257027801128)
+- Posted at 2021-12-11 by \@Deleted User
+> *New spell added to Deltarune Extras: "Protect"!*
+> Raises defense of target ally by 35%. Costs 20% TP.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/919139255316537384/2021-12-11_03-09-29.mp4?ex=6b26e4e3&is=6b259363&hm=572cf739ac1742178ca529dfd165c61e807d2605740b33e41801116401f16472&">
+
+## 454th - 7 reactors
+7 🇺 | 7 🇸
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/900073800094339103)
+- Posted at 2021-10-19 by **mike**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/900073797472882698/unknown.png?ex=6b26bf8b&is=6b256e0b&hm=f2e36357c10b5b57355feeebafef776cef04ec6232afe4cc7c949b9910da6624&">
+
+## 455th - 7 reactors
+7 🇩 | 7 🇦 | 7 🇲 | 7 🇪
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/894905822067458058)
+- Posted at 2021-10-05 by **Knague**
+> I've managed to change seam
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/894905817327870012/2021-10-04_22-26-32.mp4?ex=6b26677d&is=6b2515fd&hm=0d1d8971e6c0b3974f441a9d518bad042bf496a9a28c0fd0aa74708faad4167a&">
+
+## 456th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/885665664143081532)
+- Posted at 2021-09-09 by **Krisppy**
+- Reply
+> ~~5 stars and i make it real~~
+
+## 457th - 7 reactors
+7 ⭐ | 3 📌
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/881247672189747220)
+- Posted at 2021-08-28 by \@Deleted User
+> GOTY 2021
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/881247669673160714/Desktop_2021.08.25_-_12.03.23.01_Trim.mp4?ex=6b26d059&is=6b257ed9&hm=1740563e48069d3980af761eb719d1dd75cee27759efe8cb469d18b7b6c49cd1&">
+
+## 458th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/797904181494808598)
+- Posted at 2021-01-10 by **I'm an issue**
+> I got bored
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/797904181255208990/2021-01-10_14-04-42.mp4?ex=6b26d5ad&is=6b25842d&hm=f1a54c8995067289bdb75b9627e90e2214d809386b388a5717273d2cae614f6a&">
+
+## 459th - 7 reactors
+7 👏 | 6 🍰 | 6 🥳
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/796657655602479124)
+- Posted at 2021-01-07 by **Mr. Luwigi**
+> It's my Deltaswap take's 2 year anniversary today
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/796657655326310420/unknown.png?ex=6b26ea02&is=6b259882&hm=33cdd1b7fbd83a71104d0abb6388762a88a2044ef8147411de85c3ed1de1b1f1&">
+
+## 460th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/794279508420460607)
+- Posted at 2020-12-31 by **I'm an issue**
+> https://benjaminurquhart.tech/files/aCJA0EI88B.mp4
+
+## 461st - 7 reactors
+7 7️⃣
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/749582659369304065)
+- Posted at 2020-08-30 by **Mr. Luwigi**
+> * Seven.
+
+## 462nd - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/654867022236090401.webp" alt="Ya_hear">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/745491436656525443)
+- Posted at 2020-08-19 by \@Deleted User
+> Attack creation has begun
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/745491436203409539/Mettaton_NEO_blasters.mp4?ex=6b26a940&is=6b2557c0&hm=ccf90d8cc0f950cdcf3bdff09bb635ac727f509b03fd68db49b51e83bfd1d9dc&">
+
+## 463rd - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/731985913697140869)
+- Posted at 2020-07-12 by **TheCyVap**
+> took a while to get everything working alright, but yeeee
+> 
+> There will be small adjustments here and there, like with the first four spears.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/731985913088966776/Hm.mp4?ex=6b264ec1&is=6b24fd41&hm=aaf179635dfd253add6cce127d4404dbfb23154194b0d854f11d62585231012b&">
+
+## 464th - 7 reactors
+4 ❤️ | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/688853350690717741)
+- Posted at 2020-03-15 by \@Deleted User
+> a HUD i did for a Pizza Tower Xmas Mod (its noik)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/688853350506299528/noik_crazy_run.gif?ex=6b2646ed&is=6b24f56d&hm=b57a28aa4aa960003ccf26dc7d2232cc67a34601e0d65ca20584fe5e34e25bce&">
+
+## 465th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/641877255211188246.webp" alt="Wii_Clap">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/685794331394572298)
+- Posted at 2020-03-07 by **Garfield Knight**
+> Today I recorded the badly translated version of Don't Forget for my bad translation mod... with my shitty mic...
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/685794331143307279/dontforget.ogg?ex=6b265abd&is=6b25093d&hm=cb662d3cfa9e637f7d87008d58e1aec8b35ff6c8182825c2f20e4f16cc28128d&">
+
+## 466th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/580254945572552704.webp" alt="sanes">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/632390723446243348)
+- Posted at 2019-10-12 by **harp**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/632390714017185802/deltalyzer.mp4?ex=6b2687ff&is=6b25367f&hm=c765d6c5806417c9addb795897bfa0c7b932e78087f5b43b151c6f97cd0eae4a&">
+
+## 467th - 6 reactors
+5 ❤️ | 1 ⭐ | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1581836170734608447)
+- Posted at 2026-12-14 by **techo skill**
+> Chapter 6 leaked text
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1581836170952708127/Totally_Lit_DELTARUNE_Engine_2026-07-18_23-35-25.mp4?ex=6b267dfc&is=6b252c7c&hm=b75b788552cdb5dc174451b927cdf9f6d4a254e70aa56d222ad7e9e6175ecd8b&">
+
+## 468th - 6 reactors
+6 🔥 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1576528964581728317)
+- Posted at 2026-11-29 by **Gelo**
+> Been gone for too long
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1576528963927539763/Screenshot_2026-11-28_192328.webp?ex=6b264d03&is=6b24fb83&hm=fe40308ea6678f5b7e38b6308171caddfd1ec77733c057f4de52375fb17b5504&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1576528964305031198/Screenshot_2026-11-28_185707.webp?ex=6b264d03&is=6b24fb83&hm=74ef776179c7032c32171e5068986048d41b78e80e820301ec8c20bfb5d444b0&">
+
+## 469th - 6 reactors
+5 🔥 | 1 💯 | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1566901229013966868)
+- Posted at 2026-11-02 by **Skye**
+> y'all mind trying out something i've been working on for a while? it's the demo of a game meant to be inspired by what we know of dragon blazers from deltarune, [windows](https://drive.google.com/file/d/1oOzgcz0yUIOsf7H6X_1rNDRHrRQs1c9k/view) [linux x86](https://drive.google.com/file/d/1ZUxqmbyO67AmeNTZrFHVV_Lc4lZLlD6G/view) [linux arm64](https://drive.google.com/file/d/1R16cUACvThaCrucnUlSn7FZ0J3bkvAjD/view), some screenshots attached, lemme know if this is the wrong channel. i'd consider this currently the beta phase as i've ironed out the bigger bugs and mainly just need some testing before i put it up on itch. made it in godot, no AI used
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1566901227222990911/Screenshot_20261102_124010.png?ex=6b26defc&is=6b258d7c&hm=7926b739750f18ae4e04d0d63014a8052c499a75bba3b00ccd74896121659254&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1566901227545960609/Screenshot_20261102_124207.png?ex=6b26defc&is=6b258d7c&hm=a022c134e2301d1e7015369e294a316ba3f7af25f10388902e2d79097fd57b7a&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1566901227940348035/Screenshot_20261102_125042.png?ex=6b26defc&is=6b258d7c&hm=ce73a99f0ee614451dc3b997b640c5f9b4e8abdb4fb5ebf00c56cf0ecb3734a0&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/604807820650741791/1566901228426895402/Screenshot_20261102_125204.png?ex=6b26defc&is=6b258d7c&hm=1493969dd1f41fd425fccf7f3bc0b012475d992498bae6e1a2d1ae0cdfbeb302&">
+<img height=420 alt="Attachment #5" src="https://cdn.discordapp.com/attachments/604807820650741791/1566901228732944474/Screenshot_20261102_132428.png?ex=6b26defc&is=6b258d7c&hm=e0161aba8347bd6b789c4335b20878e9acb671606f5dcb3d3cb1b567f83713be&">
+
+## 470th - 6 reactors
+5 ⭐ | 2 🔥 | 1 🥺 | 1 🙌
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1551675941690802348)
+- Posted at 2026-09-21 by **lolchick**
+> # Looking for a helping hand in PROGRAMMING in [DELTARUINED](https://gamejolt.com/games/deltaruined/759610)
+> 
+> - Mostlys for bullet patterns and minigames, anything related to cutscenes n' stuff is still handled by myself
+> 
+> - Preferably someone who i've already talked to in the past lol, but this one's just a nitpick
+> 
+> - HAS to have experience with UT/DR code, SPECIALLY DELTARUNE if possible
+> 
+> - no paid work, sorry. only accept if you have plenty of free time and wanna have fun. will definitely obviously 100% get full credits for your work
+> 
+> - it's probably just a couple months of work!! ive already got most stuff planned out :))
+
+## 471st - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1551217008232898614)
+- Posted at 2026-09-20 by **Gelo**
+> there we go
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1551217007511212073/image.png?ex=6b26806a&is=6b252eea&hm=564860c5cfa3723c87892c537ca0f3a810c2977d734e216f63b58d00f5e13a61&">
+
+## 472nd - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1549462594069204992)
+- Posted at 2026-09-15 by **BeetleSword**
+> Preview of my Hitbox Viewer mod which also allows for features like pausing, frame advance and quick warps. Will be releasing by the end of the week!
+> 
+> This mod visualizes various collisions and readable representations of positional/angular difference checks across all 5 chapters at extremely high accuracy, including all standard rpg battles of all soul modes, relevant battle ACTs, overworld avoidance sections, teacups, punchout, boards, most physical challenges (standard and battle versions), climbing sections and platformer mode, and accounts for various strange behaviours that will surprise many people even exist.
+> 
+> I just have the warp points left to implement, I'm excited to get this into the public's hands after having worked on this on and off for about 3 months!
+> 
+> https://www.youtube.com/watch?v=jurpoXFOmjU
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1549462592530161785/DR_-_Pink_orb_passthrough.mov?ex=6b26b5fd&is=6b25647d&hm=be3a3802d170d962a8e4b79636f12f45c3557e5b9087e7adfead075e426487e4&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1549462593100451902/DR_-_Keep_type_battlebox_silliness.mov?ex=6b26b5fd&is=6b25647d&hm=2e8c1e5f96c6b28557e5ca2cf699d399c3ff77c24d9875730d8b665e2f51e609&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1549462593738113144/DR_-_YGS_hitboxes.mov?ex=6b26b5fd&is=6b25647d&hm=c1564828099aca9fb564f1c3458ec231314433be5ef9385a602d65e2dad54f8a&">
+
+## 473rd - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133765685277.webp" alt="susie_irl">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1549093041749631008)
+- Posted at 2026-09-14 by **techo skill**
+> Oh and also I didn't code a lot of the overworld menu because tenna is only a party member in battle (he wears tennatie lmao)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1549093041007104070/image-20.webp?ex=6b26af51&is=6b255dd1&hm=441225c1ead0d407d7465f9df04f50f9b1ee2c8decaf2fd95c4204e4ff619b14&">
+
+## 474th - 6 reactors
+6 🔥 | 5 ⭐ | 2 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1544916969038553098)
+- Posted at 2026-09-03 by **BlitzenBoops**
+> Making strides on the first town of the game! Most stuff very temporary (don't mind the hard cut-off there,) but at least it's progress :-)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1544916968254210058/FirsTown.mp4?ex=6b26a74c&is=6b2555cc&hm=74098e75f852c088a4f67d10b70d7c537f62e07e5ccc9c73b0e8fbb95a42bfa1&">
+
+## 475th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1543645854148075660)
+- Posted at 2026-08-30 by **RTF.**
+> the no hit mode swoons you
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1543645853682499635/2026-08-31_00-31-00.mp4?ex=6b26a4bb&is=6b25533b&hm=f1128dcc388a4c444c273c034f2e2166fce614199829b85141a9bdaf54f73a09&">
+
+## 476th - 6 reactors
+5 ❤️ | 1 🙌
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1541785461939511316)
+- Posted at 2026-08-25 by **Gelo**
+> chapter 2 update out
+> https://gamebanana.com/mods/696891
+
+## 477th - 6 reactors
+6 🔥 | 3 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1538991064927445092)
+- Posted at 2026-08-17 by **total yes**
+> pumpinns
+> the pippins of flower kingdom
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1538991064558469210/image.png?ex=6b26d91e&is=6b25879e&hm=71b05c21cdd0aca4e69c75ce2d0da6836502eca877a7684e78f91d78f8914a8e&">
+
+## 478th - 6 reactors
+5 🔥 | 3 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1537893872712286421)
+- Posted at 2026-08-14 by **total yes**
+> berdly battle face
+> 
+> all ofmy sprites are all free to use by anyone unless stated otherwise and no credit is needed
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1537893872686866583/image.png?ex=6b26cfc7&is=6b257e47&hm=596185ca4239c4ed458077913bf8fef8e86bf6fbddf2e2938b2efeaf38a04d27&">
+
+## 479th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1533939383777099857)
+- Posted at 2026-08-03 by **total yes**
+> should i do another chapter?
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1533939383294496878/image.png?ex=6b2644a0&is=6b24f320&hm=01142f6d3e3ae80bc9907826da438777996886bd599f9c384acc6285dc1a0a8f&">
+
+## 480th - 6 reactors
+3 ❤️ | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1533925700103438536)
+- Posted at 2026-08-03 by **Choboy46**
+> the actual interaction for this patch looks kinda half-assed so i modded the game to make it look more intentional
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1533925699583213798/2026-08-03_15-48-12_-_Trim.mp4?ex=6b26e0a1&is=6b258f21&hm=c67f2d03011b4b59b1ad6f2825f108a17c71383bbcf7b3e5ccc46db8483f949d&">
+
+## 481st - 6 reactors
+4 🔥 | 2 🥺 | 2 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1532982338898890843)
+- Posted at 2026-08-01 by **❆ Ｎｉｚ ❆**
+> babble vox
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1532982338257158164/Screen_Recording_2026-07-31_232218.mp4?ex=6b26bdce&is=6b256c4e&hm=396e9b6e6b089dd8d4d231d7156132de6850ba4036d89aeaabf049f65c7cae59&">
+
+## 482nd - 6 reactors
+5 🔥 | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1532695906753712309)
+- Posted at 2026-07-31 by **sebastian 🐾**
+> i made a fem flowery
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1532695903968821328/image.png?ex=6b265bcb&is=6b250a4b&hm=7a9243eebdb4b85e4087289e2fe7f3e0fffd117d48d4090aef5b8021dcf58ad3&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1532695904539115550/spr_femflowery_idle3_0.png?ex=6b265bcb&is=6b250a4b&hm=db88e434567cfbb1ce3456b05625449e5a8af40ad6f7d64aeed9097953ef936d&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1532695904895766608/spr_femflowery_idle3_1.png?ex=6b265bcb&is=6b250a4b&hm=04f8f59f1eef870e8509db4bc8dd8cfac48fa7a025c930596451094599de7052&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/604807820650741791/1532695905281769593/spr_femflowery_idle3_2.png?ex=6b265bcb&is=6b250a4b&hm=a87ac7fb5fbbe259d64753cc7771575b56c2ff4faea187ee96d9e781fc8ad498&">
+<img height=420 alt="Attachment #5" src="https://cdn.discordapp.com/attachments/604807820650741791/1532695905658998784/spr_femflowery_idle3_3.png?ex=6b265bcc&is=6b250a4c&hm=06aac066216c3c514b3d4ff0b6d88f32bf74e13d66adb066ddb3c5fe81211985&">
+<img height=420 alt="Attachment #6" src="https://cdn.discordapp.com/attachments/604807820650741791/1532695906200326304/spr_femflowery_idle3_4.png?ex=6b265bcc&is=6b250a4c&hm=4935a18ede6097eb86e0796e2683ff3b972c9f4a9b72157ebe9a2584465bf512&">
+
+## 483rd - 6 reactors
+4 ⭐ | 5 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1532268041646374923)
+- Posted at 2026-07-30 by **The Now**
+> Got around to adding the act system in. Currently it works by creating methods that are ran when a target enters their act state, which is just called on when the act animation finishes. I'd say it's on par with trying to make an act in chapter 1, albeit a bit less cluttered since they're no longer nested into the step function of a monster and instead set during the create step. My next goal is getting spare and pacify done. Then moving onto the other fun stuff with this mod. Well after some clean up to the fighting stuff. But still. same diff really. Feel free to send feedback and shit.
+> 
+> TL;DR - Act system finished for Deltarune: Gamified
+> 
+> "Fuck you!" - Rudinn
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1532268039607681064/8mb.video-Zzx-hw9jcIlI.mp4?ex=6b26c790&is=6b257610&hm=9a222f8cd9349a9e1e4eccd1672b90e01e67917548c632c33b00fe93d8d0915b&">
+
+## 484th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1530303030954819596)
+- Posted at 2026-07-24 by **lolchick**
+- Reply
+> puzzles....
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1530303030656761967/2026-07-24_16-53-25.mp4?ex=6b26e1c2&is=6b259042&hm=b0e7ebce9ddd0f4cfe77babcbd8ea94b28a845c20c08a2b75778a674ca2fee61&">
+
+## 485th - 6 reactors
+6 🔥 | 2 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1527803311011659837)
+- Posted at 2026-07-17 by **Ventibee**
+> this feels a lil odd but im not gud at pixel art! plus i think im making the vessel use a katana like instead of a sword
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1527803310625788096/Captura_de_Tela_326.png?ex=6b265b76&is=6b2509f6&hm=6f2a7f0df9443260428e375dbf429455505b410c49973d79ce475f9c4b6ffe1d&">
+
+## 486th - 6 reactors
+6 🔥 | 3 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1527416986865369108)
+- Posted at 2026-07-16 by **Gelo**
+> Ok maybe i should first tell what am i doing mod wise
+> 
+> if you have seen some dr/ut memes you know about the icon of the character mario galaxy style they put in the dialogue box, well yeah that's pretty much the mod i'm doing 
+> 
+> i already done all of the darkners now i'm working on the lightners
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1527416986542411956/image.png?ex=6b26452b&is=6b24f3ab&hm=f701e256bba9ba07ae283eb576d72bfb377cffd7fc1d89796c63c81c2753cc21&">
+
+## 487th - 6 reactors
+6 ⭐ | 1 🔥 | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1515816947827212429)
+- Posted at 2026-06-14 by **Hoshi-Kitsune**
+> I made the Mew Mew poster more accurate to her design.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1515816947491536926/mewmewposteredit.png?ex=6b2641ca&is=6b24f04a&hm=42cb54b8a3bc155d1839a07aaac0e463421fb1aed95ac87e5422a83f368b92bd&">
+
+## 488th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1510649981932015656)
+- Posted at 2026-05-31 by **Gelo**
+> https://gamebanana.com/mods/682021
+
+## 489th - 6 reactors
+5 🔥 | 1 ⭐ | 1 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1503056568097312820)
+- Posted at 2026-05-10 by **❆ Ｎｉｚ ❆**
+> Im trying to recreate Dalterune Chapter Select
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1503056567812227213/VID-20260509-WA0103.mp4?ex=6b26a303&is=6b255183&hm=e797c3e6fc3752e027ef36c75e8d0b8a92dda2d4c17468f0cb8f73f126460f7c&">
+
+## 490th - 6 reactors
+5 ⭐ | 2 ❤️ | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1502644076263243807)
+- Posted at 2026-05-09 by **Sy**
+> Our team made a mod for UNDERTALE that recreates the Undertale 10th Anniversary Stream!
+> Almost everything from the stream has been faithfully recreated, so please give it a try!
+> https://gamebanana.com/mods/638182
+
+## 491st - 6 reactors
+6 🔥 | 4 ⭐ | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1499605259763580978)
+- Posted at 2026-05-01 by **obj_techoskiller2**
+> deltarune but i just made a totally normal climbing section which is pretty cool i guess
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1499605259155280065/Totally_Lit_DELTARUNE_Engine_2026-04-30_23-50-15.mp4?ex=6b269afb&is=6b25497b&hm=5621ebad53894184c17cc75e46d2f7633911629c657eb0f9bcba672f8a7b2f76&">
+
+## 492nd - 6 reactors
+4 ⭐ | 6 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1498891218208297021)
+- Posted at 2026-04-29 by **Ellie!!!!**
+> Been stalling on editing this for too long.
+> https://youtu.be/ZZe6hbHWhIc
+
+## 493rd - 6 reactors
+6 🔥 | 3 🥺 | 2 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1497449815888629923)
+- Posted at 2026-04-25 by **Voxeloo**
+> As any successful samaritan does, I'm making a mod that allows you to change your window size! I'm just starting out with learning to mod Deltarune/Gamemaker in general so it's very fun to get to work on this, even if it's a very overdone concept pfft.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1497449813137035354/image.png?ex=6b26ac90&is=6b255b10&hm=d51e9c4f69cc9e6984eeb8faeb57ca1b1170677ccdde719eceb8677ae1dd6eb4&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1497449814735196200/image.png?ex=6b26ac91&is=6b255b11&hm=763af927d3b2140cc8cf4cf2c9b1a8f8b500b6d56e26bf894a9f57a09e5a8519&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1497449815078863020/image.png?ex=6b26ac91&is=6b255b11&hm=5e68c080ce0858631c1ee26d1c72b1a4fb600f9111c38e4242501d31af2b4291&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/604807820650741791/1497449815540240494/image.png?ex=6b26ac91&is=6b255b11&hm=e372783226f69ed1cd3c7e2acc0432918ceed76782f39d8dda46bca7f9cabb51&">
+
+## 494th - 6 reactors
+5 🔥 | 1 ⭐ | 1 🐸
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1495051025986359316)
+- Posted at 2026-04-18 by **rrigatoni**
+> berdly.com Trailer
+> https://www.youtube.com/watch?v=LWXmlDtOGUw
+
+## 495th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1493804814470086677)
+- Posted at 2026-04-15 by **❆ Ｎｉｚ ❆**
+> https://cdn.discordapp.com/attachments/1493235421331853362/1493802885723586600/2026-04-14_20-29-19.mp4?ex=69e04bd9&is=69defa59&hm=498b761b98a636aa2d7a7df8e22b812b966bdef1e9cb3f94f74ea10346509133&
+> 
+> WHAT DO YOU GUYS THINK ABOUT THIS
+
+## 496th - 6 reactors
+2 🥺 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1485356664767909909)
+- Posted at 2026-03-22 by **rrigatoni**
+> Church of Mew Mew Kissy Cutie
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1485356664189091872/anime_church.png?ex=6b26d831&is=6b2586b1&hm=0c75ab5002b49158e00be073aa08d8303ffdcf5d3a259b3533d39185d533dd13&">
+
+## 497th - 6 reactors
+6 ⭐ | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1477584234146173032)
+- Posted at 2026-03-01 by **Draco**
+> Phase 2's attacks are basically done, just need to do some detailing between the attacks.
+> 
+> (i kind of want to give him a damage sprite, but i'm not really sure what that would look like yet...)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1477584232103674090/2026-03-01_03-22-15.mp4?ex=6b26410d&is=6b24ef8d&hm=d5ccecba426d2efbb1591b279b9e56c29171b9c8cdae8a390eb3dd63d4f2603f&">
+
+## 498th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1476725742824984668)
+- Posted at 2026-02-26 by **MDTravis (on break)**
+> https://cdn.discordapp.com/attachments/1313870049743999016/1476722984998801500/2026-02-26_18-26-42.mp4?ex=69a228f3&is=69a0d773&hm=c60c1ad19f34192414b44c41a21ced5dd084e9d79d4ce2e8ddb979768bdf14e8&
+> i return from my cave to show yet another engine experiment of mine
+> and now i must go back in my cave
+
+## 499th - 6 reactors
+6 🔥 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1473810745853743196)
+- Posted at 2026-02-18 by **Harluf 🎄**
+> Now Snowing Town! (WIP)
+> - *Undertale Full of Love*
+> (If you're interested in participating in this project, PLEASE, DM me)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1473810741478817885/UNDERTALE_2026-02-18_23-24-18.mp4?ex=6b265e76&is=6b250cf6&hm=3c53cf4180b40bf3e8c29902e95df80153a64552e2d3bbbd9f60e68c0a812a2e&">
+
+## 500th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1468110443276013783)
+- Posted at 2026-02-03 by **obj_techoskiller2**
+> i was bored so i started coding a newsletter website for my engine (it's not done)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1468110442986733590/image.png?ex=6b26b9a5&is=6b256825&hm=0975281902f233bbc2a8bf5959fcc6406d9b8d8c4f27f3e96b9199a72cd3b35d&">
+
+## 501st - 6 reactors
+5 🔥 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1460360943962685575)
+- Posted at 2026-01-12 by **jolly pretzel 🥨🎄**
+> mini kris with a car
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1460360943593591080/they_play_with_da_car_1.png?ex=6b26e09d&is=6b258f1d&hm=4a3703fec5b0dac84739a7014ca2e48fa4a7d8eeca39fefe1e99a998f3d06fc8&">
+
+## 502nd - 6 reactors
+6 🔥 | 1 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1458638629588172840)
+- Posted at 2026-01-08 by **❆ Ｎｉｚ ❆**
+> New Monster Battle Royale progress (mod of <\@836729039933931529> )
+> Here’s how it looks now — Sans can dodge (until he can’t anymore), plus custom stats :3
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1458638622197809498/2026-01-07_19-35-41.remuxed.mp4?ex=6b268b53&is=6b2539d3&hm=83e6dc80f8e7a357d8fbfafa10d42a64ce225bedaa4350a6b744e9f3295462ca&">
+
+## 503rd - 6 reactors
+6 🔥 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1457555906635235339)
+- Posted at 2026-01-05 by **mc-intosh**
+> The website for REMOTERune is now up:
+> Desktop and mobile friendly
+> 
+> https://remoterune.skibidi.software/
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1457555906739961896/image0.jpg?ex=6b268f78&is=6b253df8&hm=404c1ba95a0ff7f30580ada4fa6e592d8d7041dc4dc0915d8a6eea1ecacffb73&">
+
+## 504th - 6 reactors
+6 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1453506922136338505)
+- Posted at 2025-12-24 by **TrueFace [🌇]**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1453506922115236084/20251224_225641.jpg?ex=6b26550f&is=6b25038f&hm=d6185c44b4855cfe4de6564064c859d3936cbcc8b14fd4aa042fea671ccb4a03&">
+
+## 505th - 6 reactors
+6 🔥 | 3 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1447599640215289900)
+- Posted at 2025-12-08 by **sebastian 🐾**
+> progress
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1447599640085008525/8mb.video-YzE-X7XJPtFk.mp4?ex=6b269839&is=6b2546b9&hm=c7c0da5a971bce7dde3e756692b163ff7c356c263289b36c45698c802a905766&">
+
+## 506th - 6 reactors
+6 🔥 | 1 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1445598056342098011)
+- Posted at 2025-12-03 by **sebastian 🐾**
+> <\@1187139011685396563> <\@553499669226061844> <\@873029687968948246> <\@860812270946353163>
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1445598055855423672/image.png?ex=6b26905a&is=6b253eda&hm=c70db8c4b7fb45ec3d01354a7f5f78b0a139e4cbc5d42e86e80fe2246165d4b8&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1445598056107212862/image.png?ex=6b26905a&is=6b253eda&hm=dd5b835a03b10b0ec76fff585f9169ebfca6d4831331caf0f9c364c3b3e4e66c&">
+
+## 507th - 6 reactors
+4 🔥 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1444153272154984580)
+- Posted at 2025-11-29 by **❆ Ｎｉｚ ❆**
+> does this particles look good?
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1444153271936876795/2025-11-28_20-28-56.mp4?ex=6b2694cb&is=6b25434b&hm=856f2ecdb989dfcd03e8b163aff4501431139161576dd3f6750285d60bace792&">
+
+## 508th - 6 reactors
+3 🥺 | 5 ⭐ | 3 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1440492166823809065)
+- Posted at 2025-11-19 by **lily**
+> BOOOOOOORIIIIIIIING where's my super cool dust murder sans fight
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1440492166110515200/image.png?ex=6b26721f&is=6b25209f&hm=c4ec08d7e1ecc67bc23f24811b33180a46274397481faa5ac3a080b665a9b103&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1440492166513164378/image.png?ex=6b26721f&is=6b25209f&hm=0b6296b1088cad2216cf5dfbe355d10d3e2b46332180f7c080f7726cc19ce6e9&">
+
+## 509th - 6 reactors
+5 ⭐ | 6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1437384207943995413)
+- Posted at 2025-11-10 by **photon**
+- Reply
+> cleaned up and now you can customize the ui
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1437384208032206848/image.png?ex=6b26585c&is=6b2506dc&hm=a56ec10a341e386d6fd4fb8a8eaed15184612f0dbb2a1ba5ce3bd6e5d28df71b&">
+
+## 510th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1436379961555685407)
+- Posted at 2025-11-07 by **NERS**
+> After a lot of procrastination i made a mod that controls all 4 deltarune chapters at the same time
+> This is the worst thing ever but i'm planning to try to speedrun with this at some point
+> https://cdn.discordapp.com/attachments/779455689079914569/1436376974787612894/2025-11-07_17-22-21.mp4?ex=690f61cd&is=690e104d&hm=e92a8fa6a0d0937b6798e81baae3b09f8f270f869f1555ccfee402a4cd32c71b&
+
+## 511st - 6 reactors
+2 🔥 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1435397742196297748)
+- Posted at 2025-11-04 by **spon**
+> if you were one of the people who helped me code the noodle legs, this is what you have helped create, so thank you
+> 
+> `i had this coded since february, i just didnt record it before since i dont have any real reason to share it`
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1435397741558894744/2025-11-0416-22-31-ezgif.com-resize-video.mp4?ex=6b265e91&is=6b250d11&hm=3552d8189a0c73a0e23858c9c60d97f88786df186035357def61495fb9f70d7e&">
+
+## 512nd - 6 reactors
+6 🔥 | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1433963563558506566)
+- Posted at 2025-10-31 by **Astral**
+- HAS_SNAPSHOT
+
+## 513rd - 6 reactors
+4 ❤️ | 4 🔥 | 1 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1433043285840101460)
+- Posted at 2025-10-29 by **Doru**
+> https://x.com/IamDoru1/status/1983483185418944816 continuing my deltarune poster series for chapter 2
+
+## 514th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1429208098861748377)
+- Posted at 2025-10-18 by **mc-intosh**
+> eases are my passion
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1429208098605764751/2025-10-18_22-30-42.mp4?ex=6b264384&is=6b24f204&hm=5b3e6f029dced9cc7e540ec895761850772ef123360c822346443ead2d42b1ac&">
+
+## 515th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1426241814284861523)
+- Posted at 2025-10-10 by **Ellie!!!!**
+> I also wanted to show this off for UR!!!!
+> I made a new act, and I might release an Act guide soon. (It was hard to figure it out initially)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1426241814314090586/image-22.png?ex=6b26adb2&is=6b255c32&hm=3e0e391a9a03f57eb59e745310ae7d26cafd364910e90c44ab362b7abdbdda55&">
+
+## 516th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1425924170557947955)
+- Posted at 2025-10-09 by **TheCyVap**
+> reworked the basis for how party members become "dead" in my nuzlocke mod thingy
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1425924170033791156/2025-10-09_13-40-25.mp4?ex=6b26d75e&is=6b2585de&hm=a29e17345e8a6ca1f209e1b4ce48705b7b16438004c720b06f9e734a485057b7&">
+
+## 517th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1425708974241484861)
+- Posted at 2025-10-09 by **unused acc**
+> DEAR GOD
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1425708973864255558/image.png?ex=6b26b7b3&is=6b256633&hm=602db53d74b5be054396290d4f47ae29286a1ba27d1d3ad80e41ac657c38dde7&">
+
+## 518th - 6 reactors
+5 ⭐ | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1391589038485405718.webp" alt="tobyyummers">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1422614274819493919)
+- Posted at 2025-09-30 by **Princess Moony**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1422614274525626518/image.png?ex=6b26aa49&is=6b2558c9&hm=9787ba739861a0496a57fc23686c11e5f4d171e308d119203b4d0222c544e1c0&">
+
+## 519th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1422058724943728761)
+- Posted at 2025-09-29 by \@Deleted User
+- HAS_SNAPSHOT
+
+## 520th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1420373993273167983)
+- Posted at 2025-09-24 by **𝕀ℝ𝕌ℤℤ🂡**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1420373992572981329/2025-09-24_10-39-09.mp4?ex=6b266cdd&is=6b251b5d&hm=e172ba6d522a9f43615d2430fb4143a3a1f050e593e5e05a4e3cb9d5fde76758&">
+
+## 521st - 6 reactors
+6 ⭐ | 2 🥺
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1417862875573260329)
+- Posted at 2025-09-17 by **Yeghor Play**
+> I'm surprised no one made this video yet
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1417862874738724884/km_20250917_480p_24f_20250917_151600.mp4?ex=6b2684b3&is=6b253333&hm=803e9bfe48b4c4e26fa0c219e73e16e7b65335b03343eb8b13502e698b973898&">
+
+## 522nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1411841343642407054)
+- Posted at 2025-08-31 by **Choboy46**
+> recreating gpu effects in godot is hel lol
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1411841343453659287/FOUNDATION_SHARP_DEBUG_2025-08-31_18-31-35.mp4?ex=6b265d77&is=6b250bf7&hm=8cc709970f66ac978ebadaebf378dbaff84d147315412ac01e04b144499f17a1&">
+
+## 523rd - 6 reactors
+6 ⭐ | 5 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1411688209133342891)
+- Posted at 2025-08-31 by **Ellie!!!!**
+> I spent about 5 hours changing every single Frisk sprite.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1411688208605122581/New_Frisk.png?ex=6b267798&is=6b252618&hm=8eedf6e608687a3d50d648ed4f0385f628409947cfeeec3d557af7c7224a646e&">
+
+## 524th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1411455497214754887)
+- Posted at 2025-08-30 by **Ultra9**
+> New battle mechanic I made while messing with chapter 4 code
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1411455496497397780/Gravacao_de_Tela_2025-06-26_211951.mp4?ex=6b26479d&is=6b24f61d&hm=59e795f8e58d6fce9c8026bdff3d5b34a9fa1457d067095f0ad60bbd19e2533d&">
+
+## 525th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1411046065347624960)
+- Posted at 2025-08-29 by **Choboy46**
+> i spent way too much time on this
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1411046064852828160/FOUNDATION_SHARP_DEBUG_2025-08-29_13-52-45.mp4?ex=6b26c48d&is=6b25730d&hm=d2b5a06cf6e2df3e30d72537d0fbaa59fe450dcac7e741578f965eb2d46666ff&">
+
+## 526th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1410907823264628736)
+- Posted at 2025-08-29 by \@Deleted User
+> Okay, this is nothing, I just found it funny
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1410907822899728444/Screenshot_20250829-1035372.png?ex=6b2643ce&is=6b24f24e&hm=cfad9d04779fc436d14b8a156b0470d148050a1b5081a957f4d24cd6adc36e14&">
+
+## 527th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1410699837648670820)
+- Posted at 2025-08-28 by **Ultra9**
+> Some new stuff
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1410699835304312922/image.png?ex=6b26d39a&is=6b25821a&hm=00abe722a87d7a65b10af19e0068a49cfe77de9bec902e6e9e340f939c2e8db9&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1410699836013019187/image.png?ex=6b26d39a&is=6b25821a&hm=68a583f5d9660e42001ec664678f03b8a64b4683c4f8395520ebedc2c9b565f8&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1410699837095153798/image.png?ex=6b26d39a&is=6b25821a&hm=d8df749f33948284e0e88565553b366eaa0242353300eda6796528b34aca9929&">
+
+## 528th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1408594668173656065)
+- Posted at 2025-08-22 by \@dumbpro555
+> So I had Play Dumb and Play Smart...
+> And I needed a third option...
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1408594668182311023/image.png?ex=6b266b43&is=6b2519c3&hm=e0eefcae4baffbc2225b2ab8e6a5c246d25040ff82a59693fef18348bbace665&">
+
+## 529th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1407994661414375486)
+- Posted at 2025-08-21 by **Valcom**
+> Doing some Chapter 2 repainted stuff right now
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1407994660894412904/2025-08-21_01-45-29.mp4?ex=6b26df76&is=6b258df6&hm=81b7f7afd6e74161799c2014228f071073465b974da35d20324c933b2319acca&">
+
+## 530th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1407372443869511830)
+- Posted at 2025-08-19 by **Harluf 🎄**
+> testing effects
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1407372443575652362/UNDERTALE_2025-08-19_16-34-20.mp4?ex=6b26963a&is=6b2544ba&hm=8443aeeba50de4a39fd29ad9b164511393a7f50d7e7e2c13010094a65d190627&">
+
+## 531st - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1407179573090844755)
+- Posted at 2025-08-19 by **Ninjacat25 (Neon’s Husband)**
+- HAS_SNAPSHOT
+
+## 532nd - 6 reactors
+4 ❤️ | 2 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1406044898527805643)
+- Posted at 2025-08-15 by **Landimizer**
+> hi i made a thing
+> https://www.youtube.com/watch?v=BXpiiY78NsU
+
+## 533rd - 6 reactors
+3 🔥 | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1405330698117840976)
+- Posted at 2025-08-13 by **mc-intosh**
+> https://cdn.discordapp.com/attachments/1393174000758292653/1405323344550821908/Runner_vERKdATQkV.gif
+
+## 534th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1402834820480110673)
+- Posted at 2025-08-07 by **Jaiden**
+> speakin of which.. (wip #2)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1402834819942977577/Screen_Recording_2025-08-05_121624.mp4?ex=6b268efc&is=6b253d7c&hm=5e355f0f4023327176824ab2d7ed6861cf13633766b77cdd924900f8ba2497c5&">
+
+## 535th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1402056536636915804)
+- Posted at 2025-08-04 by **Jaiden**
+> Its a wip but its goin well
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1402056536188129350/Screen_Recording_2025-08-03_154120.mp4?ex=6b265d27&is=6b250ba7&hm=9cb690915f2c6c2b2c497db4cdd3196a1ea90466399d212ec3dc89c707589dc1&">
+
+## 536th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1401624765562884159)
+- Posted at 2025-08-03 by **Doru**
+> https://twittervx.com/IamDoru1/status/1952061858355270117 made an animation for undertale yellow!! Feel free to check it out if you liked the series, I spent a lot of time on this!!
+
+## 537th - 6 reactors
+5 ❤️ | 3 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1401325294413021316)
+- Posted at 2025-08-02 by **Harluf 🎄**
+> I have arranged for the light to come from inside the door
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1401325294400569476/image.png?ex=6b265721&is=6b2505a1&hm=1f9c86091c54160ebcd70ed5ece21c866d17616be6718ac79e2a424f6ddc3a30&">
+
+## 538th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1400796968229535845)
+- Posted at 2025-08-01 by \@Deleted User
+> Heya, whatcha think of this?
+> https://youtu.be/h8nI4Tvj9Ks?feature=shared
+
+## 539th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1399621610725572639)
+- Posted at 2025-07-29 by **Darkral**
+> BetaPack Toriel on the phone
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1399621610419392522/image.png?ex=6b26bbf3&is=6b256a73&hm=804d9b893f7d79d83300c29d0bb209d9b62a5143a36e6a4e6a531094cfadf209&">
+
+## 540th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1398251006848143410)
+- Posted at 2025-07-25 by **Ninjacat25 (Neon’s Husband)**
+- HAS_SNAPSHOT
+
+## 541st - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1397099274281685074)
+- Posted at 2025-07-22 by **ZeDo**
+> https://bsky.app/profile/zedogica.neocities.org/post/3lujtlfp2622i
+
+## 542nd - 6 reactors
+3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/748911244022644756.webp" alt="weed"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd"> | 3 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1395854225333948507)
+- Posted at 2025-07-18 by **J**
+> Equipment Plus also contains brand new equipment. All of those are fusions I'm pretty sure. Here's one <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2">
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1395854225518624798/image.png?ex=6b26df0d&is=6b258d8d&hm=ddb9b0058762871d4bc127ba82e7b2c8f7db3bc4b7d4c8e885857e073b524916&">
+
+## 543rd - 6 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You"> | 1 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1394879556342648863)
+- Posted at 2025-07-16 by **Cozmo the Jolly :3**
+> Ok! I added a new download for Undertale Rainbow!
+> 
+> INCLUDES:
+> 
+> - All Ghost Overworld sprites.
+> 
+> - Ghost dialog for the Ruins!
+> 
+> - No dialog sprites (disable Headghost Faces in settings)
+> 
+> KNOWN GLITCHES:
+> 
+> - USING CHECK WILL CRASH THE GAME! I don't know if it's for specific monsters, or why this is so, but it WILL happen!!!
+> 
+> - The ghosts will be positioned oddly in the first "rotation of perspective" room. It will fix in the next room.
+> 
+> https://gamebanana.com/wips/94255
+
+## 544th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1394189896746532894)
+- Posted at 2025-07-14 by **EpicBaby**
+> I remade some of the board sprites as a character ROM for the NES.
+> My original plan was to remake board 1 as a 3-player NES ROM. However, due to some limitations (most notably running out of color palettes, and the fact that the boards are split between NES gameplay, Deltarune battles, and quizzes), I've cut that down to just recreating a demo room.
+> I might reuse some of the sprites to try to remake the (single player) mantle games though.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1394189896276774973/image.png?ex=6b26bfc6&is=6b256e46&hm=5c0cb85535567c3c81e892680e15eeff2f5f210584aff5a98392949777484a7f&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1394189896553463910/image.png?ex=6b26bfc6&is=6b256e46&hm=0677178857ea214726950c4ee444f56d7cdeacbf5284d360d83a28be3f490c0e&">
+
+## 545th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1392277178896613377)
+- Posted at 2025-07-08 by **Mitya**
+> Custom small change to Papyrus (atleast it will go used in a mod)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1392277177868746873/2025-07-09_014813.mp4?ex=6b2661ea&is=6b25106a&hm=09bc378bfaa248354d24f876cab5a326ea5390aba1d5d21bc67becd4acad9cc8&">
+
+## 546th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1391787499306877029)
+- Posted at 2025-07-07 by **deleted_user_4af621a13469**
+- Reply
+> 40% done
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1391787498505764904/SPOILER_image.png?ex=6b26941d&is=6b25429d&hm=cbfcbd9b9b955b91b47c474ca2d458c9c413aedf77ff83d063e79fa1b8b14a48&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1391787498803298396/SPOILER_image.png?ex=6b26941d&is=6b25429d&hm=be1235b3e277c3deada7a1c4fd7f6af16dc912b03ec2f16d93a76bbcda0c1a1c&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1391787499109617725/SPOILER_image.png?ex=6b26941d&is=6b25429d&hm=46f9876090821705eed5a1b26fd3786a79646a3323ca354bc58b069ac16a87d5&">
+
+## 547th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1390795059338674371)
+- Posted at 2025-07-04 by **Galfriend**
+> Krismas
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1390795058927894641/image.png?ex=6b264395&is=6b24f215&hm=984d766e006788db804d41ef4b373277091fc394d257c559aa1e6865f5f530c5&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1390795059204587660/image.png?ex=6b264395&is=6b24f215&hm=63c246b46baa4ee705efbdff1be565e6e38f5ad877ea5a8bb210bbec4e8392e7&">
+
+## 548th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1389119437218644088)
+- Posted at 2025-06-30 by **TheWilmster**
+> ut and dr fangame progress
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1389119436761595975/2025-06-30_01-43-34.mp4?ex=6b26c28a&is=6b25710a&hm=50f90057447da3abda42f38d0611419ae4614ae30a378832235d686cfe2a87f7&">
+
+## 549th - 6 reactors
+5 ⭐ | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/768701181367025674.webp" alt="inverse_dog_2"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1356144129410596936.webp" alt="puppy_pleading">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1386558202308464793)
+- Posted at 2025-06-23 by **J**
+> https://cdn.discordapp.com/attachments/1342265747950403604/1386206135018852463/2025-06-22_11-47-02.mp4?ex=68598551&is=685833d1&hm=3c11cfb4c8a4401d79eeb08a11ac7b7c6b56e83a787f09b8d1e8b58965aafff5&
+
+## 550th - 6 reactors
+5 ⭐ | 1 ♦️
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1384939149437566977)
+- Posted at 2025-06-18 by **carst01stn**
+> Everyone check out my new mod!
+> https://gamebanana.com/mods/601341
+
+## 551st - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1382424632497537114)
+- Posted at 2025-06-11 by **Harluf 🎄**
+> I made a dark version
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1382424632300146738/image.png?ex=6b26cb44&is=6b2579c4&hm=cc7a646a38c4939ece422c7d4d568cadf7f276369de12d2803435de62cdd5522&">
+
+## 552nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1375611094105854022)
+- Posted at 2025-05-23 by **cdc**
+> very finished battle system
+> -# at least the cutscenes are sort of stable
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1375611087956742204/Runner_hhIWpcbPLd.mp4?ex=6b266568&is=6b2513e8&hm=caf085f35b545aec25402d1e03b3f44156e0f705c93e9e0beb6b4ec4c61cad24&">
+
+## 553rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1372956556160794635)
+- Posted at 2025-05-16 by **deleted_user_4af621a13469**
+> really like these tiny texts i probably 'll keep them
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1372956555904815114/image.png?ex=6b26a06f&is=6b254eef&hm=5c57ee3ee2dd2afa3aec28069abfe14eb38cee3ea5c5e695e14c65eae50ad5d9&">
+
+## 554th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1097173064753631252.webp" alt="ultra_weed">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1370859683245592627)
+- Posted at 2025-05-10 by **I'm an issue**
+> Time to make the text slower when you try to skip
+
+## 555th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1369870827335716864)
+- Posted at 2025-05-08 by **J**
+> New sounds for these dudes
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1369870826966487152/2025-05-07_23-36-41.mp4?ex=6b269b60&is=6b2549e0&hm=c2a5e7fd6d4b8d68fee4c55101f93d1bd97abfee5f351938d73579a91a54db88&">
+
+## 556th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1369674600014675988)
+- Posted at 2025-05-07 by **lucy**
+> https://gamejolt.com/games/nutdealert/983622 Its finally fixed up, thank you <\@1354983655700959293> for pushing through and helping me get this done!
+
+## 557th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1369000930074427392)
+- Posted at 2025-05-05 by **shibe**
+> https://bsky.app/profile/onetale.bsky.social/post/3loguqdd2ck2w
+
+## 558th - 6 reactors
+4 ⭐ | 2 🔥 | 1 🐐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1368228464028549244)
+- Posted at 2025-05-03 by **Steel**
+> Weird
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1368228463466516570/UNDERTALE_2025-05-03_10-03-35.mp4?ex=6b26908e&is=6b253f0e&hm=507274cfca005b5b51a1be283aaf7890d507480ea16ffb0ae2b027b82ec2f253&">
+
+## 559th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1363570454178173108)
+- Posted at 2025-04-20 by **kubune 🤍**
+> I started modding undertale today. Did this in 1 hour. No tutorials, just previous experience on modding past games :)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1363570451955060887/genoAsgoreMod.mp4?ex=6b26c1f1&is=6b257071&hm=4fcc797db5f46124b0e23a7c24a442687633902d8d6e971661007865caed19f4&">
+
+## 560th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1363056911670448141)
+- Posted at 2025-04-19 by **J**
+> ALSO. Hard Mode Snowman
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1363056911167000776/Snowman.mp4?ex=6b26ddeb&is=6b258c6b&hm=4051aa33ea3690b0252d653c9e85ba3d6c63082b363ca8b966a92a7098c4fac0&">
+
+## 561st - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1360384539616219361)
+- Posted at 2025-04-11 by **Ellie!!!!**
+> https://soundcloud.com/directalarrow/sans-1
+> https://youtu.be/3bTo3xoJkn8
+
+## 562nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1359559543268573415)
+- Posted at 2025-04-09 by **RTF.**
+> why am i still making this? i don't know
+> 
+> i already gave up the canon things so i'll just go "fuck this shit i'm making it cooler"
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1359559540663910441/2025-04-10_00-48-38.mp4?ex=6b26aafd&is=6b25597d&hm=9da4b852c2ecd2bf4485a3752afe4488082d1deb1d6911507f2dc4f519b80f91&">
+
+## 563rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1358274876376616990)
+- Posted at 2025-04-06 by **J**
+> What the FUCK this Hard Mode is getting insane...
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1358274876141604925/image.png?ex=6b269bcd&is=6b254a4d&hm=317de139fe9bb578960fd572150bc4b651ffc57f686a52e0bb9632089a9679f8&">
+
+## 564th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1354573927719895212)
+- Posted at 2025-03-26 by \@Deleted User
+> hello people
+> 
+> repaint traile
+> https://www.youtube.com/watch?v=OUcjxyn_t-0&ab_channel=ppaya244
+
+## 565th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1353206679420010536)
+- Posted at 2025-03-23 by **Ellie!!!!**
+> I can sprite!!!!!! Rahhhhhhh!!!!!!!!!!!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1353206678908305448/626b7c9d-9df4-4f84-a39f-efa3e2c83318.png?ex=6b26a0ad&is=6b254f2d&hm=52cfd540f35070d4c8b0daac3e634956739c88764d48abd1fa153bfd0cc1b65d&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1353206679172288512/d6f99a58-9ec6-4207-9068-25c97b894be5.png?ex=6b26a0ad&is=6b254f2d&hm=acd09a26c9b4e798c381c253ebbb484a0ecbb3479b955131ef9dbddd468ffda5&">
+
+## 566th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1350858150848233544)
+- Posted at 2025-03-16 by **RTF.**
+> i made a shotgun variant because i was bored
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1350858147669213234/2025-03-17_00-31-30.mp4?ex=6b26a730&is=6b2555b0&hm=720f4e8b874eded0a226462c2a1772a81aeb90845f8f2d81f1a4bd0712820a66&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1350858148814262323/2025-03-17_00-37-17.mp4?ex=6b26a730&is=6b2555b0&hm=9048f976c4da7d97cd3261fc5405a1a86ad782754a6f3f8a0aa617138e18b475&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1350858150013571193/2025-03-17_00-44-26.mp4?ex=6b26a730&is=6b2555b0&hm=3211de2b367d0f587fb8435c2fef09d5362a3bab15edd6b06f06de2c0d0482d9&">
+
+## 567th - 6 reactors
+6 ⭐ | 1 👍 | 1 🔥 | 1 ✨ | 2 ✅ | 3 🇸 | 2 🇹 | 2 🇦 | 2 🇷
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1340956454265557013)
+- Posted at 2025-02-17 by **Cassi3**
+> leak of my undertale yellow mod masochistic justice (I accidentally sent the 2 minute long loop instead of the ost demo but oh well)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1340956452977643520/2025-02-17_02-55-52.mp4?ex=6b26e2c4&is=6b259144&hm=3d6e59db061a61a830db5997774a7618e1aa7bb1b35f5de4027d2f3e47e18b32&">
+
+## 568th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1336191696400289833)
+- Posted at 2025-02-04 by **LegendGames**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1336191696207220736/image.png?ex=6b26b0bd&is=6b255f3d&hm=155c6016f1fc5e72b7880e64b9ae0c13e357f75106c46d13b9c6d62ab16d9e73&">
+
+## 569th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1335836552546484338)
+- Posted at 2025-02-03 by **Choboy46**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1335836552055619645/FOUNDATION_SHARP_DEBUG_2025-02-02_23-57-00.mp4?ex=6b26b77c&is=6b2565fc&hm=b1e2dedc0d13985bc68341450f1da68d0d95c10cf947a4a290a181e3bdade0a4&">
+
+## 570th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1333945869548126233)
+- Posted at 2025-01-28 by \@Deleted User
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1333945869652856914/image.png?ex=6b266e26&is=6b251ca6&hm=c8d33ac7d45ca5854eb4437885455c4efe30332d80cffa2ed2a402cc13cdfda2&">
+
+## 571st - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1333058142631759893)
+- Posted at 2025-01-26 by **Oscar Stars**
+> This is terrible.... what am i doing foir my mod
+> dont star this because this is terrible
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1333058142514184265/20250126-1240-31.2350575.mp4?ex=6b267f24&is=6b252da4&hm=1d15bcc70b850eca41e807df51b2c5da88219d112444795e46e61b3298b3d5d7&">
+
+## 572nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1325377964904288310)
+- Posted at 2025-01-05 by **MDTravis (on break)**
+> frisp size comparision
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1325377964451434589/image.png?ex=6b26e6ab&is=6b25952b&hm=b811e421e44711b35d6e2078a4e76b1c87b3e349e64503d304b24855eb96d65d&">
+
+## 573rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1316536613534433342)
+- Posted at 2024-12-11 by **Choboy46**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1316536613056020551/2024-12-11_17-45-36.mp4?ex=6b266084&is=6b250f04&hm=e51ea01ecd3794d2dc1d98ea42cd76cef67aadc7de453bdd8290806bcec7418c&">
+
+## 574th - 6 reactors
+6 ⭐ | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1314484794674909214)
+- Posted at 2024-12-06 by \@Deleted User
+> still wip 
+> 
+> 
+> https://cdn.discordapp.com/attachments/1297707644206977025/1314476603522285629/UTTERFAIL_2024-12-06_00-12-29.mp4?ex=6753e93c&is=675297bc&hm=16968ef6b4803e7deb5ec3b3ca4eaa10eaee888d22bc2d5031b78d0213a8674d&
+
+## 575th - 6 reactors
+6 ⭐ | 5 📌 | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1312641309626077265)
+- Posted at 2024-12-01 by **RTF.**
+> a small thing i made
+> (the particle system is gamemaker built-in function which sucks)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1312641307750957087/2024-12-01_13-46-11.mp4?ex=6b26b53b&is=6b2563bb&hm=13e71db7196241d59a7830cc5491af129838896319e16e85985fb650822502ae&">
+
+## 576th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1311772125048344683)
+- Posted at 2024-11-28 by **Oscar Stars**
+> fixed where angry bird was slightly rubbed out
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1311772124855402526/image.png?ex=6b26d77e&is=6b2585fe&hm=5ab772e0c2c56e5ccfbfc8d44abfc920eafb1a6a4142976849b667f1c4e32fc2&">
+
+## 577th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1311350809031741510)
+- Posted at 2024-11-27 by **FloweyTTNG**
+> old dark ruins room (the curtain didn't exist)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1311350808717033513/image.png?ex=6b26a09c&is=6b254f1c&hm=fc8929283880155a7098a98153aee88e9b07594992bb4de8977aa2a41d1c6fdd&">
+
+## 578th - 6 reactors
+3 🔥 | 6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1310803928790863873)
+- Posted at 2024-11-26 by \@Deleted User
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1310803928232890459/UTTERFAIL.mp4?ex=6b269d8a&is=6b254c0a&hm=0afbec0e18e4466970bb5ce177800ad10004ce012d64f08c8a76a9dbe3ea03ff&">
+
+## 579th - 6 reactors
+4 🔥 | 5 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1310681489784049707)
+- Posted at 2024-11-25 by \@Deleted User
+> thanks
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1310681489473802240/UTTERFAIL_2024-11-24_20-24-14.mp4?ex=6b26d442&is=6b2582c2&hm=4a225f270246b0810bf589c1c7f6dede6466133bbebf627ef39154954c1e013f&">
+
+## 580th - 6 reactors
+3 🔥 | 4 ⭐ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/278804487257456640.webp" alt="heartNormal">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1289328996617556059)
+- Posted at 2024-09-27 by **HFK**
+> https://youtu.be/6p_hVubZzR0
+
+## 581st - 6 reactors
+6 🙏
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1284929451032842310)
+- Posted at 2024-09-15 by **Joe Applebrook**
+> https://gamebanana.com/mods/542409
+> https://fixupx.com/joe_applebrook/status/1835368803682967780
+
+## 582nd - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/624298039766679562.webp" alt="dog_car"> | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1282531162174001182)
+- Posted at 2024-09-09 by **Joe Applebrook**
+> https://fxtwitter.com/joe_applebrook/status/1832943825997697124
+
+## 583rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1279644550578704414)
+- Posted at 2024-09-01 by **✝MediocrePriest🥀**
+> new game over sign for mod :3
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1279644550327177288/spr_gameoverbg.png?ex=6b26a31b&is=6b25519b&hm=dc5fa39fcc8a9a751e3a54fe0c90b85462b7672039ed19a15a3f437128efa78f&">
+
+## 584th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1278019629847154779)
+- Posted at 2024-08-27 by **GattoDev**
+> i made funny
+> https://files.catbox.moe/rfxco5.mp4
+
+## 585th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1276781321926217790)
+- Posted at 2024-08-24 by **Hipxel**
+> https://cdn.discordapp.com/attachments/1194655088908718191/1276743236374892679/Video_240824101628.mp4?ex=66caa34c&is=66c951cc&hm=ba8c2c5ea532b0c80f2f25907fa8e2d211100a6a0db92cee136ff4a543382a0d&
+
+## 586th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1268479061437452411)
+- Posted at 2024-08-01 by **I'm an issue**
+> made a thing to play rpgmaker mv animations outside of the editor (note that omori was my test game so this video does have spoilers for it)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1268479060099727363/2024-08-01_03-59-23.mp4?ex=6b26e2ef&is=6b25916f&hm=984a726771fe0b932b26170bd3a976566f6f797763ea35dcab3e97c9b3e50115&">
+
+## 587th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1267576707796435014)
+- Posted at 2024-07-29 by **Niiue**
+> https://x.com/51Notkris/status/1818017045268570397
+
+## 588th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1266496778430320741)
+- Posted at 2024-07-26 by **7⁵**
+- Reply
+> i have no idea how but this video is incredibly cursed and it won't play properly on chrome, mpv, nowhere, and converting it with ffmpeg took several minutes and it gave warnings about hundreds of thousands of "duplicate frames" and it STILL won't play anywhere, i have no idea how a video file can be this fucked
+
+## 589th - 6 reactors
+6 ❤️ | 2 🧡 | 2 💛 | 2 💚 | 2 🩵 | 2 💙 | 1 💜
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1261264398387904594)
+- Posted at 2024-07-12 by **Hana**
+> whoosh, i finally did the new bg
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1261264398073335828/5f9bcad7124ef4a1.mp4?ex=6b265901&is=6b250781&hm=7af34e5e40ade214763a9e85f2c73e12264b603a2ee823902d2e0138843095f5&">
+
+## 590th - 6 reactors
+5 🙏 | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893134093699665951.webp" alt="berdly_shock">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1260637539967041556)
+- Posted at 2024-07-10 by **Space Core**
+> finally, Deltranslate got an update
+
+## 591st - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1250682604768727042)
+- Posted at 2024-06-13 by **Choboy46**
+> i've spent way too much time on this today lol
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1250682603842044015/2024-06-13_01-24-48.mp4?ex=6b26be31&is=6b256cb1&hm=78fca8cd364f71b5dcf3fa72cb07159e1061493ee9ac451fd43ce6d03b979be0&">
+
+## 592nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1216011977386758184)
+- Posted at 2024-03-09 by **Doru**
+> https://twitter.com/IamDoru1/status/1766451866408292613 my own take on clover's dialogue portrait sprites (Undertale Yellow)
+
+## 593rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1180262653369778237)
+- Posted at 2023-12-01 by **VladStepu2001**
+- Reply
+> And I added two easter eggs to it:
+> (the first one was a prototype)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1180262652598026410/bandicam_2023-12-01_20-34-37-713.mp4?ex=6b265180&is=6b250000&hm=bf3b00d8167b20edd5deed136961cd2253895efe20163b82f00fc7e75092ab53&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/604807820650741791/1180262652858081401/image.png?ex=6b265180&is=6b250000&hm=36041c6173863beda5640e402875d4a8526c264e0c12680eb4a3c83ca222a395&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/604807820650741791/1180262653118140457/bandicam_2023-12-02_00-37-00-911.mp4?ex=6b265180&is=6b250000&hm=fa6d07d49efaeb8d6860c40f2140bf7c000cc0ec740970fdf098bd391c64550e&">
+
+## 594th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1180078495456567316)
+- Posted at 2023-12-01 by \@Deleted User
+> https://vxtwitter.com/IamDoru1/status/1730519108779700311 Noelle Holiday in romanian traditional clothing! Happy Birthday Romania! <3
+
+## 595th - 6 reactors
+4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/924433471626170458.webp" alt="spogton"> | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1178045491813032066)
+- Posted at 2023-11-25 by **lolchick**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1178045491276152842/2023-11-25_15-50-29.mp4?ex=6b26d25c&is=6b2580dc&hm=e27054f536e7bc1f3c26d2c1e007e79395a33f730964d2b321074c01d73739e0&">
+
+## 596th - 6 reactors
+6 ⭐ | 1 💖
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1162755413473759353)
+- Posted at 2023-10-14 by **lolchick**
+> undertale's scrapped butterfly enemy from the art book, "restored"
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1162755412802678925/2023-10-14_10-54-11.mp4?ex=6b26915d&is=6b253fdd&hm=09f163546f38410c2bab0bb44861e5c764bbd38e1e00e2f269c1dbe0e0f8ff46&">
+
+## 597th - 6 reactors
+6 ⭐ | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866696206703919124.webp" alt="tragedy">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1157481283178467369)
+- Posted at 2023-09-30 by **lolchick**
+> Hohoho! You just got lancered!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1157481282700320838/2023-09-29_21-54-48.mp4?ex=6b267f32&is=6b252db2&hm=893303989884a305618701368d6c5ef0d8a41f244f564d0166cc8fc00dff8c13&">
+
+## 598th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1145349778071359559)
+- Posted at 2023-08-27 by **sudokudo**
+> I don't know what led me to making this scene
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1145349777639362580/2023-08-27_14-24-52.mp4?ex=6b26871a&is=6b25359a&hm=beb3e6fac75dbc2e23fba8fbf4936e816b2e5ed606bdf6bfed43f254421c96c2&">
+
+## 599th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1144454266023587861)
+- Posted at 2023-08-25 by **lolchick**
+> undertale piracy screen (that actually works and it's not hardcoded) that i made!
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1144454265201491998/2023-08-24_23-10-19.mp4?ex=6b2690d7&is=6b253f57&hm=2a26774a5f0c05df385d3d236ccb832e141e5e384dfb6b531ea7e6dc2f411dc0&">
+
+## 600th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1138544318081150976)
+- Posted at 2023-08-08 by **Prototype41c62**
+> Alright, there's Toriel done, I'll have a download page up once I get all the animations done from the CH1 Light world sequence
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1138544316676051026/Toriel_LW_Walk.gif?ex=6b26d186&is=6b258006&hm=576bb08d9f001d78c374d42179b8a3b1bc6982a9d2f7bcf18e845cfb8cf27812&">
+
+## 601st - 6 reactors
+5 ⭐ | 2 👍
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1124181095148175482)
+- Posted at 2023-06-30 by **Duce Meister**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1124181093319454780/8mb.video-WGT-JEkmTCcq.mp4?ex=6b26a3fa&is=6b25527a&hm=989576aea480beabb131119d76c1aab56abf1cf4a309479f098935d73791534b&">
+
+## 602nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1113513307400318996)
+- Posted at 2023-05-31 by **screed97**
+> We did this! 
+> https://www.youtube.com/watch?v=dHWTXEPUvFg
+
+## 603rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1109247895485566976)
+- Posted at 2023-05-19 by **lolchick**
+> when the coding fails
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1109247895217123409/2023-05-19_19-33-06.mp4?ex=6b265ddb&is=6b250c5b&hm=c67e10c99f1ab205465458bdffc65db2935c985236223b1f37cb582560c3ad3c&">
+
+## 604th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1106328281206247455)
+- Posted at 2023-05-11 by **sudokudo**
+> tried copying the punch card code over to deltarune
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1106328280858103878/idcard.mp4?ex=6b264ac0&is=6b24f940&hm=3b0bce4ade8ae6c0006d1056880460a7313f1a8906d10a2e06b231432339d985&">
+
+## 605th - 6 reactors
+2 🗑️ | 4 ❤️ | 3 💨 | 4 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1102259269434347530)
+- Posted at 2023-04-30 by **screed97**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1102259269161730048/2023-04-30_10.41.08_PM.mov?ex=6b26a670&is=6b2554f0&hm=f99a13351ce113d5b2c5a588b67b53820296e778d2d501a4560d6960c2cf9a7d&">
+
+## 606th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1098662418302914670)
+- Posted at 2023-04-20 by **Riverstar**
+> I've done it
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1098662418059632680/Deltarune__Cosmic_Shadows_2023-04-20_2_20_04_PM.png?ex=6b26bf9c&is=6b256e1c&hm=905afede8198ced68572e21133d6162bf15813e73202849bb81ff787b8c78cf0&">
+
+## 607th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1095496952587759636)
+- Posted at 2023-04-11 by **TheCyVap**
+> still gotta fix the issue with the attack sounds but i thought this was funny
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1095496951862153237/2023-04-11_19-52-26.mp4?ex=6b26704a&is=6b251eca&hm=2b1b771b564abe1441123da8074143f14df0aaf763e4e755aa8ca0e7c564a676&">
+
+## 608th - 6 reactors
+5 ⭐ | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1073260076506292275.webp" alt="kris_sob">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1086661431723819098)
+- Posted at 2023-03-18 by **lolchick**
+> I just found a very interesting secret ending when you get the egg in chapter 1, but you don't put it on asgore's fridge and go to sleep with it instead!
+> ||note this is a joke||
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1086661431254077591/2023-02-20_16-39-50.mp4?ex=6b269852&is=6b2546d2&hm=5bc247dc5fdecca1347d3416656a7b4aa906ab0c2fe9af6f330fed1348e5c9f6&">
+
+## 609th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1086277661283844116)
+- Posted at 2023-03-17 by **ley**
+> i have to do my ███
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1086277661078331402/raw.png?ex=6b268468&is=6b2532e8&hm=019fdedb81c2bfc76831ceb1ec37e411f7086f3cf4494fc06b7fc52a7fa6c55c&">
+
+## 610th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1084991271774474281)
+- Posted at 2023-03-14 by **ItsBaZs**
+> piss off shayy simulator
+> if ur wondering every single monster is now triple mold
+> including bosses
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1084991271371808889/UNDERTALE_2023-03-13_17-06-59.mp4?ex=6b26739d&is=6b25221d&hm=0bd98fe9177b779db1cc5aae32403747fff45cea6c57e5458267639260d146d9&">
+
+## 611st - 6 reactors
+6 ⭐ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/649337667774971944.webp" alt="Conglaturations">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1084178289230364703)
+- Posted at 2023-03-11 by **lolchick**
+> purple soul
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1084178289138073600/2023-03-11_15-15-30.mp4?ex=6b26ca37&is=6b2578b7&hm=03b09ce78d8055152a713ffa5dc44fda3c98bd1dc2a110fade9397840dbd1da9&">
+
+## 612nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1082421388033392791)
+- Posted at 2023-03-06 by **blaize.mayes**
+> jerreth now slows down the music
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1082421387689480242/2023-03-06_15-35-48.mp4?ex=6b2654b9&is=6b250339&hm=d45b02c9670b25a65639edc6d73387abbe7c06a2cd78bea736deeeb16d00cea0&">
+
+## 613rd - 6 reactors
+6 👍
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1070397062107111456)
+- Posted at 2023-02-01 by **blaize.mayes**
+> perfect
+
+## 614th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/868338704471711744.webp" alt="September17th2022">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1068250791669932185)
+- Posted at 2023-01-26 by **lolchick**
+> if someone sends me proof of them no hitting this when i release the full thingy, i will give them 1 dollar
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1068250791116275852/skillissue.mp4?ex=6b26da93&is=6b258913&hm=7250f30d0b9ea58230526397e615a104333390705bbc3ce3849e2bd3e31e97ff&">
+
+## 615th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1065292952500445224)
+- Posted at 2023-01-18 by **lolchick**
+> deadtest my beloved
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1065292952064241776/2023-01-18_12-33-17.mp4?ex=6b26a3df&is=6b25525f&hm=579d1e32dc3836118d96c862342acb38e51da6c087e8e26d84621fc6c8ba9600&">
+
+## 616th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1063914330111881247)
+- Posted at 2023-01-14 by **lolchick**
+> remaking it
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1063914329918947378/2023-01-14_17-09-23.mp4?ex=6b26e5ee&is=6b25946e&hm=5885368824007a78adb32d50c26fb6a420b08f5aa3298d3e338e618749e5eee3&">
+
+## 617th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1062191297538035763)
+- Posted at 2023-01-10 by **Riverstar**
+> Fucking giga Jerry I do not know what I did to cause this
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1062191297240252447/Kristal_2023-01-09_6_46_25_PM.png?ex=6b268ffb&is=6b253e7b&hm=53235669b05a5ad7f0621722ea3bdbb4a20c8a0e89fabbc20d5fdf4ac3ec0acb&">
+
+## 618th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1058037073552080896)
+- Posted at 2022-12-29 by **lolchick**
+> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You"> thank you!!!
+
+## 619th - 6 reactors
+4 😱 | 3 ⭐ | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/231203406985953281.webp" alt="floweyevil">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1053849298216947782)
+- Posted at 2022-12-18 by **lolchick**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1053849297575235686/2022-12-17_22-37-37.mp4?ex=6b268964&is=6b2537e4&hm=f5f08fe45c88dc21b44b13ab5b39a9f94e9fdd68b000f126b797e246705f7752&">
+
+## 620th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1046207165037297844)
+- Posted at 2022-11-26 by **Egghead**
+- Reply
+> y'know, im suspecting that toby based berdly on matpat
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1046207163745439914/110751.png?ex=6b266b99&is=6b251a19&hm=a718df3aa88f6dc17e75ce9c7fd5902864f55b316c9f53770da165afb690e58e&">
+
+## 621st - 6 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/897878892226957322.webp" alt="lancer_troll"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/587816730139820032.webp" alt="lancer_face">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/1043751255157243955)
+- Posted at 2022-11-20 by **minez2014**
+> ;-;
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/1043751254842679336/Screenshot_20221119_091348.png?ex=6b26b6db&is=6b25655b&hm=9dca6927ccee4ebc168f5637c427c6214cbe91dd033e2bc3feae7bf8748d6829&">
+
+## 622nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/916504485621272606)
+- Posted at 2021-12-04 by \@Deleted User
+> speaking of which, here's a wip resprite of frisk
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/916504482026754079/frisk.gif?ex=6b268990&is=6b253810&hm=4d0c4187a83d29f162eb8dabab5d107b524e42db27f12b37813d69d91a2197c6&">
+
+## 623rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/904041504400637952)
+- Posted at 2021-10-30 by **BeholdMaxine**
+> https://www.youtube.com/watch?v=75DEffOWhT8
+
+## 624th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/898612188065980437)
+- Posted at 2021-10-15 by **BeholdMaxine**
+> https://www.youtube.com/watch?v=sXj1aaRCIcY
+
+## 625th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/882477829655257099.webp" alt="you"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/871647388807360592.webp" alt="auhhh"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/854216922135789568.webp" alt="youreallymeanit"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/862119088935665694.webp" alt="reducedtoatoms">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/884955652756213840)
+- Posted at 2021-09-08 by **Soph**
+> wait no you said flattered lmao
+
+## 626th - 6 reactors
+6 👌
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/856609965540114452)
+- Posted at 2021-06-21 by **blaize.mayes**
+> Hotel stuff yeah
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/856609963572330506/mtthotel.PNG?ex=6b26d4b2&is=6b258332&hm=4378591203372899993f8c51f30575970333d2ff996743a403c6506e76c1580f&">
+
+## 627th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/832400684556484618)
+- Posted at 2021-04-15 by **blaize.mayes**
+> Finally.
+> 
+> You can join a gang in Undertale.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/832400681914073138/unknown.png?ex=6b266dcb&is=6b251c4b&hm=5e72c64e39605a461ce7bbd93e58bab781906ee1c11468aeab80de1df34782ad&">
+
+## 628th - 6 reactors
+6 👌
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/810746971479343134)
+- Posted at 2021-02-15 by **blaize.mayes**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/810746970515177472/2021-02-14_23-14-04.mp4?ex=6b26c134&is=6b256fb4&hm=9f82608e2d1ee00d6320eb54c7143d777ef76a643e44f2507afb7390ab28cce1&">
+
+## 629th - 6 reactors
+5 🇬 | 5 🇷 | 5 🇪 | 5 📧 | 5 🇳 | 6 🟩
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/791846851036053544)
+- Posted at 2020-12-25 by **BeholdMaxine**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/791846850683863080/green.png?ex=6b268d19&is=6b253b99&hm=716f74e86370ac2f6ccf042dacea04729cf0b60620e9b93a86ac76b2df7cfe81&">
+
+## 630th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/733003365675696269.webp" alt="dogzoomedout">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/761780847874408459)
+- Posted at 2020-10-03 by **Kidthatcandostuff**
+> POV: Grossley hires you for graphic design
+
+## 631st - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/747145890325725306)
+- Posted at 2020-08-23 by **Mr. Luwigi**
+> oh no! it seems i have accidently leaked an important easter egg in deltaswap
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/747145890179055616/unknown.png?ex=6b26bf55&is=6b256dd5&hm=be33e28b536c85733555d4ce4d3655b5cf38ad7b8f9250fa8b27343f4b34ed2f&">
+
+## 632nd - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/746738783478743110)
+- Posted at 2020-08-22 by **TheCyVap**
+> https://media.discordapp.net/attachments/604807820650741791/731293910269165578/unknown.png <\@!351100511925305345>
+
+## 633rd - 6 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/518545085458022406.webp" alt="okhand"> | 5 ❤️ | 1 ⭐ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/689538466001715354.webp" alt="omg">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/745789079718854716)
+- Posted at 2020-08-19 by \@Deleted User
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/745789078980657292/2020-08-19_16-38-39.mp4?ex=6b266cf4&is=6b251b74&hm=ad92b2650ed18defdce2f44fa71680a9f651e4a08652f227035ec660691151f5&">
+
+## 634th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/724757049749143783)
+- Posted at 2020-06-22 by \@solomino
+> mission accomplished text removed (saving as a .gif fucks it just pretend it loop)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/724757048327143544/2020-06-22_12-53-56_1.mp4?ex=6b266059&is=6b250ed9&hm=d5d40aa4e9f241090aef5e47747c682e60c65d0727e9d41e28271ff4e7229b5e&">
+
+## 635th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226134843752454.webp" alt="Derp">
+- [Message link](https://discord.com/channels/566861759210586112/604807820650741791/699349146250903562)
+- Posted at 2020-04-13 by **Mr. George**
+> and this as an easter egg
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/604807820650741791/699349145978404974/04-13-11.00.48.jpg?ex=6b26e325&is=6b2591a5&hm=f6a08eea065a8407956adf77a45ba1ff808d77c1d110acb31a1e7cc34d64e676&">
+

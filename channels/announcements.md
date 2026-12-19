@@ -2419,3 +2419,487 @@
 - Posted at 2019-10-25 by **Grossley**
 > There is a new custom status update! Restart Discord and the update will be applied!
 
+## 330th - 9 reactors
+2 ™ | 2 🔥 | 2 🥺 | 3 ⭐ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/921245796433793056.webp" alt="derp"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1041508962069131274.webp" alt="the_original_starwalker"> | 1 🇸 | 1 🇦 | 1 🇲 | 1 🇪
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1391442130760761356)
+- Posted at 2025-07-06 by **Grossley**
+- PollResult
+
+## 331st - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804886154667229214.webp" alt="pumkin">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1168641821539319898)
+- Posted at 2023-10-30 by **Grossley**
+> Deltarune's anniversary is coming up soon! (Also halloween 🎃)
+
+## 332nd - 9 reactors
+6 🇹🇷 | 4 🌹 | 2 🇸🇾 | 1 👍 | 1 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1072952694383321088)
+- Posted at 2023-02-08 by **Grossley**
+> There has been a very deadly earthquake in Turkey in the past few days. You can donate to TURKIYE EARTHQUAKE RELIEF FUND from here. 15 dollars equal to 282,44 turkish liras. https://www.youtube.com/watch?v=qQAZNLGPdmI
+
+## 333rd - 9 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/801539455324258344.webp" alt="YesChad"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/969755146466762752.webp" alt="JermaMini">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/999320014312186048)
+- Posted at 2022-07-20 by **Grossley**
+> <\@&636232902593609749>
+
+## 334th - 9 reactors
+8 ⛽ | 3 🇫 | 3 🇷 | 3 🇪 | 4 🥉 | 3 🇨 | 3 🇾 | 3 🇵 | 3 🇹 | 3 🇴 | 3 👍
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/992926873069817876)
+- Posted at 2022-07-02 by **Grossley**
+- CROSSPOSTED
+> yet another scam
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/589826508957286400/992926872440676433/unknown.png?ex=6b2662f6&is=6b251176&hm=d00214363af58ddd3101e8edc38b847e7f9ed8f765b4e4f4f442279aacb17402&">
+
+## 335th - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/764518219997249547.webp" alt="kappa">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/901857601229291551)
+- Posted at 2021-10-24 by **I'm an issue**
+- ChannelPinnedMessage
+
+## 336th - 9 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/854213183974932491.webp" alt="baltimore"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/733112246036725822.webp" alt="Cursed_Ultra_Lancer2"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/723992277898494002.webp" alt="Squarby"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/782673305198526474.webp" alt="pap_cooler"> | 2 😎 | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133765685277.webp" alt="susie_irl"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/830249297861279744.webp" alt="zeramogus"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/854936291010674688.webp" alt="tails_pog"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/829582572983943209.webp" alt="hollow"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/844208991039258664.webp" alt="balloon_guy">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/857806035644973068)
+- Posted at 2021-06-25 by **Grossley**
+- Mentions \@everyone
+> \@everyone Undertale is $3 today if you haven't played it, also Sonic Mania is FREE starting today on the Epic Games Store (see above announcement) https://twitter.com/Shayy_TV/status/1408127665677209600?s=20
+
+## 337th - 9 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/679219593595584522.webp" alt="mamamia"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/731705609988210789.webp" alt="sad_wario">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/819228686288027649)
+- Posted at 2021-03-10 by **Grossley**
+> Happy Mario Day <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/582236713439723541.webp" alt="mario_stare"> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You">
+
+## 338th - 9 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/773293575298613258.webp" alt="weird_abc123"> | 6 🇹 | 6 🇷 | 6 🇺 | 6 🇪
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/776177511998029874)
+- Posted at 2020-11-11 by **Grossley**
+> Happy Veterans and Armistice Day
+
+## 339th - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/723234054178209842)
+- Posted at 2020-06-18 by **Grossley**
+- Mentions \@everyone
+> \@here For those who are interested the GameMaker Studio 2 v2.3.0 beta is now open for all users: https://www.yoyogames.com/blog/574/gamemaker-studio-2-version-2-3-0-open-beta
+
+## 340th - 9 reactors
+8 🎉 | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/638468714907303938.webp" alt="PogChamp">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/709410026598432788)
+- Posted at 2020-05-11 by **Grossley**
+> Invite links to the server have been restored.
+
+## 341st - 9 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/408280788749254658.webp" alt="GWjiangLoveHeart"> | 6 🎆 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/661375752771469312.webp" alt="mc">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/661599283379699768)
+- Posted at 2019-12-31 by **Grossley**
+> Happy New Year’s (eve) everyone! :)
+
+## 342nd - 9 reactors
+4 🇦 | 3 🇾 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/595021138304958494.webp" alt="swagbaby"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/591459080779071490.webp" alt="sassy"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/573326648691261510.webp" alt="picklechin"> | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/580254945572552704.webp" alt="sanes">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/639200786986958858)
+- Posted at 2019-10-30 by **Grossley**
+- Mentions \@everyone
+> \@here Hey all! Nitro boosts have been doubled today and now you can now have 2 boosts. I just boosted the server twice so we are now at tier 1! If you also wish to support the server with a boost it would be much appreciated! Thank you everyone and have a happy (early) birthday Deltarune! <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/624298116236967937.webp?animated=true" alt="dog_car">
+
+## 343rd - 8 reactors
+8 🔥
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1549570188209299459)
+- Posted at 2026-09-15 by **Depa**
+> I slept too
+
+## 344th - 8 reactors
+4 🥺 | 3 🥶 | 5 🔥 | 1 🥭 | 1 🦣 | 1 🐴 | 1 🐎 | 1 🎠 | 1 🫏 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/748911244022644756.webp" alt="weed"> | 1 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1458906740581208075)
+- Posted at 2026-01-08 by **colinator27**
+> A small patch release, UndertaleModTool 0.8.4.1, has now released. It mostly increases compatibility with GPU-compressed textures, and has a major GML compiler optimization.
+> https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.8.4.1
+
+## 345th - 8 reactors
+3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/898596661478162442.webp" alt="noelle_irl"> | 4 👍 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866705042505072710.webp" alt="Garfed"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/748911244022644756.webp" alt="weed"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1097173064753631252.webp" alt="ultra_weed">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1443785883995082882)
+- Posted at 2025-11-28 by **Grossley**
+> https://tenor.com/view/garfield-merry-christmas-christmas-smile-thank-you-gif-8972553384632030772
+
+## 346th - 8 reactors
+7 🥺 | 2 💖
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1442009150421733468)
+- Posted at 2025-11-23 by **Grossley**
+> Hello everyone. If you’re in our community, you likely already know what this is about.
+> 
+> A [full document](https://docs.google.com/document/d/1k0TYqGxuG1AD32EKPToZ1-Bd6cVaY-eiPnOYsf5PNFc/preview?pru=AAABmsZfQn0*7o0S9ilkkRs52XOe4u0PRg&tab=t.0#heading=h.ctvksst2v042) was made public which has statements from 20 different people corroborating stories of Shayy of engaging of acts of sexual assault/harassment, grooming, and overall abuse. I shouldn’t have to tell you how abhorrent this is, and from my understanding, Shayy admitted to most ALL of the things mentioned above.
+> 
+> There really aren’t words for this type of ghoulish behavior, and I doubt there ever will be. Every community deals with monsters like this from time to time, but it never gets less shocking or easier. This community has always been against abhorrent conduct like this and our moderators are available at any time for any issues like this that you may experience. 
+> 
+> Frog Family has pinned a list of charities in their server, and I will now put the list below.
+> 
+> Charities supporting victims of sexual abuse:
+> - The Survivor's Trust: <https://thesurvivorstrust.org/donate-to-the-survivors-trust>
+> - Joyful Heart Foundation: <https://give.joyfulheartfoundation.org/give/174453/>
+> - RAINN: <https://give.rainn.org/a/donate-button>
+> - National Sexual Violence Resource Center: <https://www.nsvrc.org/donations/>
+> 
+> Charities supporting LGBTQ+ individuals:
+> - The Trevor Project: <https://give.thetrevorproject.org/campaign/738792/donate>
+> - Human Rights Campaign: <https://give.hrc.org/page/180263/donate/1>
+> 
+> Charities supporting victims of domestic abuse:
+> - SafeHorizon: <https://www.safehorizon.org/giving>
+> - Alliance for HOPE International: <https://www.allianceforhope.org/donate>
+> 
+> If you want to do anything with this situation, just give support to those who were impacted by these horrible actions and call out any similarly terrible behavior if you see it with *anybody* in this community that we all share.
+> 
+> Please stay safe.
+
+## 347th - 8 reactors
+5 👍 | 3 🇷🇺
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1371342505466925106)
+- Posted at 2025-05-12 by **colinator27**
+- CROSSPOSTED
+> A small patch release, UndertaleModTool 0.8.1.1, has now released, to address regressions with some scripts not compiling.
+> https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.8.1.1
+
+## 348th - 8 reactors
+2 🥺 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog"> | 3 🇷🇺 | 1 👍
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1371241369447829619)
+- Posted at 2025-05-11 by **colinator27**
+- CROSSPOSTED
+> Hey everyone, **UndertaleModTool 0.8.1.0 has now released.** This version mainly fixes a few small regressions and other bugs discovered in certain GameMaker versions, while also making some small GUI quality-of-life changes, particularly when adding new assets.
+> 
+> Let us know if you have any problems over at <#568950566122946580>, <#586954521880690690>, or make an issue [on GitHub](https://github.com/UnderminersTeam/UndertaleModTool/issues/new/choose).
+> 
+> Thanks!
+> https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.8.1.0
+
+## 349th - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884360849326110.webp" alt="troll">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1302034555573637140)
+- Posted at 2024-11-01 by **Depa**
+> yestarday
+
+## 350th - 8 reactors
+8 🔥
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1301788272095395840)
+- Posted at 2024-11-01 by **Grossley**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/589826508957286400/1301788271872839791/image0.jpg?ex=6b26c68e&is=6b25750e&hm=9aed4fd5569923f634f74a154bd7a7e6e6dbcec6b4ccc7cf6fb4646dfaff9efb&">
+
+## 351st - 8 reactors
+6 ⭐ | 5 🥺 | 5 ✅
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1290383044263542806)
+- Posted at 2024-09-30 by **Grossley**
+> I've just been informed that we've been given a shoutout by Deltatraveler! Hello new friends! I hope you enjoy your stay and let me know if you need any help or really anything at all. Have a nice day. :)
+
+## 352nd - 8 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/888081288714674177.webp" alt="myman"> | 1 🇵 | 1 🇪 | 1 🇳 | 1 🇮 | 2 🇸 | 1 🅱️ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866705042505072710.webp" alt="Garfed"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/891131477914451968.webp" alt="Kong"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/887906274870689803.webp" alt="mad_moai"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884360980004894.webp" alt="woeistroll"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1062208528565145640)
+- Posted at 2023-01-10 by **Grossley**
+> It's a good game, hope you enjoy it, if not, please disregard this announcement, thank you and have a good day. :)
+
+## 353rd - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/978350182414577715.webp" alt="agony">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1029186239628316753)
+- Posted at 2022-10-11 by **Grossley**
+> If you need more time play on switch, it's available all day on there
+
+## 354th - 8 reactors
+6 🦵 | 8 🅱️ | 8 🇷 | 8 🇪 | 8 🇧 | 2 🇴 | 2 🇳 | 2 🇰
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/913069476751241247)
+- Posted at 2021-11-24 by **Grossley**
+> Deltarune chapter 4 cutscene leaked
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/589826508957286400/913069474813452288/ATTACK_HIM_short.mp4?ex=6b2690b6&is=6b253f36&hm=13414ed1826250c157263f886df26e732965a9020c3f325ff09de6ce069e925d&">
+
+## 355th - 8 reactors
+8 🇯 | 8 🇴 | 8 🇪 | 5 ❔ | 5 🇲 | 5 🇦 | 5 Ⓜ️ | 5 🅰
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/868182568900653116)
+- Posted at 2021-07-23 by **Grossley**
+> The Olympics are starting TODAY
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/589826508957286400/868182565805260861/image0.jpg?ex=6b26be85&is=6b256d05&hm=51950533f32eb096b70da8f45149e55fca111e08b688c54af2e8ccb3511c14a9&">
+
+## 356th - 8 reactors
+3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/798755198285512774.webp" alt="zera_concern"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/777054479602024458.webp" alt="snail_zera"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/849801857810956298.webp" alt="catzera_smug"> | 7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/844208991039258664.webp" alt="balloon_guy">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/857806275413147708)
+- Posted at 2021-06-25 by **Grossley**
+- Reply
+> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/844208991039258664.webp" alt="balloon_guy">
+
+## 357th - 8 reactors
+6 👋 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/582236713439723541.webp" alt="mario_stare"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/854083669836431410)
+- Posted at 2021-06-14 by **Grossley**
+> I’m back baby
+
+## 358th - 8 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/826130812755902465)
+- Posted at 2021-03-29 by **Yokim**
+> that’s too many, time to prune <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/759464395922997308.webp" alt="sant_bnp"> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/759464395922997308.webp" alt="sant_bnp">
+
+## 359th - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/587816730139820032.webp" alt="lancer_face">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/826123535990390834)
+- Posted at 2021-03-29 by **Grossley**
+> Wow! We’re at 1,000 members! <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog">
+
+## 360th - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/797288682657808405.webp" alt="SCPogSpaz">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/812365379594223616)
+- Posted at 2021-02-19 by **Depa**
+> ⍝
+
+## 361st - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/733003366585860136.webp" alt="zoinks">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/764175354868531270)
+- Posted at 2020-10-09 by **Yokim**
+> https://cdn.discordapp.com/attachments/656983382093332491/764174672329179166/unknown.png
+
+## 362nd - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah"> | 7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You"> | 2 🍕
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/678354499747840012)
+- Posted at 2020-02-15 by **Grossley**
+> This is the bundled version of the new release of UndertaleModTool as of February 15th, 2020. This is the newest stable version of UndertaleModTool. It does not contain the fixes for Pizza Tower present in the experimental build. 
+> 
+> Changelog:
+> * Added a version number to distinguish this from the 0.2.0 release on GitHub.
+> * Improved asset resolution for Undertale and Deltarune. 
+> * Android files with the ".droid" extension can be opened.
+> * Bug fixes and other changes.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/589826508957286400/678354497713733713/UndertaleModTool-384c2f01fc.rar?ex=6b26509b&is=6b24ff1b&hm=a7bdea4e027c728f5059eb72122fd30fec3166519e3e20e0808f89b1a0e2db57&">
+
+## 363rd - 8 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672551827996278784.webp" alt="Wario_Hungers"> | 6 🇾 | 6 🇪 | 6 🇸 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/674130323071827968.webp" alt="Groove">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/677949900670894090)
+- Posted at 2020-02-14 by **Grossley**
+> Here is the EXPERIMENTAL Valentine's day build of UndertaleModTool. This corrects a room editing issue with Pizza Tower and adds decompiled code improvements for Undertale and Deltarune. It is missing the border enabler script due to file size constraints but those are available in the previous build.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/589826508957286400/677949899618385933/UMT_PizzaTower_V2.rar?ex=6b26d20b&is=6b25808b&hm=914c9e1f67ab88ab47212d2fb08137978316decc033e464c17b7c5b4a9bcf4a7&">
+
+## 364th - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/582236107199086622.webp" alt="swole_heart">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/631900882585518120)
+- Posted at 2019-10-10 by **Grossley**
+> If you want to meet So Sorry you can do so TODAY at 8 PM!
+
+## 365th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/654867022236090401.webp" alt="Ya_hear">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1563620685404831830)
+- Posted at 2026-10-24 by **I'm an issue**
+> (posting on behalf of <\@419618495807094805> due to file size limits)
+
+## 366th - 7 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1419770690088865883.webp" alt="Determination"> | 3 🥺
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1549524743076585602)
+- Posted at 2026-09-15 by **Grossley**
+- Reply
+> Just in case you were wondering https://x.com/UnderTale/status/2099964641975972231
+
+## 367th - 7 reactors
+4 🆗 | 3 ❤️ | 2 👍
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1523503521633276015)
+- Posted at 2026-07-06 by **Grossley**
+> Hello everyone. There is no news or concerns to report at this time. I hope you all have a wonderful day.
+
+## 368th - 7 reactors
+7 🥺
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1519193798591381638)
+- Posted at 2026-06-24 by **Grossley**
+> Specifically, the game will be coming out around <t:1782313200:R>
+
+## 369th - 7 reactors
+7 🦃
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1443644648441774111)
+- Posted at 2025-11-27 by **Grossley**
+> Happy Thanksgiving day everyone! I hope you all have a wonderful day.
+
+## 370th - 7 reactors
+2 🥺 | 2 👍 | 2 🔥 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1041508962069131274.webp" alt="the_original_starwalker">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1378921119305957458)
+- Posted at 2025-06-02 by **colinator27**
+- CROSSPOSTED
+> Hey everyone, **UndertaleModTool 0.8.2.0 has now released.** This version brings some changes to built-in scripts, with many given new names and placed in different categories, and many of which are now cross-platform and usable from the CLI. A bunch of bugfixes are included as well.
+> 
+> An important note is that all exporter/unpacker scripts will now require you to choose a directory to save to, rather than the previous inconsistent behavior. Make sure to choose the right location!
+> 
+> Let us know if you have any problems over at <#568950566122946580> , <#586954521880690690> , or make an issue [on GitHub](https://github.com/UnderminersTeam/UndertaleModTool/issues/new/choose).
+> 
+> Thanks!
+> https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.8.2.0
+
+## 371st - 7 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893651690903994428.webp" alt="queenspooky"> | 3 🎃 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1243685188630745240.webp" alt="goof"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1300090596177743964)
+- Posted at 2024-10-27 by **Grossley**
+> Season's greetings! Thank you to <\@492081205215232011> for the new icon <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You">
+
+## 372nd - 7 reactors
+4 👀 | 4 👍 | 3 🔥 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1095377082239954994.webp" alt="colonthree"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1091527777469071392.webp" alt="boykisser"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1122869805096116325.webp" alt="happydance"> | 1 🫶🏻 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1102799052216737814.webp" alt="nso_kangel_heart"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/918188817767358465.webp" alt="charaThumbsUp"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/629172221402939421.webp" alt="aubrey_happy"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1007048691691044884.webp" alt="isaac_stim_happy"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/983910088194531328.webp" alt="theGrube">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1267960775796985887)
+- Posted at 2024-07-30 by **colinator27**
+> Hey everyone! We've got a new UndertaleModTool release coming up soon, and we would love for people to test the latest bleeding edge build before we make the final release.
+> 
+> If anyone is interested, feel free to try it out over at https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/bleeding-edge .
+> 
+> Even if you use a custom version of UndertaleModTool, we would appreciate you testing this out on any games/mods you have, to ensure a smooth release.
+> 
+> Thanks!
+
+## 373rd - 7 reactors
+1 😆 | 4 👍 | 1 🗿 | 1 🧫
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1239603332310630542)
+- Posted at 2024-05-13 by **Grossley**
+- Pinned
+> Coincidentally, here's a rundown on common Discord scams that I see nearly every single day: https://youtube.com/watch?v=Jz-3goOPj9o
+
+## 374th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/902408838983061515.webp" alt="jeb_scream">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1238163098020352010)
+- Posted at 2024-05-09 by **Grossley**
+> https://youtube.com/watch?v=nExQ4LuAplw
+
+## 375th - 7 reactors
+5 🤯 | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/924433471626170458.webp" alt="spogton"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1162778487770325042)
+- Posted at 2023-10-14 by **Grossley**
+> Hello everybody! There's an eclipse happening right now over the United States! Remember, don't stare directly at the sun, unless you have special eclipse viewing glasses! There are many safe ways of observing the eclipse without these glasses. Please take note of these instead!
+
+## 376th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1116456973991415818)
+- Posted at 2023-06-08 by **Grossley**
+> Hey everybody, good news. I was thinking about it, and I thought, "well yeah, this is gay, but could it be *gayer*"? So I decided to hit up my friend and now we have this groovin' new extra prideful Underminers icon. Happy pride month! (Thank you <\@442295576948768788> for the icon)
+
+## 377th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1096182274980065401)
+- Posted at 2023-04-13 by **Grossley**
+> Thank you <\@!964285908893442098> for the new icon! (Sorry, it didn't slip my mind to credit you first!!)
+
+## 378th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/867066267147436073.webp" alt="crunchy">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/891379265386450984)
+- Posted at 2021-09-25 by **Grossley**
+> <\@&576629682884050944> Hey all, if you have any of these Deltarune for itch.io versions, can you please send me the full zip file you originally downloaded from itch.io (unmodified)?
+> ```
+> Missing versions:
+> v1.002: MISSING MD5 (OSX, itch.io) (May not exist)
+> ```
+
+## 379th - 7 reactors
+2 👍 | 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884360849326110.webp" alt="troll"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884360803188746.webp" alt="troll_front"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884910345355264.webp" alt="tr"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884360980004894.webp" alt="woeistroll">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/870123538336600164)
+- Posted at 2021-07-29 by **Grossley**
+> I have changed my mind, the time for thread anarchy is now
+
+## 380th - 7 reactors
+5 🆗 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/868338704471711744.webp" alt="December13th2021">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/868491646755553310)
+- Posted at 2021-07-24 by **Grossley**
+> Good morning! How are you all doing?
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/589826508957286400/868491642192138260/image0.jpg?ex=6b268cdf&is=6b253b5f&hm=f5e992b716101c52071c35314199274911dd7673294f816dfbbf6f4520639032&">
+
+## 381st - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/827247935125192705)
+- Posted at 2021-04-01 by **Grossley**
+> Cheems
+
+## 382nd - 7 reactors
+4 👎 | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/645568248804540437.webp" alt="JigSAhH"> | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/737257145267126293.webp" alt="TemmiePog">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/779418404204314656)
+- Posted at 2020-11-20 by **Mr. Luwigi**
+> hi
+
+## 383rd - 7 reactors
+2 😭 | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/679139493164351508.webp" alt="Wheelchair_Jevil"> | 5 🆗
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/706355768504614942)
+- Posted at 2020-05-03 by **Grossley**
+> All new users will be screened to ensure they are legitimate users before they are allowed to participate in the server due to abnormal user behavior. This will occur for at least the next 3 days. During this time special invite links will only be given out on request. I sincerely apologize for the inconvenience.
+
+## 384th - 7 reactors
+3 👍 | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/640665064608628737.webp" alt="Luna"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/698045899452055572.webp" alt="Screenshot_329">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/698803963222556672)
+- Posted at 2020-04-12 by **Grossley**
+> Have a good time today everybody. :)
+
+## 385th - 7 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/679552633626951696.webp" alt="Crab_Sans"> | 4 💰 | 4 👍 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226134843752454.webp" alt="Derp">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/680272992420364307)
+- Posted at 2020-02-21 by **Grossley**
+> Did you know? “Celeste” is only $6.79! I heard it’s a good game. Thought you all would like to know. :)
+> 
+> <https://www.nintendo.com/games/detail/celeste-switch/>
+
+## 386th - 6 reactors
+3 👍 | 5 🏳️‍⚧️ | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/892090980390567946.webp" alt="kirby"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/748911244022644756.webp" alt="weed"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866705042505072710.webp" alt="Garfed">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1526212385889583434)
+- Posted at 2026-07-13 by **colinator27**
+- CROSSPOSTED
+> Hey guys, **UndertaleModTool 0.9.1.2 has now released.** This is a version that fixes some bugs, including `Debug.csx` not working on updated versions of DELTARUNE Chapter 5.
+> 
+> Let us know if you have any problems over at <#568950566122946580>, <#586954521880690690>, or make an issue [on GitHub](<https://github.com/UnderminersTeam/UndertaleModTool/issues/new/choose>).
+> 
+> Thanks!
+> https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.9.1.2
+
+## 387th - 6 reactors
+5 🔥 | 2 🥺 | 1 🇨 | 1 🇭 | 1 3️⃣ | 3 ➕ | 1 4️⃣ | 1 ❓
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1321180564530790440)
+- Posted at 2024-12-24 by **Depa**
+> Tomorrow
+
+## 388th - 6 reactors
+6 👏
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/1209184943557714001)
+- Posted at 2024-02-19 by **Grossley**
+> On an unrelated note, the server icon is staying changed for good! Also, the GitHub for UndertaleModTool is now an organization, meaning we have lots of options for community contributions! I'm looking forward to where we end up next!
+
+## 389th - 6 reactors
+2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/924509300574011432.webp" alt="spampog_g_spampog"> | 4 🗿 | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133350449164.webp" alt="Delete_This">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/979608084332822538)
+- Posted at 2022-05-27 by **Grossley**
+> <\@&837173199200452629> https://store.epicgames.com/en-US/bundles/bioshock-the-collection
+> Free Bioshock?! It's true! Check it out!
+
+## 390th - 6 reactors
+4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/723992277898494002.webp" alt="Squarby"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/882817295594967100.webp" alt="mac_user">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/891383769045532773)
+- Posted at 2021-09-25 by **Grossley**
+> I have just received Windows 1.004 original zip file, MacOS 1.004 original zip file would be greatly appreciated
+
+## 391st - 6 reactors
+3 🇳 | 3 🇴 | 3 ◾ | 3 🇺 | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866696206703919124.webp" alt="tragedy">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/870156688089571349)
+- Posted at 2021-07-29 by **Grossley**
+> Fun time is over, now GET BACK TO WORK
+
+## 392nd - 6 reactors
+5 🇪 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/582236713439723541.webp" alt="mario_stare">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/852637131389796373)
+- Posted at 2021-06-10 by **Grossley**
+> It should come in about 30-60 minutes (or longer, depending on how swamped Discord is) to your email once you redeem it
+
+## 393rd - 6 reactors
+4 🇼 | 4 🇴 | 4 🇦 | 4 🇭 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/703386906112557076.webp" alt="Tor_Smile"> | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/826123708333949009)
+- Posted at 2021-03-29 by \@Dyno
+
+## 394th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/797288682657808405.webp" alt="SCPogSpaz">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/816692146198675496)
+- Posted at 2021-03-03 by **Grossley**
+> Free copies of Ratchet & Clank for PS4. Yes, absolutely free!
+> https://store.playstation.com/en-us/product/UP9000-CUSA01047_00-RATCHETPS4000000
+
+## 395th - 6 reactors
+1 🇩 | 1 🇴 | 1 🅾 | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133174419474.webp" alt="Fuhuhuhu"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133207973939.webp" alt="0w0"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/587816730139820032.webp" alt="lancer_face">
+- [Message link](https://discord.com/channels/566861759210586112/589826508957286400/641761193484091392)
+- Posted at 2019-11-06 by **Grossley**
+> This is the bundled version of the new release of UndertaleModTool as of August 19th, 2019.
+> 
+> Changelog from previous version:
+> - Fixed parser issue with invalid expressions at the end of the file. 
+> - Prevent ord on negative numbers. 
+> - Fixed do {} until loops.
+> Bundled Changelog:
+> - UndertaleModTool and SampleScripts are now bundled for ease of use. 
+> 
+> Further updates and bundles will be posted to the <#589826508957286400> channel periodically. Stay tuned!
+

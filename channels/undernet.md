@@ -184,3 +184,172 @@
 - Posted at 2020-04-03 by \@@tobyfox tweeted
 > \@tobyfox tweeted this at April 03, 2020 at 10:16AM: http://twitter.com/tobyfox/status/1246124303294267394
 
+## 31st - 9 reactors
+9 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1578895076287979550)
+- Posted at 2026-12-05 by **OceanBagel**
+> https://bskyx.app/profile/tobyfox.undertale.com/post/3n3x6v2m7as2z
+
+## 32nd - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/592486674349686796.webp" alt="ralsei_curious"> | 7 🥳 | 7 🎉
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/960371850062487572)
+- Posted at 2022-04-04 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at April 03, 2022 at 07:03PM: https://twitter.com/tobyfox/status/1510800246150164480
+
+## 33rd - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/869988530393337916.webp" alt="kek">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/947769797121302528)
+- Posted at 2022-02-28 by \@@UnderTale tweeted
+> \@UnderTale tweeted this at February 27, 2022 at 11:37PM: https://twitter.com/UnderTale/status/1498200677822070784
+
+## 34th - 9 reactors
+9 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884360480882699.webp" alt="trolllaugh">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/935683776049192991)
+- Posted at 2022-01-25 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at January 25, 2022 at 03:00PM: https://twitter.com/tobyfox/status/1486111765641723905
+
+## 35th - 9 reactors
+6 🟨 | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133765685277.webp" alt="susie_irl">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/858118690725953546)
+- Posted at 2021-06-25 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at June 25, 2021 at 03:12PM: http://twitter.com/tobyfox/status/1408548640461758468
+
+## 36th - 9 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/737257145267126293.webp" alt="TemmiePog"> | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/624298039766679562.webp" alt="dog_car">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/767159359268192266)
+- Posted at 2020-10-17 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at October 17, 2020 at 03:35PM: http://twitter.com/tobyfox/status/1317595050960916482
+
+## 37th - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/897260820159946783.webp" alt="spamtroll">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/913230831621922876)
+- Posted at 2021-11-25 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at November 24, 2021 at 04:32PM: https://twitter.com/tobyfox/status/1463666833207169029
+
+## 38th - 8 reactors
+8 📖
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/904377117071015986)
+- Posted at 2021-10-31 by **Grossley**
+> Lore
+
+## 39th - 8 reactors
+4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah"> | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/736317073021468854.webp" alt="dog_sceptre"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/732978603297472592.webp" alt="Dogchamp">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/739587671302864976)
+- Posted at 2020-08-02 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at August 02, 2020 at 01:43PM: http://twitter.com/tobyfox/status/1290025440602501120
+
+## 40th - 8 reactors
+2 🍩 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/631969494952181776.webp" alt="Okay"> | 7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="ohwow">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/632346560633765910)
+- Posted at 2019-10-11 by \@Toby Fox Tweet Bot
+> Woof! Toby Fox tweeted http://twitter.com/tobyfox/status/1182758999583875072 at October 12, 2019 at 01:44AM
+
+## 41st - 7 reactors
+6 🇹 | 6 🇴 | 6 🇬 | 6 🅾️ | 6 🇷 | 5 🇪
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1418168421471748138)
+- Posted at 2025-09-18 by **Grossley**
+> https://fxtwitter.com/tobyfox/status/1968090229476298809
+
+## 42nd - 7 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893134093699665951.webp" alt="berdly_shock"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/773293575298613258.webp" alt="weird_abc123"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/924313801451524117)
+- Posted at 2021-12-25 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at December 25, 2021 at 06:21AM: https://twitter.com/tobyfox/status/1474747245597982721
+
+## 43rd - 7 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/663442015157223462.webp" alt="Cursed_Ness"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/844208991039258664.webp" alt="balloon_guy">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/898554128010182656)
+- Posted at 2021-10-15 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at October 15, 2021 at 05:25AM: https://twitter.com/tobyfox/status/1448988443762049030
+
+## 44th - 7 reactors
+5 👀 | 1 🇨 | 1 🇾 | 1 🇧 | 1 🇪 | 1 🇷 | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/868338704471711744.webp" alt="December13th2021"> | 1 🇵 | 1 🇮 | 1 🅿️ | 1 ℹ️ | 1 🇸
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/893109509243961366)
+- Posted at 2021-09-30 by \@@UnderTale tweeted
+> \@UnderTale tweeted this at September 30, 2021 at 04:24AM: https://twitter.com/UnderTale/status/1443537255188942849
+
+## 45th - 7 reactors
+7 🅰️ | 7 🇾 | 6 🇴
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/890741536260767825)
+- Posted at 2021-09-23 by **Grossley**
+- Reply
+> What da dog doin
+
+## 46th - 7 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/748911244022644756.webp" alt="weed"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/865712764290072596.webp" alt="unsus">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/834246550871343155)
+- Posted at 2021-04-21 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at April 20, 2021 at 06:05PM: http://twitter.com/tobyfox/status/1384674744264499202
+
+## 47th - 7 reactors
+7 🇵 | 7 🇮 | 7 🇳 | 7 🇬 | 7 🇦 | 7 🇸 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/636871844288266241.webp" alt="Shock">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/788177858777841684)
+- Posted at 2020-12-14 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at December 14, 2020 at 02:15PM: http://twitter.com/tobyfox/status/1338608481339904000
+
+## 48th - 7 reactors
+4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226135120445440.webp" alt="Wowie"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/580254945572552704.webp" alt="sanes"> | 5 👑 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/689538466001715354.webp" alt="omg"> | 3 ✊
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/718448316555460678)
+- Posted at 2020-06-05 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at June 05, 2020 at 05:43AM: http://twitter.com/tobyfox/status/1268886107082633227
+
+## 49th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1569890686680043671)
+- Posted at 2026-11-11 by \@Toby Fox
+> https://bskyx.app/profile/tobyfox.undertale.com/post/3mzys64yp5c2j
+
+## 50th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1376382665359491173)
+- Posted at 2025-05-26 by **OceanBagel**
+> https://bskyx.app/profile/undertale.com/post/3lq232bi2lc2y
+
+## 51st - 6 reactors
+3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/899375029094072410.webp" alt="letsfuckinggooo"> | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You"> | 4 👏
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/981601489321615441)
+- Posted at 2022-06-01 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at June 01, 2022 at 09:38AM: https://twitter.com/tobyfox/status/1532038920183205888
+
+## 52nd - 6 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/924433471626170458.webp" alt="spogton">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/925023507916668958)
+- Posted at 2021-12-27 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at December 27, 2021 at 05:32AM: https://twitter.com/tobyfox/status/1475459654012776449
+
+## 53rd - 6 reactors
+6 🇱 | 6 🇴 | 6 ⬜ | 6 1️⃣
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/885372270950875187)
+- Posted at 2021-09-09 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at September 08, 2021 at 08:46PM: http://twitter.com/tobyfox/status/1435811805960359941
+
+## 54th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672551827996278784.webp" alt="Wario_Hungers"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/770213936027926539.webp" alt="funny_face">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/868113525673959524)
+- Posted at 2021-07-23 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at July 23, 2021 at 04:59AM: http://twitter.com/tobyfox/status/1418541220083638283
+
+## 55th - 6 reactors
+6 👀
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/776928676519739402)
+- Posted at 2020-11-13 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at November 13, 2020 at 01:37PM: http://twitter.com/tobyfox/status/1327364986176417794
+
+## 56th - 6 reactors
+5 🎩 | 4 🧐 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/632824206685372427.webp" alt="weird_dog"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/733003984243261492.webp" alt="spr_sophistcated_bark">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/753675551960465548)
+- Posted at 2020-09-10 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at September 10, 2020 at 10:45AM: http://twitter.com/tobyfox/status/1304113890486255617
+
+## 57th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/732092569810632727.webp" alt="upvote">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/753313140564951120)
+- Posted at 2020-09-09 by \@@tobyfox tweeted
+> \@tobyfox tweeted this at September 09, 2020 at 10:14AM: http://twitter.com/tobyfox/status/1303743527256576008
+
+## 58th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah">
+- [Message link](https://discord.com/channels/566861759210586112/604807700156514304/722908530658508880)
+- Posted at 2020-06-17 by **Grossley**
+> https://twitter.com/CapnCocoCharms/status/1272784301973622786/photo/1
+

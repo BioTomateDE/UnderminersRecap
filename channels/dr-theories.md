@@ -33,3 +33,122 @@
 - Posted at 2022-02-02 by **sbg235**
 > Sir, this is a Wendy’s
 
+## 6th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/938241142921777162)
+- Posted at 2022-02-02 by **sbg235**
+- Reply
+> Why is this getting starred
+
+## 7th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/901715623531388938)
+- Posted at 2021-10-24 by \@legeend28
+> hyperlink blocked is actually a link to rick astleys popular music video on youtube "never gonna give you up" but the school library has a plugin install to block those because of kris
+
+## 8th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1327677429900251261)
+- Posted at 2025-01-11 by \@luizzeroxis
+> >toby fox posts the 'thristy' image
+> "holy shit salt route confirmed??"
+> "holy shit undyne dehydration route confirmed??"
+> "holy shit thirst trap route confirmed???"
+
+## 9th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/918163613485776896)
+- Posted at 2021-12-08 by **Fman**
+> like the coconut texture in tf2 that holds up the entire game
+
+## 10th - 8 reactors
+5 🛏️ | 5 🇱 | 6 🇺 | 5 🇲 | 6 🇵 | 4 ✅
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/892220423696158770)
+- Posted at 2021-09-28 by **OceanBagel**
+> It seems that the bedlump song is the only Undertale song in the music test shop. Could that potentially be a bedlump reference? 😳 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/738592007873757295.webp?animated=true" alt="bedlump_emote">
+
+## 11th - 7 reactors
+5 ⭐ | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/893134093699665951.webp" alt="berdly_shock"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/686358279701397555.webp" alt="Underminers_Award">
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1046250818959052820)
+- Posted at 2022-11-27 by **Mental Avery**
+- Pinned
+> this is a real screenshot of the game
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/888061784357998619/1046250818652876900/image.png?ex=6b269441&is=6b2542c1&hm=3377f6a653fbd4974a9dfad14e3f9b61c0937e398659f82de83bcc928ecf26ec&">
+
+## 12th - 7 reactors
+7 ⭐ | 3 🇬🇧
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1022721999111454773)
+- Posted at 2022-09-23 by **Hikari_**
+- Reply
+> Ratio
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/888061784357998619/1022721999354732554/Screenshot_20220923-011144.jpg?ex=6b26acd5&is=6b255b55&hm=0bfbaa76da76373e1f28912578e553cfd04c5548b27eb295045dc8cf994dd2d6&">
+
+## 13th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1017152125127639051)
+- Posted at 2022-09-07 by **HahaLand**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/888061784357998619/1017152124452343808/unknown.png?ex=6b26d8bc&is=6b25873c&hm=cd2d782fcea578374012f80b3d5c730034882e07ec32543ba378ac1a714b9168&">
+
+## 14th - 7 reactors
+7 🇫
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/999975917629743195)
+- Posted at 2022-07-22 by **HahaLand**
+> Noelle's antlers are F-shaped.
+
+## 15th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1295354988348051487)
+- Posted at 2024-10-14 by **NERS**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/888061784357998619/1295354988054184007/GYtQal2XwAAZlPq.png?ex=6b271a17&is=6b25c897&hm=5132ad079444a64b115071e18e778399a7d0b2e2d6323e5429bd34f981cd5ae1&">
+
+## 16th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1192246758898683964.webp" alt="winggastertalk">
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1207794371781599292)
+- Posted at 2024-02-15 by **ellie normal**
+> BEFORE
+> YOU CAN DISCOVER
+> THE SECRET
+> OF DELTARUNE
+> 
+> YOU MUST DEFEAT
+> MY SIX
+> EVIL
+> EXES
+
+## 17th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/895574142097698848.webp" alt="hmmmst">
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1048347160388837406)
+- Posted at 2022-12-02 by **lolchick**
+> "Ralsei is a horny headband"
+
+## 18th - 6 reactors
+6 🇯
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1047609237695647809)
+- Posted at 2022-11-30 by **Hugo the Waffle**
+> DELTARUNE THEORY: every passing day the pain keeps growing and i dont want to live anymore????????
+
+## 19th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/703386800554770483.webp" alt="Tor_Judge">
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/1034667770731839529)
+- Posted at 2022-10-26 by **Mental Avery**
+- Reply
+> I have <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/627713955158032387.webp" alt="sad_sans">
+
+## 20th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/580254945572552704.webp" alt="sanes">
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/989677138934370314)
+- Posted at 2022-06-23 by **Grossley**
+> But it doesn't fucking work
+
+## 21st - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/873196881583439872.webp" alt="sigmamale">
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/913169256965869578)
+- Posted at 2021-11-24 by **msnshame**
+> My method is flawless, I will not be questioned.
+
+## 22nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/888061784357998619/888106826787352647)
+- Posted at 2021-09-16 by **Slyze**
+> always gotta be prepared in case a rogue pie or quiche pulls up.
+

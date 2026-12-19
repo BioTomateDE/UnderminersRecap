@@ -353,7 +353,7 @@ fn eval(plain: bool) {
         }
         messages.sort_by_key(|x| usize::MAX - x.reacted_user_count());
         //messages.drain(messages.len().min(10)..);
-        messages.retain(|x| x.reacted_user_count() > 9);
+        messages.retain(|x| x.reacted_user_count() > 5);
     }
     let duration = instant.elapsed();
     println!("Took {duration:.2?} to sort messages by reaction user count");
@@ -443,7 +443,7 @@ fn markdown_printing(map: &BTreeMap<u64, Vec<Message>>) -> std::io::Result<()> {
         "*Note: The rules and announcements channels have been excluded from \
         this list. You can still view them in their per-channel list.*\n"
     )?;
-    for (num, (msg, channel)) in all_messages.iter().enumerate() {
+    for (num, (msg, channel)) in all_messages.iter().enumerate().take(500) {
         let channel_name = get_channel_name(*channel);
         write_message_markdown(msg, file, num + 1, *channel, channel_name, true)?;
     }

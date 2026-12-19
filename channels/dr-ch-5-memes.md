@@ -53,3 +53,100 @@
 > Chapter 3
 <img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/950542151824072794/SPOILER_unknown.png?ex=6b27195d&is=6b25c7dd&hm=03628d1a532310af452c2f279ae5f10197e3cab783bd21c42195bd4e024e34df&">
 
+## 9th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/939197300104908810)
+- Posted at 2022-02-04 by \@Deleted User
+> Chapter 3 leak https://media.discordapp.net/attachments/887893644894425168/939196588138578000/1643983878726.png
+
+## 10th - 8 reactors
+8 ✅
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1519794214144053258)
+- Posted at 2026-06-25 by **photon**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1519794213854777464/tSQFuGKz.png?ex=6b26e228&is=6b2590a8&hm=4b9319a1ed91d74c9e51ee515017cfda99bcfd5c1d446cb3030a486a1bb4d436&">
+
+## 11th - 8 reactors
+7 🔥 | 3 🐸 | 1 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1488345257748992080)
+- Posted at 2026-03-31 by **k2s**
+> https://www.tumblr.com/huneebruh/812029243169095680/little-comic-thingy-actually-the-first-comic-ive?source=share
+
+## 12th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1522053344523452416)
+- Posted at 2026-07-02 by **Emreld**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1522053344267473148/IMG_5421.png?ex=6b268863&is=6b2536e3&hm=a023f6e59a890ac06635367c7015bcad056e2b67ed0b0d7421a09e4f4e03e2e9&">
+
+## 13th - 7 reactors
+7 ❤️
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1384072990588796999)
+- Posted at 2025-06-16 by **The Almighty Egg**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1384072990316171274/image.png?ex=6b26dbab&is=6b258a2b&hm=2804fc1ab6c48e9da96cb660a5c9c1dc8de72606dadb9dafbb0eef6827199efe&">
+
+## 14th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/724280922098368573.webp" alt="DMCA">
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1383171494141628521)
+- Posted at 2025-06-13 by **fryeatergavin**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1383171493919326395/SPOILER_image.png?ex=6b26dfd6&is=6b258e56&hm=161a22b8af1b0b4ee7c8246c53b5651670f41a8e480d42e96f9964d64341b888&">
+
+## 15th - 7 reactors
+7 🫡
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1382436859233304688)
+- Posted at 2025-06-11 by **Rayro**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1382436859262795777/RDT_20250608_0408483829500935029027834.jpg?ex=6b26d6a7&is=6b258527&hm=51f9d1889904fe5e1216af3de007a40bc98a63391400c213b210fc54bb026563&">
+
+## 16th - 7 reactors
+7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/918371307207413790)
+- Posted at 2021-12-09 by **ratinight**
+> toby adding a misplaced pixel on the battle arena (it turned into a sinkhole in the lightworld)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/918371306418892820/unknown.png?ex=6b26bcad&is=6b256b2d&hm=5f574917f0d823a0ec857e4728cc7d2d6a6ec49fa55c96c0484dd9e2ab5f6b7c&">
+
+## 17th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884360849326110.webp" alt="troll">
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/917053703469559889)
+- Posted at 2021-12-05 by **Mr. George**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/917053699900186624/unknown.png?ex=6b268ed0&is=6b253d50&hm=c2baf466d7d6ce875e34899dbaeac5936ceb00ab3a6ee62ab24cd2a77a34bc97&">
+
+## 18th - 7 reactors
+6 ⭐ | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/582236713439723541.webp" alt="mario_stare"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/454412553523822605.webp" alt="DONK"> | 4 🇳 | 4 🇴 | 4 🇮 | 4 🇨 | 4 🇪
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/914393524257050686)
+- Posted at 2021-11-28 by **Grossley**
+> I messaged Toby about this and he said "check out deez nuts"
+
+## 19th - 6 reactors
+6 🍅
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1527146429607579761)
+- Posted at 2026-07-16 by **Nephthys**
+- Reply
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1527146429313843240/krisyouactuallytitlescreen.png?ex=6b269ab1&is=6b254931&hm=f82f0ffceaf43b9abb31e0f76666dac01cc4caf6cfb8c5f3ba4ec3ad5ea4d6ac&">
+
+## 20th - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1527006764325802045)
+- Posted at 2026-07-15 by **Kelly**
+> I think the Festival was my aromantic awakening because as cool as the Suselle scenes are I have zero investment in said scenes or the ship as a whole
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1527006763889721524/iu_.png?ex=6b26c15e&is=6b256fde&hm=eee0cdfa17f10ac6d43cc73890933aa86d9754051e14368687eb2aeccfa3aeab&">
+
+## 21st - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1495277745775841373)
+- Posted at 2026-04-19 by **Galfriend**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1495277745419190282/Screenshot_20260419_000233_YouTube.jpg?ex=6b26aeab&is=6b255d2b&hm=94404a7398b7afed763d022d32807fb8f0ec824626804137d673e94abbbe8ae6&">
+
+## 22nd - 6 reactors
+4 😭 | 4 🩷
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/1386880866223128709)
+- Posted at 2025-06-24 by **Incinegamr11**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/914390374666080256/1386880865048592536/RDT_20250623_1833127750494158146770483.jpg?ex=6b2686b5&is=6b253535&hm=b6addf1c24086d919b20efb76f1ecfdf3c49de98389a197408341f24a88bbaa8&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/914390374666080256/1386880865371557978/RDT_20250623_1833141275635772177615894.jpg?ex=6b2686b5&is=6b253535&hm=6ad934e06781cb6b5d87527c91ee366461859b62bc5ff8a561bcd4049c49fd86&">
+<img height=420 alt="Attachment #3" src="https://cdn.discordapp.com/attachments/914390374666080256/1386880865618890863/RDT_20250623_1833185805623268689889795.jpg?ex=6b2686b5&is=6b253535&hm=5888138edc4acce4e0cd00f3353c53f9e59f3db241ea7d4fad67ad83914d6a28&">
+<img height=420 alt="Attachment #4" src="https://cdn.discordapp.com/attachments/914390374666080256/1386880865933594644/RDT_20250623_1833203387619902630457514.jpg?ex=6b2686b5&is=6b253535&hm=5cc0b8ba6300a14d6c42f5d9485f7a8512b3dd430f324156c782b895d2da9f55&">
+
+## 23rd - 6 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/672546775986601987.webp" alt="I_Heart_You"> | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/592486674349686796.webp" alt="ralsei_curious"> | 5 🇧 | 5 🇦 | 5 🅰️
+- [Message link](https://discord.com/channels/566861759210586112/914390374666080256/970411053550825522)
+- Posted at 2022-05-01 by **Krisppy**
+> https://twitter.com/seirette/status/1520670164219355137?t=qqoglXIYug8-UbG_uP0QOw&s=19
+

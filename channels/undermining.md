@@ -114,3 +114,227 @@
 > ~~god~~ dog loves the third.
 <img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/723123136534544404/unknown.png?ex=6b265d66&is=6b250be6&hm=b176e70cd66a848bfd81c1f06b41189f22f8c264617e10ad5dea424e416061cb&">
 
+## 13th - 9 reactors
+9 🔥
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1395035308109856888)
+- Posted at 2025-07-16 by **colinator27**
+> If you don't, people will criticize your code for using magic numbers and get millions of views on YouTube for it
+
+## 14th - 9 reactors
+9 🔥 | 2 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1381609958902075503)
+- Posted at 2025-06-09 by **#1 scientist**
+> why theres some gifs in the files like this
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1381609958503612416/game_2025_3_2_18_3_35.gif?ex=6b26778b&is=6b25260b&hm=71768729c4e785202203fffb179f5ae56341e9b1abda75d34ad1b00068afcc18&">
+
+## 15th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1144278853536198849)
+- Posted at 2023-08-24 by **Sergio**
+> this is my best shot
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1144278852152082574/image.png?ex=6b26963a&is=6b2544ba&hm=64af80a4d07438c6bcd3beceb7e7dfcc90318bd33d13a821dd4e36004564e64f&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/568625491876118528/1144278853192273981/image.png?ex=6b26963a&is=6b2544ba&hm=99dd1bbf4f785983d40d934883d1c1135b3561b972616f52452c6068e1c79d58&">
+
+## 16th - 9 reactors
+9 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1121457748673044550)
+- Posted at 2023-06-22 by **Space Core**
+> The Mettaton-like puzzle generator in Snowdin has an unused animation.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1121457748366868521/image.png?ex=6b269eea&is=6b254d6a&hm=7ef80a72fad8f63f07665b4fc8aca7e48b85e38e4ff28a98004b47630fec7de1&">
+
+## 17th - 9 reactors
+9 🛌 | 8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/903308216409145407.webp" alt="spamtoncherub">
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/916918209901363250)
+- Posted at 2021-12-05 by **I'm an issue**
+- Reply
+> No cause I’m now in bed
+
+## 18th - 9 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/632824206685372427.webp" alt="Weird_Dog"> | 8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/614313595282391061.webp" alt="derp"> | 8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/704438404812636200.webp" alt="oceanb3Derp">
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/723111665037607036)
+- Posted at 2020-06-18 by **Depa**
+> Dog: <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/644338132061388800.webp?animated=true" alt="Tired_Toby">
+
+## 19th - 8 reactors
+8 👃
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/925425814030401616)
+- Posted at 2021-12-28 by **I'm an issue**
+> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/738746743772020738.webp" alt="think_tem"> https://www.youtube.com/watch?v=t8EZY3XxWSo
+
+## 20th - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/921545933462855720)
+- Posted at 2021-12-17 by \@Suzy Undertale
+
+## 21st - 8 reactors
+8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866696206703919124.webp" alt="tragedy">
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/911662449978134548)
+- Posted at 2021-11-20 by **Grossley**
+- Reply
+> Those bastards lied to me
+
+## 22nd - 8 reactors
+8 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/869377939161116702)
+- Posted at 2021-07-27 by **TheAdvertisement**
+> Why is this random dark pixel on Papyrus's room rug
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/869377936606777354/unknown.png?ex=6b267a8c&is=6b25290c&hm=e82c915273b866c7015f11a1a93c08d78366b4c59e2223c6ff3af87392cc2351&">
+
+## 23rd - 7 reactors
+2 🥺 | 7 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1485316011216605337)
+- Posted at 2026-03-22 by **SombrAbsol**
+> (also, an attempt to decipher *that* page)
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1485316010788651139/test.png?ex=6b26b254&is=6b2560d4&hm=6faa1dab0778bf363c2f046286f39c6f83e6dea6708669a0fea30b284b77386c&">
+<img height=420 alt="Attachment #2" src="https://cdn.discordapp.com/attachments/568625491876118528/1485316011170205996/test2.png?ex=6b26b254&is=6b2560d4&hm=d0d67ff15728025e2d08ffd72b0f1e612d063bcec0fbeab533ae7dbea5186893&">
+
+## 24th - 7 reactors
+7 ✍️ | 6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1422598989144129659)
+- Posted at 2025-09-30 by **Ellie!!!!**
+- Reply
+> Tenna - "OK Kris, let's start SLOPPYING some darkners!"
+> Susie - "Yeah, let's DEVILSBUSTER all over them!"
+> Ralsei - "I'm ready to FIREGRAVE anyone you want, Kris!"
+> Noelle - "Fahaha, come on, we'll SNOWGRAVE them all!"
+
+## 25th - 7 reactors
+7 🔥
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1420875134918594725)
+- Posted at 2025-09-25 by **Space Core**
+> toby fixes this but not "alphy's"
+
+## 26th - 7 reactors
+7 👁️
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1025912849484226660)
+- Posted at 2022-10-01 by **Depa**
+> toby comment spotted
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1025912849136091156/unknown.png?ex=6b266b0b&is=6b25198b&hm=4c64be63d8d38f8e8d9de621a53a417050401165093d19449c499db3be748987&">
+
+## 27th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866884910345355264.webp" alt="tr">
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/956287934045257809)
+- Posted at 2022-03-23 by **Space Core**
+> Someone on Reddit thought it was Gaster lore when they downloaded the tool source code without knowing anything about datamining
+
+## 28th - 7 reactors
+7 🅱️ | 4 🇷 | 4 🇺 | 4 🇭
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/912689749125398559)
+- Posted at 2021-11-23 by \@legeend28
+> i thought the term was just b
+
+## 29th - 7 reactors
+7 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/892439455451975771.webp" alt="berdly_lmao">
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/903903814283825212)
+- Posted at 2021-10-30 by **I'm an issue**
+- ChannelPinnedMessage
+
+## 30th - 7 reactors
+7 📵
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/831279918905032794)
+- Posted at 2021-04-12 by **I'm an issue**
+> "IT'S ON PURPOSE!"
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/831279916523454464/2021-04-12_17-29-11.mp4?ex=6b264e80&is=6b24fd00&hm=167a462296ff0bde451ba6ebb3dcca3e700b6414c9286ef271c3927efb0c240f&">
+
+## 31st - 6 reactors
+6 🔥
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1532875658412167226)
+- Posted at 2026-07-31 by **SombrAbsol**
+> I'm leaving this here just in case, while doing some research, I found out that the *original* "UNDERTALE Reward Tiers Explanation" video (privated since 2021) had been archived in a MEGA archive of unlisted Homestuck videos (and by original I mean what's likely a yt-dlp download given the codecs and metadata, not a download of an actual reupload)
+> https://mega.nz/folder/SAEzEaQC#4fX4Z8RxTd2Qx49qDAWHxg
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1532875658965942353/FwugRadiation_-_20130622_-_3Xh1KnP_LBU_-_UNDERTALE_Reward_Tiers_Explanation.mp4?ex=6b265a74&is=6b2508f4&hm=87ec17c4543c40d03ff80d69899342a0077d75d36fe19233b41b27c90f01b76f&">
+
+## 32nd - 6 reactors
+6 🥺
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1528561634719830046)
+- Posted at 2026-07-20 by **Heat 4**
+> no frrrrreaking way
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1528561634447065209/image.png?ex=6b267ab4&is=6b252934&hm=d598d5aaef4925e70645ace423cfc8f9072b4195d52c067cd1c1deec7d5fa587&">
+
+## 33rd - 6 reactors
+4 🥺 | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1377116211229364387.webp" alt="sobpray"> | 3 😭
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1460708464992059482)
+- Posted at 2026-01-13 by **Galfriend**
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1460708464652456019/image.png?ex=6b26d2c4&is=6b258144&hm=84d9319b62e7aae41ad0c10d22c8f2cb836571b926758d0f98318c15d8145a22&">
+
+## 34th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1399657812593741824)
+- Posted at 2025-07-29 by **portaldash**
+> im new to mining but i made this for myself to easier find the id for a room, i couldn't find a resource with that information
+> https://portaldash.github.io/deltarooms/
+> i think it is accurate but im not sure cuz i just rewrote the``gml_GlobalScript_scr_get_room_by_id`` in python to get values
+
+## 35th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1313770183520817234)
+- Posted at 2024-12-04 by **OceanBagel**
+> There have been attempts at this in the past, but a lot of them make some mistakes. As far as I know, this is the maximum EXP you can get on the genocide route before Mettaton, without glitches and on PC versions 1.001+ (so no 1.0 Loox strats). 13402 is the final number for max EXP.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1313770183596441620/image.png?ex=6b26dc14&is=6b258a94&hm=7265bd4dba038ca0880e5fe5cac3d90f1ab94b35dabdfcdedff539dc08183481&">
+
+## 36th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1180173904115945544)
+- Posted at 2023-12-01 by **Space Core**
+> toby please use an else if for once in your life
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/1180173903843295262/image.png?ex=6b26a799&is=6b255619&hm=7fd7ab86f028067bc8c5c9913312643fa330b4270b2fab79f200c57a06869c86&">
+
+## 37th - 6 reactors
+3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/748911244022644756.webp" alt="weed"> | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2"> | 2 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd">
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1166326554276675675)
+- Posted at 2023-10-24 by **VladStepu2001**
+- Reply
+> Kris and **Char**les <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/804239825615978507.webp" alt="weed2">
+
+## 38th - 6 reactors
+6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/805837426635440138.webp" alt="weed_hd">
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/1032417508998787162)
+- Posted at 2022-10-19 by **Ally**
+> unfinished songs tend to not be finished
+
+## 39th - 6 reactors
+6 🏀
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/887883480468447342)
+- Posted at 2021-09-16 by **Yokim**
+> I forgot the s
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/887883477033312276/unknown.png?ex=6b2690ad&is=6b253f2d&hm=f936772f1f0da940e9296055c1d2d347874de88fb424ba745a287fff5ff4502a&">
+
+## 40th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/887876860145442816)
+- Posted at 2021-09-16 by **Grossley**
+- Pinned
+> New discovery
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/887876857796628480/unknown.png?ex=6b268a82&is=6b253902&hm=eb440ddbc091d5aa7953021fc0ff8d83c29f7883595ce25b155923407e4ce6f2&">
+
+## 41st - 6 reactors
+6 ❌
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/861100337645092894)
+- Posted at 2021-07-04 by \@oops accidentally made undertale
+> <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/852796539495383041.webp" alt="sus_aps">
+
+## 42nd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/856792631647666186)
+- Posted at 2021-06-22 by **Yokim**
+> sussy amongus balls
+
+## 43rd - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/824850004715372584)
+- Posted at 2021-03-26 by **Soph**
+> Toby: Finally, being able to keep secrets for a change
+
+## 44th - 6 reactors
+6 ⭐
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/791890243572727818)
+- Posted at 2020-12-25 by **Kidthatcandostuff**
+> The first canon appearance of Sans's ass.
+<img height=420 alt="Attachment #1" src="https://cdn.discordapp.com/attachments/568625491876118528/791890243158147082/unknown.png?ex=6b26b582&is=6b256402&hm=f4c0af3355da57cac85b81e444c0b03cb2c8d5eb2083a6993837e69a0e835034&">
+
+## 45th - 6 reactors
+5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="Woah"> | 1 🇦 | 1 🇳 | 1 🇩 | 1 ❔
+- [Message link](https://discord.com/channels/566861759210586112/568625491876118528/715780971802132511)
+- Posted at 2020-05-29 by \@sweepyspud
+> Probably known but I just found out that the save point at temmie village says "Detemmienation" instead of "Determination"
+
