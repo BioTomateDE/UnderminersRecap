@@ -8,11 +8,11 @@ use serde_repr::{Deserialize_repr, Serialize_repr};
 
 use crate::snowflake::Snowflake;
 
-#[derive(Debug, Clone, PartialEq, Deserialize, Serialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Deserialize, Serialize)]
 pub struct Message {
     pub id: Snowflake,
     #[serde(rename = "type")]
-    pub message_type: MessageType,
+    pub kind: MessageKind,
     pub content: String,
     #[serde(default)]
     pub attachments: Vec<Attachment>,
@@ -53,7 +53,7 @@ impl Message {
 /// <https://discord.js.org/docs/packages/discord-api-types/main/MessageType:Enum>
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Hash, Deserialize_repr, Serialize_repr)]
 #[repr(u8)]
-pub enum MessageType {
+pub enum MessageKind {
     #[default]
     Default = 0,
     RecipientAdd = 1,
@@ -153,12 +153,12 @@ impl core::hash::Hash for User {
     }
 }
 
-#[derive(Debug, Clone, PartialEq, Deserialize, Serialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Deserialize, Serialize)]
 pub struct Attachment {
     pub url: String,
 }
 
-#[derive(Debug, Clone, PartialEq, Deserialize, Serialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Deserialize, Serialize)]
 pub struct Reaction {
     pub count: u64,
     pub emoji: Emoji,
@@ -176,7 +176,7 @@ impl fmt::Display for Reaction {
     }
 }
 
-#[derive(Debug, Clone, PartialEq, Deserialize, Serialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Deserialize, Serialize)]
 pub struct Emoji {
     pub id: Option<Snowflake>,
     /// name for custom emojis, unicode emoji string for builtins

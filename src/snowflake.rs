@@ -9,6 +9,7 @@ pub struct Snowflake(#[serde_as(as = "PickFirst<(_, DisplayFromStr)>")] pub u64)
 
 impl Snowflake {
     /// The UTC timestamp of this snowflake, extracted from the 42 highest bits.
+    #[allow(clippy::cast_possible_truncation, clippy::cast_possible_wrap)]
     pub fn timestamp(self) -> jiff::Timestamp {
         let millis = (self.0 >> 22) + DISCORD_EPOCH;
         let secs = (millis / 1000) as i64;

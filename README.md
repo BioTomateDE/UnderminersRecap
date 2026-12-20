@@ -13,7 +13,7 @@ The source code is usable but not very stable or user friendly, I will clean it 
     - [announcements](channels/announcements.md)
     - [undernet](channels/undernet.md)
     - [temmie-zone](channels/temmie-zone.md)
-    - 
+    -
     - [general](channels/general.md)
     - [off-topic](channels/off-topic.md)
     - [undermining](channels/undermining.md)
@@ -21,7 +21,7 @@ The source code is usable but not very stable or user friendly, I will clean it 
     - [showcase](channels/showcase.md)
     - [help](channels/help.md)
     - [cheese](channels/cheese.md)
-    - 
+    -
     - [dr-general](channels/dr-general.md)
     - [dr-theories](channels/dr-theories.md)
     - [dr-deltamining](channels/dr-deltamining.md)
@@ -32,14 +32,14 @@ The source code is usable but not very stable or user friendly, I will clean it 
     - [dr-ch-5-memes](channels/dr-ch-5-memes.md)
     - [dr-ch-5-fanart](channels/dr-ch-5-fanart.md)
     - [dr-ch-5-showcase](channels/dr-ch-5-showcase.md)
-    - 
+    -
     - [tool-development](channels/tool-development.md)
     - [gamemaker](channels/gamemaker.md)
     - [underbugs](channels/underbugs.md)
     - [technical](channels/technical.md)
     - [undertas](channels/undertas.md)
     - [consoles-workshop](channels/consoles-workshop.md)
-    - 
+    -
     - [memes](channels/memes.md)
     - [music](channels/music.md)
     - [indie](channels/indie.md)
@@ -48,7 +48,7 @@ The source code is usable but not very stable or user friendly, I will clean it 
     - [your-creations](channels/your-creations.md)
     - [not-your-art](channels/not-your-art.md)
     - [art-legacy](channels/art-legacy.md)
-    - 
+    -
     - [nerd-fridge](channels/nerd-fridge.md)
     - [starboard](channels/starboard.md)
 
