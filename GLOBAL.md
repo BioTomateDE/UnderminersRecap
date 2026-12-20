@@ -140,14 +140,14 @@
 - Pinned
 > Good ending https://bsky.app/profile/tobyfox.undertale.com/post/3liifbq4vck2y
 
-> ### <img height=50 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi", query: None, fragment: None }> tobyfox (@tobyfox.undertale.com)
 > - **💙 21336 | ♻️ 4604 | 🗨️ 894**
 > - Posted at 2025-02-18
 > We implemented Pluey.
 > 
 > ↪ Replying to \@tobyfox.undertale.com
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi">
-
+>
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi">
 
 ## 22nd - 25 reactors (showcase)
 21 1️⃣ | 1 2️⃣ | 2 3️⃣ | 4 4️⃣ | 2 5️⃣ | 3 ⭐
@@ -307,11 +307,10 @@
 - [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1556853826621800568)
 > https://bskyx.app/profile/tobyfox.undertale.com/post/3mx6d2uoyxs2h
 
-> ### <img height=50 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi", query: None, fragment: None }> tobyfox (@tobyfox.undertale.com)
 > - **💙 29858 | ♻️ 5108 | 🗨️ 600**
 > - Posted at 2026-10-06
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicburpsw4yyfdyys37igbxotg4c3wwkhfrhdmi3zu2a6ncmzbt2uq">
-
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicburpsw4yyfdyys37igbxotg4c3wwkhfrhdmi3zu2a6ncmzbt2uq">
 
 ## 45th - 20 reactors (showcase)
 9 1️⃣ | 12 2️⃣ | 1 ⭐
@@ -459,12 +458,12 @@
 - Posted at 2025-08-16 by **BeholdMaxine** ([\@themaxine](https://discord.com/users/170672407705550851))
 > https://bsky.app/profile/beholdmaxine.bsky.social/post/3lwk4yw353c2u
 
-> ### <img height=50 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
+> #### <img height=28 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq", query: None, fragment: None }> Behold, Maxine (@beholdmaxine.bsky.social)
 > - **💙 201 | ♻️ 49 | 🗨️ 8**
 > - Posted at 2025-08-16
 > Art by \@devilcorp.bsky.social
-> <img height=420 alt="Bluesky attachment" src="https://video.bsky.app/watch/did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm/bafkreidx5wdhk5bogot7jg3pozdfk3l7z52zbph446wpmp7kggjwds6zcy/thumbnail.jpg">
-
+>
+> ![Bluesky video](https://amanita.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm&cid=bafkreidx5wdhk5bogot7jg3pozdfk3l7z52zbph446wpmp7kggjwds6zcy Bluesky video)
 
 ## 66th - 18 reactors (showcase)
 18 ⭐
@@ -654,11 +653,10 @@
 - [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1374933425269510195)
 > https://bskyx.app/profile/undertale.com/post/3lppyvmrfkk2y
 
-> ### <img height=50 alt="Bluesky profile picture of UNDERTALE/DELTARUNE (@undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:ac4wblywohiikyarecf3ddpc/bafkreiasab5ekzhb3fimwvnbupzp3ytwodmk6uayje6o6vwv5smbtk54se"> UNDERTALE/DELTARUNE (@undertale.com)
+> #### <img height=28 alt="Bluesky profile picture of UNDERTALE/DELTARUNE (@undertale.com)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:ac4wblywohiikyarecf3ddpc/bafkreiasab5ekzhb3fimwvnbupzp3ytwodmk6uayje6o6vwv5smbtk54se", query: None, fragment: None }> UNDERTALE/DELTARUNE (@undertale.com)
 > - **💙 11691 | ♻️ 4175 | 🗨️ 251**
 > - Posted at 2025-05-22
-> <img height=420 alt="Bluesky attachment" src="https://video.bsky.app/watch/did%3Aplc%3Aac4wblywohiikyarecf3ddpc/bafkreibup4757kiod3fyyahedggv2lunt5wu6ycgsmq6oevzefuqxg5mca/thumbnail.jpg">
-
+> ![Bluesky video](https://bracket.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Aac4wblywohiikyarecf3ddpc&cid=bafkreibup4757kiod3fyyahedggv2lunt5wu6ycgsmq6oevzefuqxg5mca Bluesky video)
 
 ## 93rd - 16 reactors (undernet)
 12 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/772070636838191114.webp" alt="berdly_face"> | 13 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/786540133339234354.webp" alt="young_berdly_dudded"> | 11 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/788820442513014814.webp" alt="young_berdly_pensive">
@@ -1937,11 +1935,10 @@
 - [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1577138432671486062)
 > https://bskyx.app/profile/tobyfox.undertale.com/post/3n3l3nnrtdc2r
 
-> ### <img height=50 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi", query: None, fragment: None }> tobyfox (@tobyfox.undertale.com)
 > - **💙 21392 | ♻️ 3483 | 🗨️ 371**
 > - Posted at 2026-12-01
-> <img height=420 alt="Bluesky attachment" src="https://video.bsky.app/watch/did%3Aplc%3Avshnclkqqguyg6xcz6q7g65k/bafkreifk6ud33piyubyz6qx2xmvjslpcsmbblj4u5rvms5pxboeap5pemi/thumbnail.jpg">
-
+> ![Bluesky video](https://cordyceps.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Avshnclkqqguyg6xcz6q7g65k&cid=bafkreifk6ud33piyubyz6qx2xmvjslpcsmbblj4u5rvms5pxboeap5pemi Bluesky video)
 
 ## 267th - 12 reactors (undernet)
 12 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226132830486555.webp" alt="Bad_Time"> | 1 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/563819670482976768.webp" alt="sansgaming">
@@ -2458,12 +2455,12 @@
 - [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1462618323278758019)
 > https://bskyx.app/profile/tobyfox.undertale.com/post/3mcqfpqhf3c2a
 
-> ### <img height=50 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi", query: None, fragment: None }> tobyfox (@tobyfox.undertale.com)
 > - **💙 22225 | ♻️ 2017 | 🗨️ 546**
 > - Posted at 2026-01-19
 > Now dat I got Verified who wants to buy my account
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi">
-
+>
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi">
 
 ## 345th - 11 reactors (undernet)
 6 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/868338704471711744.webp" alt="February23rd2022"> | 3 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/639226133765685277.webp" alt="susie_irl"> | 5 🇵 | 5 🇮 | 5 🇸 | 2 5️⃣
@@ -2512,7 +2509,7 @@
 > Prepare for 3 months of nothing 
 > https://bsky.app/profile/kris.gay/post/3msquuxkmms26
 
-> ### <img height=50 alt="Bluesky profile picture of I'm an issue (@kris.gay)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreifrfa3tlb4okb5v4gunmxzdi6nu776i5xssp3w6nmn6ifhej2vfpe"> I'm an issue (@kris.gay)
+> #### <img height=28 alt="Bluesky profile picture of I'm an issue (@kris.gay)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreifrfa3tlb4okb5v4gunmxzdi6nu776i5xssp3w6nmn6ifhej2vfpe", query: None, fragment: None }> I'm an issue (@kris.gay)
 > - **💙 174 | ♻️ 32 | 🗨️ 2**
 > - Posted at 2026-08-10
 > I made a tracker that pings when the Deltarune 7B page updates.
@@ -2520,8 +2517,8 @@
 > It's currently a news channel in a Discord server and not a bot you can add yourself, but you can subscribe to the channel and get updates in your own servers that way.
 > 
 > discord.gg/M2F2ytChPX
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreif5nzr3klb2b75rccr535ovwsjrrfielrmywdx4qcc6piwtfuigsu">
-
+>
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreif5nzr3klb2b75rccr535ovwsjrrfielrmywdx4qcc6piwtfuigsu">
 
 ## 353rd - 11 reactors (showcase)
 11 🔥 | 10 ⭐
@@ -3192,39 +3189,39 @@
 - [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1580007344043982911)
 > https://bskyx.app/profile/tobyfox.undertale.com/post/3n46zaljwhc2v
 
-> ### <img height=50 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi", query: None, fragment: None }> tobyfox (@tobyfox.undertale.com)
 > - **💙 32413 | ♻️ 5537 | 🗨️ 736**
 > - Posted at 2026-12-08
 > This is Boba. She's 1 bobillion miles long. Her favorite things are 1. Whatever You're Eating 2. You
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreig5lseg3ln3pfxjyekhdcophwtug2j3jkzlv7pfi7j7b4xedclqja">
-
+>
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreig5lseg3ln3pfxjyekhdcophwtug2j3jkzlv7pfi7j7b4xedclqja">
 
 ## 448th - 10 reactors (undernet)
 10 🗣️ | 5 🔥
 - [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1578887366838456443)
 > https://bskyx.app/profile/tobyfox.undertale.com/post/3n3x6igxn6c2z
 
-> ### <img height=50 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi", query: None, fragment: None }> tobyfox (@tobyfox.undertale.com)
 > - **💙 43365 | ♻️ 5416 | 🗨️ 746**
 > - Posted at 2026-12-05
 > My wife
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi">
-
+>
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi">
 
 ## 449th - 10 reactors (undernet)
 10 🔥 | 5 ⭐
 - [Message link](https://discord.com/channels/566861759210586112/604807700156514304/1576056214255575080)
 > https://bskyx.app/profile/tobyfox.undertale.com/post/3n3dkz35ol22w
 
-> ### <img height=50 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi", query: None, fragment: None }> tobyfox (@tobyfox.undertale.com)
 > - **💙 15606 | ♻️ 2210 | 🗨️ 139**
 > - Posted at 2026-11-28
 > Kikky and Rouxls (real)
 > 
 > Quoting pcrown (\@pixelatedcrown.com)
 > ➥  inspecting
-> <img height=420 alt="Bluesky attachment" src="https://video.bsky.app/watch/did%3Aplc%3Ap2ntb3oy7jraxxwgcr5c6wtd/bafkreiehqsjrror7637eceqynkupvpww7mjcggxri3ufyosweav73hu5si/thumbnail.jpg">
-
+>
+> ![Bluesky video](https://amanita.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Ap2ntb3oy7jraxxwgcr5c6wtd&cid=bafkreiehqsjrror7637eceqynkupvpww7mjcggxri3ufyosweav73hu5si Bluesky video)
 
 ## 450th - 10 reactors (undernet)
 10 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/899319445036597259.webp" alt="berdly_ara_ara">
@@ -3262,14 +3259,14 @@
 - Posted at 2026-08-22 by **BeholdMaxine** ([\@themaxine](https://discord.com/users/170672407705550851))
 > https://bsky.app/profile/did:plc:n2xpckzb42wfxilpxfqmz7gm/post/3mtot2nxx622o
 
-> ### <img height=50 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
+> #### <img height=28 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq", query: None, fragment: None }> Behold, Maxine (@beholdmaxine.bsky.social)
 > - **💙 353 | ♻️ 98 | 🗨️ 17**
 > - Posted at 2026-08-22
 > RIBBIT 3.0 - Catharsis Mode Preview
 > 
 > (The video had to be split in two due to the length. Please check the replies for the other half!)
-> <img height=420 alt="Bluesky attachment" src="https://video.bsky.app/watch/did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm/bafkreier4uzwycsm5hzfjwhtr2n5qt7zzwd3rwhkpkbhb3l2rpsrf6dtdi/thumbnail.jpg">
-
+>
+> ![Bluesky video](https://amanita.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm&cid=bafkreier4uzwycsm5hzfjwhtr2n5qt7zzwd3rwhkpkbhb3l2rpsrf6dtdi Bluesky video)
 
 ## 457th - 10 reactors (showcase)
 9 ⭐ | 9 🔥

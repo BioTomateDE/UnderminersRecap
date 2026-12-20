@@ -1,16 +1,16 @@
 use std::path::PathBuf;
 
 use scraper::{Html, Selector};
+use url::Url;
 
-// TODO: video support? thumbnails for videos already work.
-//       video url in meta responds with 'Invalid com.atproto.sync.getBlob params: Missing required key "cid"'
 #[derive(Debug, Clone)]
 pub struct BskyPostData {
     /// Format: `{display_name} (@{username})`
     pub author: String,
 
-    /// Profile picture of the author user. Probably starts with `https://cdn.bsky.app/img/avatar/plain/did:plc:`.
-    pub author_avatar_url: String,
+    /// Profile picture of the author user.
+    /// Probably starts with `https://cdn.bsky.app/img/avatar/plain/did:plc:`.
+    pub author_avatar_url: Url,
 
     /// The post content. Can be empty for media-only posts.
     pub description: String,
@@ -18,11 +18,25 @@ pub struct BskyPostData {
     /// When the post was crated.
     pub timestamp: jiff::Timestamp,
 
-    /// URL to an image, if there is one. Probably starts with `https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:`.
-    pub image_url: Option<String>,
+    /// Image or video (or nothing).
+    pub medium: Medium,
 
     /// Like/repost/reply counts.
     pub stats: Stats,
+}
+
+#[derive(Debug, Clone, Default)]
+pub enum Medium {
+    #[default]
+    None,
+    Image {
+        /// Probably starts with `https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:`.
+        url: Url,
+    },
+    Video {
+        /// Probably starts with `https://bracket.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?`.
+        url: Url,
+    },
 }
 
 #[derive(Debug, Clone)]
@@ -32,7 +46,7 @@ pub struct Stats {
     pub replies: u64,
 }
 
-pub fn get_bluesky(mut url: url::Url) -> BskyPostData {
+pub fn get_bluesky(mut url: Url) -> BskyPostData {
     match url.scheme() {
         "http" => url.set_scheme("https").unwrap(),
         "https" => {}
@@ -91,6 +105,7 @@ fn extract_post_data(html: &Html) -> BskyPostData {
     let mut description = None;
     let mut timestamp = None;
     let mut image_url = None;
+    let mut video_url = None;
     let mut stats = None;
 
     for meta in html.select(&Selector::parse("meta").unwrap()) {
@@ -102,10 +117,20 @@ fn extract_post_data(html: &Html) -> BskyPostData {
             "og:description" => description = Some(content),
             "og:title" => author = Some(content),
             "article:published_time" => timestamp = Some(content.parse().expect("bad timestamp")),
-            "og:image" => image_url = Some(content.to_owned()),
+            "og:image" => image_url = Some(Url::parse(content).expect("bad image url")),
+            "og:video" => video_url = Some(Url::parse(content).expect("bad video url")),
             _ => {}
         }
     }
+
+    let medium = if let Some(url) = video_url {
+        // For videos, the image URL is also always set (video thumbnail).
+        Medium::Video { url }
+    } else if let Some(url) = image_url {
+        Medium::Image { url }
+    } else {
+        Medium::None
+    };
 
     for link in html.select(&Selector::parse("link").unwrap()) {
         if link.attr("rel") != Some("alternate") {
@@ -123,7 +148,7 @@ fn extract_post_data(html: &Html) -> BskyPostData {
                 "likes" => likes = Some(value.parse().expect("bad like count")),
                 "reposts" => reposts = Some(value.parse().expect("bad repost count")),
                 "replies" => replies = Some(value.parse().expect("bad reply count")),
-                "avatar" => author_avatar_url = Some(value.into_owned()),
+                "avatar" => author_avatar_url = Some(Url::parse(&*value).expect("bad avatar url")),
                 _ => {}
             }
         }
@@ -140,7 +165,7 @@ fn extract_post_data(html: &Html) -> BskyPostData {
         author_avatar_url: author_avatar_url.expect("missing author avater"),
         description: description.expect("missing description").to_owned(),
         timestamp: timestamp.expect("missing timestamp"),
-        image_url,
+        medium,
         stats: stats.expect("missing stats"),
     }
 }

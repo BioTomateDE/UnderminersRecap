@@ -108,36 +108,36 @@
 - [Message link](https://discord.com/channels/566861759210586112/640898433594687525/1549530865753661490)
 > https://bskyx.app/profile/tuyoki.bsky.social/post/3mvlicvy4lk2e
 
-> ### <img height=50 alt="Bluesky profile picture of temmie (@tuyoki.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreifw32svqvdf3u7q7wu33e3xpoq7n36erewpeekygordef5tymv55q"> temmie (@tuyoki.bsky.social)
+> #### <img height=28 alt="Bluesky profile picture of temmie (@tuyoki.bsky.social)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreifw32svqvdf3u7q7wu33e3xpoq7n36erewpeekygordef5tymv55q", query: None, fragment: None }> temmie (@tuyoki.bsky.social)
 > - **💙 8689 | ♻️ 1116 | 🗨️ 45**
 > - Posted at 2026-09-15
 > tem get cool horns
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreihs7jv3srpve4kjgmsmwybwhyxofsagd26exclbbq33zhkr6ar3di">
-
+>
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreihs7jv3srpve4kjgmsmwybwhyxofsagd26exclbbq33zhkr6ar3di">
 
 ## 22nd - 8 reactors
 8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866696206703919124.webp" alt="tragedy">
 - [Message link](https://discord.com/channels/566861759210586112/640898433594687525/1481102604611354829)
 > https://bskyx.app/profile/tuyoki.bsky.social/post/3mgqnxm3cj22r
 
-> ### <img height=50 alt="Bluesky profile picture of temmie (@tuyoki.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreifw32svqvdf3u7q7wu33e3xpoq7n36erewpeekygordef5tymv55q"> temmie (@tuyoki.bsky.social)
+> #### <img height=28 alt="Bluesky profile picture of temmie (@tuyoki.bsky.social)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreifw32svqvdf3u7q7wu33e3xpoq7n36erewpeekygordef5tymv55q", query: None, fragment: None }> temmie (@tuyoki.bsky.social)
 > - **💙 4654 | ♻️ 631 | 🗨️ 81**
 > - Posted at 2026-03-11
 > tem push
-> <img height=420 alt="Bluesky attachment" src="https://video.bsky.app/watch/did%3Aplc%3Amymwxdm4zedrqufkotuxn72k/bafkreidytjgnx7gt33o5lwl4wc4iulhtsvviizjphzrxbbtqfdx7f5u5li/thumbnail.jpg">
-
+>
+> ![Bluesky video](https://amanita.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Amymwxdm4zedrqufkotuxn72k&cid=bafkreidytjgnx7gt33o5lwl4wc4iulhtsvviizjphzrxbbtqfdx7f5u5li Bluesky video)
 
 ## 23rd - 8 reactors
 8 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1041508962069131274.webp" alt="the_original_starwalker">
 - [Message link](https://discord.com/channels/566861759210586112/640898433594687525/1428907908745269381)
 > https://bskyx.app/profile/tuyoki.bsky.social/post/3m3gjzcm3222x
 
-> ### <img height=50 alt="Bluesky profile picture of temmie (@tuyoki.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreifw32svqvdf3u7q7wu33e3xpoq7n36erewpeekygordef5tymv55q"> temmie (@tuyoki.bsky.social)
+> #### <img height=28 alt="Bluesky profile picture of temmie (@tuyoki.bsky.social)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreifw32svqvdf3u7q7wu33e3xpoq7n36erewpeekygordef5tymv55q", query: None, fragment: None }> temmie (@tuyoki.bsky.social)
 > - **💙 9170 | ♻️ 1576 | 🗨️ 95**
 > - Posted at 2025-10-18
 > i like this
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreidqmsjm7zqdva6kkg2b6axw6rqv6j53b7o4uem7tgouttqfez25bu">
-
+>
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreidqmsjm7zqdva6kkg2b6axw6rqv6j53b7o4uem7tgouttqfez25bu">
 
 ## 24th - 8 reactors
 8 ⭐
@@ -194,12 +194,12 @@
 - [Message link](https://discord.com/channels/566861759210586112/640898433594687525/1526630760503836825)
 > https://bskyx.app/profile/tuyoki.bsky.social/post/3mqmlbnn26c2h
 
-> ### <img height=50 alt="Bluesky profile picture of temmie (@tuyoki.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreifw32svqvdf3u7q7wu33e3xpoq7n36erewpeekygordef5tymv55q"> temmie (@tuyoki.bsky.social)
+> #### <img height=28 alt="Bluesky profile picture of temmie (@tuyoki.bsky.social)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreifw32svqvdf3u7q7wu33e3xpoq7n36erewpeekygordef5tymv55q", query: None, fragment: None }> temmie (@tuyoki.bsky.social)
 > - **💙 5264 | ♻️ 447 | 🗨️ 50**
 > - Posted at 2026-07-14
 > cat who wont leave my chair so i have to share with him
-> <img height=420 alt="Bluesky attachment" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreidywspm36ofb2vg2qtbqi543nvb5i5s7osoaik4t6uqmmevdjs5gq">
-
+>
+> <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mymwxdm4zedrqufkotuxn72k/bafkreidywspm36ofb2vg2qtbqi543nvb5i5s7osoaik4t6uqmmevdjs5gq">
 
 ## 35th - 7 reactors
 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/898293559709565018.webp" alt="queene_lmao"> | 5 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/602924403759513604.webp" alt="tempog">

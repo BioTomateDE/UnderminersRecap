@@ -48,12 +48,12 @@
 - Posted at 2026-07-01 by **BeholdMaxine** ([\@themaxine](https://discord.com/users/170672407705550851))
 > https://bsky.app/profile/did:plc:n2xpckzb42wfxilpxfqmz7gm/post/3mplhv7nqis2k
 
-> ### <img height=50 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
+> #### <img height=28 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src=Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("cdn.bsky.app")), port: None, path: "/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq", query: None, fragment: None }> Behold, Maxine (@beholdmaxine.bsky.social)
 > - **💙 819 | ♻️ 109 | 🗨️ 11**
 > - Posted at 2026-07-01
 > Have ya'll done everything you wanted to in Chapter 5 yet? Yeah? okee watch this
-> <img height=420 alt="Bluesky attachment" src="https://video.bsky.app/watch/did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm/bafkreidkvfxwjs7lsk76yusqvrjbe2sad2ecjrbfjgzbyp247wiqwphyoy/thumbnail.jpg">
-
+>
+> ![Bluesky video](https://amanita.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm&cid=bafkreidkvfxwjs7lsk76yusqvrjbe2sad2ecjrbfjgzbyp247wiqwphyoy Bluesky video)
 
 ## 8th - 8 reactors
 8 🔥

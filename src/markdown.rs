@@ -3,7 +3,7 @@ use std::{collections::BTreeMap, fs::File, io::Write, path::Path};
 
 use url::Url;
 
-use crate::embed::{BskyPostData, Stats};
+use crate::embed::{BskyPostData, Medium, Stats};
 use crate::evaluate::{find_popular_emojis, find_top_reactors};
 use crate::message::{Message, MessageFlags, MessageKind, User};
 use crate::{SERVER, get_channel_name};
@@ -136,23 +136,31 @@ fn write_message_markdown(
                 author_avatar_url,
                 description,
                 timestamp,
-                image_url,
+                medium,
                 stats: Stats { likes, reposts, replies },
             } = crate::embed::get_bluesky(url);
             writeln!(
                 file,
-                "\n> ### <img height=50 alt=\"Bluesky profile picture of {author}\" src={author_avatar_url:?}> {author}"
+                "\n> #### <img height=28 alt=\"Bluesky profile picture of {author}\" src={author_avatar_url:?}> {author}"
             )?;
             writeln!(file, "> - **💙 {likes} | ♻️ {reposts} | 🗨️ {replies}**")?;
             writeln!(file, "> - Posted at {}", timestamp.strftime("%F"))?;
-            let description = escape(description, true);
-            for line in description.lines() {
-                writeln!(file, "> {line}")?;
+            if !description.is_empty() {
+                let description = escape(description, true);
+                for line in description.lines() {
+                    writeln!(file, "> {line}")?;
+                }
+                writeln!(file, ">")?;
             }
-            if let Some(image_url) = image_url {
-                writeln!(file, "> <img height=420 alt=\"Bluesky attachment\" src={image_url:?}>")?;
+            match medium {
+                Medium::None => {}
+                Medium::Image { url } => {
+                    writeln!(file, "> <img height=420 alt=\"Bluesky image\" src=\"{url}\">")?;
+                }
+                Medium::Video { url } => {
+                    writeln!(file, "> ![Bluesky video]({url} Bluesky video)")?;
+                }
             }
-            writeln!(file)?;
         }
     }
 
