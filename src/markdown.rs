@@ -141,7 +141,7 @@ fn write_message_markdown(
             } = crate::embed::get_bluesky(url);
             writeln!(
                 file,
-                "\n> #### <img height=28 alt=\"Bluesky profile picture of {author}\" src=\"{author_avatar_url}\"> {author}"
+                "\n> #### <img height=28 align=\"absmiddle\" alt=\"Bluesky profile picture of {author}\" src=\"{author_avatar_url}\"> {author}"
             )?;
             writeln!(file, "> - **💙 {likes} | ♻️ {reposts} | 🗨️ {replies}**")?;
             writeln!(file, "> - Posted at {}", timestamp.strftime("%F"))?;

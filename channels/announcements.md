@@ -269,7 +269,7 @@
 > 
 > Also, check out the newsletter https://toby.fangamer.com/newsletters/autumn25/
 
-> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
 > - **💙 11566 | ♻️ 2690 | 🗨️ 149**
 > - Posted at 2025-09-15
 > For UNDERTALE's 10th anniversary, we are going to do 2 consecutive days of streams where we play through the game! 
@@ -325,7 +325,7 @@
 > 
 > https://bskyx.app/profile/tobyfox.undertale.com/post/3lutlvmicvc22
 
-> #### <img height=28 alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
 > - **💙 32480 | ♻️ 9167 | 🗨️ 3335**
 > - Posted at 2025-07-26
 > Hello.
@@ -713,7 +713,7 @@
 > 
 > https://bsky.app/profile/ners.fastlittleboys.com/post/3mfkh3sxzz22w
 
-> #### <img height=28 alt="Bluesky profile picture of NERS (@ners.fastlittleboys.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:td4epy6bsc542o6gv7ygmywf/bafkreigxwwa2f65r7ccic2xslwcffukmnzjlvale46fqopk2ws5ljxaoqq"> NERS (@ners.fastlittleboys.com)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of NERS (@ners.fastlittleboys.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:td4epy6bsc542o6gv7ygmywf/bafkreigxwwa2f65r7ccic2xslwcffukmnzjlvale46fqopk2ws5ljxaoqq"> NERS (@ners.fastlittleboys.com)
 > - **💙 58 | ♻️ 22 | 🗨️ 1**
 > - Posted at 2026-02-23
 > The DELTARUNE speedrunning and no hit communities have come together to announce a tournament called FAST LITTLE DODGERS! You can see more information in these pictures because... character limit.

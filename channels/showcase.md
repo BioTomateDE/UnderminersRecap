@@ -132,7 +132,7 @@
 - Posted at 2025-08-16 by **BeholdMaxine** ([\@themaxine](https://discord.com/users/170672407705550851))
 > https://bsky.app/profile/beholdmaxine.bsky.social/post/3lwk4yw353c2u
 
-> #### <img height=28 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
 > - **💙 201 | ♻️ 49 | 🗨️ 8**
 > - Posted at 2025-08-16
 > Art by \@devilcorp.bsky.social
@@ -971,7 +971,7 @@
 > Prepare for 3 months of nothing 
 > https://bsky.app/profile/kris.gay/post/3msquuxkmms26
 
-> #### <img height=28 alt="Bluesky profile picture of I'm an issue (@kris.gay)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreifrfa3tlb4okb5v4gunmxzdi6nu776i5xssp3w6nmn6ifhej2vfpe"> I'm an issue (@kris.gay)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of I'm an issue (@kris.gay)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreifrfa3tlb4okb5v4gunmxzdi6nu776i5xssp3w6nmn6ifhej2vfpe"> I'm an issue (@kris.gay)
 > - **💙 174 | ♻️ 32 | 🗨️ 2**
 > - Posted at 2026-08-10
 > I made a tracker that pings when the Deltarune 7B page updates.
@@ -1213,7 +1213,7 @@
 - Posted at 2026-08-22 by **BeholdMaxine** ([\@themaxine](https://discord.com/users/170672407705550851))
 > https://bsky.app/profile/did:plc:n2xpckzb42wfxilpxfqmz7gm/post/3mtot2nxx622o
 
-> #### <img height=28 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
 > - **💙 353 | ♻️ 98 | 🗨️ 17**
 > - Posted at 2026-08-22
 > RIBBIT 3.0 - Catharsis Mode Preview
@@ -2284,7 +2284,7 @@
 > might as well show off the most recent tease for the new update here
 > https://bsky.app/profile/beholdmaxine.bsky.social/post/3lngyylmt7k2b
 
-> #### <img height=28 alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
 > - **💙 601 | ♻️ 110 | 🗨️ 22**
 > - Posted at 2025-04-23
 > still workin on it
@@ -4050,7 +4050,7 @@
 - Posted at 2025-07-22 by **ZeDo** ([\@zedo](https://discord.com/users/229018778921336832))
 > https://bsky.app/profile/zedogica.neocities.org/post/3lujtlfp2622i
 
-> #### <img height=28 alt="Bluesky profile picture of ZeDo (@zedogica.neocities.org)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:qy6gnb4lukeawdhzsfw2qo26/bafkreigfsmafteouyeav6biemamm3vd7cgt7qedrx5awl356hi6cmfbejy"> ZeDo (@zedogica.neocities.org)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of ZeDo (@zedogica.neocities.org)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:qy6gnb4lukeawdhzsfw2qo26/bafkreigfsmafteouyeav6biemamm3vd7cgt7qedrx5awl356hi6cmfbejy"> ZeDo (@zedogica.neocities.org)
 > - **💙 100 | ♻️ 29 | 🗨️ 0**
 > - Posted at 2025-07-22
 > this tribute is pissing me off
@@ -4190,7 +4190,7 @@
 - Posted at 2025-05-05 by **shibe** ([\@theshiberealm](https://discord.com/users/325385701799755796))
 > https://bsky.app/profile/onetale.bsky.social/post/3loguqdd2ck2w
 
-> #### <img height=28 alt="Bluesky profile picture of ONETALE: UNDERTALE MOD (@onetale.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:3n4s6dssj4pyp4zqnuhvvnrl/bafkreiawkps7sisulc5zckolusaumdpdalgjhl3xhd2quzqdm44v4zshhi"> ONETALE: UNDERTALE MOD (@onetale.bsky.social)
+> #### <img height=28 align="absmiddle" alt="Bluesky profile picture of ONETALE: UNDERTALE MOD (@onetale.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:3n4s6dssj4pyp4zqnuhvvnrl/bafkreiawkps7sisulc5zckolusaumdpdalgjhl3xhd2quzqdm44v4zshhi"> ONETALE: UNDERTALE MOD (@onetale.bsky.social)
 > - **💙 111 | ♻️ 42 | 🗨️ 4**
 > - Posted at 2025-05-05
 > \* May 8th. 
