@@ -132,11 +132,10 @@
 - Posted at 2025-08-16 by **BeholdMaxine** ([\@themaxine](https://discord.com/users/170672407705550851))
 > https://bsky.app/profile/beholdmaxine.bsky.social/post/3lwk4yw353c2u
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
-> - **💙 201 | ♻️ 49 | 🗨️ 8**
-> - Posted at 2025-08-16
+### Bluesky embed
+- **💙 201 | ♻️ 49 | 🗨️ 8**
+- Posted at 2025-08-16 by <img height=24 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
 > Art by \@devilcorp.bsky.social
->
 > ![Bluesky video](https://amanita.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm&cid=bafkreidx5wdhk5bogot7jg3pozdfk3l7z52zbph446wpmp7kggjwds6zcy Bluesky video)
 
 ## 19th - 18 reactors
@@ -971,15 +970,14 @@
 > Prepare for 3 months of nothing 
 > https://bsky.app/profile/kris.gay/post/3msquuxkmms26
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of I'm an issue (@kris.gay)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreifrfa3tlb4okb5v4gunmxzdi6nu776i5xssp3w6nmn6ifhej2vfpe"> I'm an issue (@kris.gay)
-> - **💙 174 | ♻️ 32 | 🗨️ 2**
-> - Posted at 2026-08-10
+### Bluesky embed
+- **💙 174 | ♻️ 32 | 🗨️ 2**
+- Posted at 2026-08-10 by <img height=24 align="absmiddle" alt="Bluesky profile picture of I'm an issue (@kris.gay)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreifrfa3tlb4okb5v4gunmxzdi6nu776i5xssp3w6nmn6ifhej2vfpe"> I'm an issue (@kris.gay)
 > I made a tracker that pings when the Deltarune 7B page updates.
 > 
 > It's currently a news channel in a Discord server and not a bot you can add yourself, but you can subscribe to the channel and get updates in your own servers that way.
 > 
 > discord.gg/M2F2ytChPX
->
 > <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreif5nzr3klb2b75rccr535ovwsjrrfielrmywdx4qcc6piwtfuigsu">
 
 ## 129th - 11 reactors
@@ -1213,13 +1211,12 @@
 - Posted at 2026-08-22 by **BeholdMaxine** ([\@themaxine](https://discord.com/users/170672407705550851))
 > https://bsky.app/profile/did:plc:n2xpckzb42wfxilpxfqmz7gm/post/3mtot2nxx622o
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
-> - **💙 353 | ♻️ 98 | 🗨️ 17**
-> - Posted at 2026-08-22
+### Bluesky embed
+- **💙 353 | ♻️ 98 | 🗨️ 17**
+- Posted at 2026-08-22 by <img height=24 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
 > RIBBIT 3.0 - Catharsis Mode Preview
 > 
 > (The video had to be split in two due to the length. Please check the replies for the other half!)
->
 > ![Bluesky video](https://amanita.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm&cid=bafkreier4uzwycsm5hzfjwhtr2n5qt7zzwd3rwhkpkbhb3l2rpsrf6dtdi Bluesky video)
 
 ## 160th - 10 reactors
@@ -2284,11 +2281,10 @@
 > might as well show off the most recent tease for the new update here
 > https://bsky.app/profile/beholdmaxine.bsky.social/post/3lngyylmt7k2b
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
-> - **💙 601 | ♻️ 110 | 🗨️ 22**
-> - Posted at 2025-04-23
+### Bluesky embed
+- **💙 601 | ♻️ 110 | 🗨️ 22**
+- Posted at 2025-04-23 by <img height=24 align="absmiddle" alt="Bluesky profile picture of Behold, Maxine (@beholdmaxine.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:n2xpckzb42wfxilpxfqmz7gm/bafkreihlzl45pelvdcsec2js6mkkkumz3sxs5xbym524m3edehuueizqlq"> Behold, Maxine (@beholdmaxine.bsky.social)
 > still workin on it
->
 > ![Bluesky video](https://amanita.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3An2xpckzb42wfxilpxfqmz7gm&cid=bafkreih2l5onws2ai5ufm3tuozbuqdz2ughowenxslfndy6revsh4hhfz4 Bluesky video)
 
 ## 306th - 8 reactors
@@ -4050,13 +4046,12 @@
 - Posted at 2025-07-22 by **ZeDo** ([\@zedo](https://discord.com/users/229018778921336832))
 > https://bsky.app/profile/zedogica.neocities.org/post/3lujtlfp2622i
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of ZeDo (@zedogica.neocities.org)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:qy6gnb4lukeawdhzsfw2qo26/bafkreigfsmafteouyeav6biemamm3vd7cgt7qedrx5awl356hi6cmfbejy"> ZeDo (@zedogica.neocities.org)
-> - **💙 100 | ♻️ 29 | 🗨️ 0**
-> - Posted at 2025-07-22
+### Bluesky embed
+- **💙 100 | ♻️ 29 | 🗨️ 0**
+- Posted at 2025-07-22 by <img height=24 align="absmiddle" alt="Bluesky profile picture of ZeDo (@zedogica.neocities.org)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:qy6gnb4lukeawdhzsfw2qo26/bafkreigfsmafteouyeav6biemamm3vd7cgt7qedrx5awl356hi6cmfbejy"> ZeDo (@zedogica.neocities.org)
 > this tribute is pissing me off
 > 
 > i'm the original               starwalker
->
 > <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qy6gnb4lukeawdhzsfw2qo26/bafkreiea4gjzc5exweqpb6dtxhlmbzwok723xlihoehbikwca6srqg4tli">
 
 ## 542nd - 6 reactors
@@ -4190,14 +4185,13 @@
 - Posted at 2025-05-05 by **shibe** ([\@theshiberealm](https://discord.com/users/325385701799755796))
 > https://bsky.app/profile/onetale.bsky.social/post/3loguqdd2ck2w
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of ONETALE: UNDERTALE MOD (@onetale.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:3n4s6dssj4pyp4zqnuhvvnrl/bafkreiawkps7sisulc5zckolusaumdpdalgjhl3xhd2quzqdm44v4zshhi"> ONETALE: UNDERTALE MOD (@onetale.bsky.social)
-> - **💙 111 | ♻️ 42 | 🗨️ 4**
-> - Posted at 2025-05-05
+### Bluesky embed
+- **💙 111 | ♻️ 42 | 🗨️ 4**
+- Posted at 2025-05-05 by <img height=24 align="absmiddle" alt="Bluesky profile picture of ONETALE: UNDERTALE MOD (@onetale.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:3n4s6dssj4pyp4zqnuhvvnrl/bafkreiawkps7sisulc5zckolusaumdpdalgjhl3xhd2quzqdm44v4zshhi"> ONETALE: UNDERTALE MOD (@onetale.bsky.social)
 > \* May 8th. 
 > \* Be there.
 > 
 > \#onetale \#utdr \#oneshotgame
->
 > ![Bluesky video](https://inkcap.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3A3n4s6dssj4pyp4zqnuhvvnrl&cid=bafkreie5uocz2odllmfj6aep5xvviwvgt56463thiorvl6cuyfpcbdbdvy Bluesky video)
 
 ## 558th - 6 reactors

@@ -139,18 +139,18 @@ fn write_message_markdown(
                 medium,
                 stats: Stats { likes, reposts, replies },
             } = crate::embed::get_bluesky(url);
+            writeln!(file, "\n### Bluesky embed")?;
+            writeln!(file, "- **💙 {likes} | ♻️ {reposts} | 🗨️ {replies}**")?;
             writeln!(
                 file,
-                "\n> #### <img height=24 align=\"absmiddle\" alt=\"Bluesky profile picture of {author}\" src=\"{author_avatar_url}\"> {author}"
+                "- Posted at {} by <img height=24 align=\"absmiddle\" alt=\"Bluesky profile picture of {author}\" src=\"{author_avatar_url}\"> {author}",
+                timestamp.strftime("%F")
             )?;
-            writeln!(file, "> - **💙 {likes} | ♻️ {reposts} | 🗨️ {replies}**")?;
-            writeln!(file, "> - Posted at {}", timestamp.strftime("%F"))?;
             if !description.is_empty() {
                 let description = escape(description, true);
                 for line in description.lines() {
                     writeln!(file, "> {line}")?;
                 }
-                writeln!(file, ">")?;
             }
             match medium {
                 Medium::None => {}

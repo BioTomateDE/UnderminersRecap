@@ -269,9 +269,9 @@
 > 
 > Also, check out the newsletter https://toby.fangamer.com/newsletters/autumn25/
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
-> - **💙 11566 | ♻️ 2690 | 🗨️ 149**
-> - Posted at 2025-09-15
+### Bluesky embed
+- **💙 11566 | ♻️ 2690 | 🗨️ 149**
+- Posted at 2025-09-15 by <img height=24 align="absmiddle" alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
 > For UNDERTALE's 10th anniversary, we are going to do 2 consecutive days of streams where we play through the game! 
 > 
 > The event will be run across two days at 4PM PT on September 20 and 21.
@@ -281,7 +281,6 @@
 > 
 > UNDERTALE 10th Anniversary Stream Event
 > UNDERTALE! The RPG game where you don't have to destroy anyone.
->
 > <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreihv7haux3ot4g4qviztsdp3uvlna5vzjocriydvwpdq7pltttqx6y">
 
 ## 34th - 84 reactors
@@ -325,9 +324,9 @@
 > 
 > https://bskyx.app/profile/tobyfox.undertale.com/post/3lutlvmicvc22
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
-> - **💙 32480 | ♻️ 9167 | 🗨️ 3335**
-> - Posted at 2025-07-26
+### Bluesky embed
+- **💙 32480 | ♻️ 9167 | 🗨️ 3335**
+- Posted at 2025-07-26 by <img height=24 align="absmiddle" alt="Bluesky profile picture of tobyfox (@tobyfox.undertale.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:vshnclkqqguyg6xcz6q7g65k/bafkreicj5uyusibbddfxgptnawlyvux4v5ouuseb3hycjha4d63ozwfvbi"> tobyfox (@tobyfox.undertale.com)
 > Hello.
 > 
 > It's almost been 10 years since UNDERTALE released.
@@ -341,7 +340,6 @@
 > memories.undertale.com
 > 
 > UNDERTALE - Memories
->
 
 ## 39th - 80 reactors
 20 🇳 | 19 🇴 | 30 🇾 | 33 ✅ | 2 🐺 | 25 🇪 | 24 🇸 | 14 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/1383990284672569395.webp" alt="ralseiwhat"> | 4 <img height=20 align="absmiddle" src="https://cdn.discordapp.com/emojis/866705042505072710.webp" alt="Garfed"> | 1 🐂 | 1 🦫 | 5 ❌ | 1 🦬 | 1 🦣 | 4 🐴 | 1 🐗 | 2 🐱
@@ -713,13 +711,12 @@
 > 
 > https://bsky.app/profile/ners.fastlittleboys.com/post/3mfkh3sxzz22w
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of NERS (@ners.fastlittleboys.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:td4epy6bsc542o6gv7ygmywf/bafkreigxwwa2f65r7ccic2xslwcffukmnzjlvale46fqopk2ws5ljxaoqq"> NERS (@ners.fastlittleboys.com)
-> - **💙 58 | ♻️ 22 | 🗨️ 1**
-> - Posted at 2026-02-23
+### Bluesky embed
+- **💙 58 | ♻️ 22 | 🗨️ 1**
+- Posted at 2026-02-23 by <img height=24 align="absmiddle" alt="Bluesky profile picture of NERS (@ners.fastlittleboys.com)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:td4epy6bsc542o6gv7ygmywf/bafkreigxwwa2f65r7ccic2xslwcffukmnzjlvale46fqopk2ws5ljxaoqq"> NERS (@ners.fastlittleboys.com)
 > The DELTARUNE speedrunning and no hit communities have come together to announce a tournament called FAST LITTLE DODGERS! You can see more information in these pictures because... character limit.
 > Sign up form: forms.gle/11aCNUX3gnVu...
 > Charity voting: forms.gle/7hGwWoXhMXVC...
->
 > <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:td4epy6bsc542o6gv7ygmywf/bafkreie3raexh2l3iz7icxskpdgzh46f4l6s3gwhe6tgv7t43pdbu7kvm4">
 
 ## 85th - 46 reactors

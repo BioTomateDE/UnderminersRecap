@@ -13,12 +13,11 @@
 - Posted at 2026-06-29 by **I'm an issue** ([\@iamanissue](https://discord.com/users/273216249021071360))
 > https://bsky.app/profile/kris.gay/post/3mpavgvx7kc2g
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of I'm an issue (@kris.gay)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreifrfa3tlb4okb5v4gunmxzdi6nu776i5xssp3w6nmn6ifhej2vfpe"> I'm an issue (@kris.gay)
-> - **💙 26 | ♻️ 6 | 🗨️ 3**
-> - Posted at 2026-06-27
+### Bluesky embed
+- **💙 26 | ♻️ 6 | 🗨️ 3**
+- Posted at 2026-06-27 by <img height=24 align="absmiddle" alt="Bluesky profile picture of I'm an issue (@kris.gay)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreifrfa3tlb4okb5v4gunmxzdi6nu776i5xssp3w6nmn6ifhej2vfpe"> I'm an issue (@kris.gay)
 > Was bored so I got arbitrary memory r/w in Gamemaker 1.4 in pure GML.
 > 
 > This was quite fun to do.
->
 > <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:tuvvbwiskqxcsjpxoqsv5zpy/bafkreiexo36jogqcsv5mmeyrjpvxdv22bcbfdujzqrtnvrfyqitn5epgha">
 

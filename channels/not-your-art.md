@@ -74,12 +74,11 @@
 - Posted at 2026-07-03 by **Zanther Psicroxthizar** ([\@tiffanyvideo](https://discord.com/users/294894788669472769))
 > https://bsky.app/profile/antisocialmicro.bsky.social/post/3mpoxtdkyus2z
 
-> #### <img height=24 align="absmiddle" alt="Bluesky profile picture of A Jolly Micro💫 // Read INVariance! // COMMS OPEN (@antisocialmicro.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:2jo3yrwhvokxzflgiqeionxh/bafkreihjl4unwghh247uun2bb4nyuhg5l6unhe3dfxd34fvibgctgklvi4"> A Jolly Micro💫 // Read INVariance! // COMMS OPEN (@antisocialmicro.bsky.social)
-> - **💙 5530 | ♻️ 1259 | 🗨️ 32**
-> - Posted at 2026-07-02
+### Bluesky embed
+- **💙 5530 | ♻️ 1259 | 🗨️ 32**
+- Posted at 2026-07-02 by <img height=24 align="absmiddle" alt="Bluesky profile picture of A Jolly Micro💫 // Read INVariance! // COMMS OPEN (@antisocialmicro.bsky.social)" src="https://cdn.bsky.app/img/avatar/plain/did:plc:2jo3yrwhvokxzflgiqeionxh/bafkreihjl4unwghh247uun2bb4nyuhg5l6unhe3dfxd34fvibgctgklvi4"> A Jolly Micro💫 // Read INVariance! // COMMS OPEN (@antisocialmicro.bsky.social)
 > \* How much drip do Humans have again?
 > \#deltarune \#aqua \#art
->
 > <img height=420 alt="Bluesky image" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:2jo3yrwhvokxzflgiqeionxh/bafkreihkunkfxfjckqbypqdagr3zcjxfaswj2l3bqly4raotycabkzbagi">
 
 ## 13th - 6 reactors
