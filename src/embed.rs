@@ -123,15 +123,6 @@ fn extract_post_data(html: &Html) -> BskyPostData {
         }
     }
 
-    let medium = if let Some(url) = video_url {
-        // For videos, the image URL is also always set (video thumbnail).
-        Medium::Video { url }
-    } else if let Some(url) = image_url {
-        Medium::Image { url }
-    } else {
-        Medium::None
-    };
-
     for link in html.select(&Selector::parse("link").unwrap()) {
         if link.attr("rel") != Some("alternate") {
             continue;
@@ -148,7 +139,7 @@ fn extract_post_data(html: &Html) -> BskyPostData {
                 "likes" => likes = Some(value.parse().expect("bad like count")),
                 "reposts" => reposts = Some(value.parse().expect("bad repost count")),
                 "replies" => replies = Some(value.parse().expect("bad reply count")),
-                "avatar" => author_avatar_url = Some(Url::parse(&*value).expect("bad avatar url")),
+                "avatar" => author_avatar_url = Some(Url::parse(&value).expect("bad avatar url")),
                 _ => {}
             }
         }
@@ -160,10 +151,27 @@ fn extract_post_data(html: &Html) -> BskyPostData {
         });
     }
 
+    let author_avatar_url = author_avatar_url.expect("missing author avatar");
+    let medium = if let Some(url) = video_url {
+        // For videos, the image URL is also always set (video thumbnail).
+        Medium::Video { url }
+    } else if let Some(url) = image_url
+        && url != author_avatar_url
+    {
+        Medium::Image { url }
+    } else {
+        Medium::None
+    };
+
+    let mut description = description.expect("missing description").to_owned();
+    if let Some(idx) = description.rfind("\n\n↪ Replying to ") {
+        _ = description.drain(idx..);
+    }
+
     BskyPostData {
         author: author.expect("missing author").to_owned(),
-        author_avatar_url: author_avatar_url.expect("missing author avater"),
-        description: description.expect("missing description").to_owned(),
+        author_avatar_url,
+        description,
         timestamp: timestamp.expect("missing timestamp"),
         medium,
         stats: stats.expect("missing stats"),
